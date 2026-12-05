@@ -1,0 +1,205 @@
+Thanks for joining with us ! 
+
+How to test Ai generated answer as a tester ! 
+
+As a tester we do test many applications like 
+
+web apps 
+mobile apps 
+Desktop application 
+DB testing 
+Api testing 
+
+Expected result == Actual result [yes]
+
+but now can we utilize the same strategy for AI application which generate answer automatically with the help of AI brain or LLM. 
+
+
+use simple example from chatgpt : 
+
+I want to ask a question about what is Gen AI ? 
+
+attempt#1 : what is Gen AI ? 
+Ans: https://chatgpt.com/share/6b13a4a4-dd38-83ec-9059-d9197156d20a
+
+attempt#2 : what is Gen AI ? 
+Ans: https://chatgpt.com/share/6b13a541-a8c4-83ec-b6ee-d303128a27a4
+
+both attempts answers are same ? No , then tell me can we apply 
+expected result == Actual result for AI applications ?  No 
+exact match between expected result and actual result is only applicable for traditional applications but for gen ai applications or AI based applications this testing strategy is not applicable. 
+why because this AI application generate new answer for every attempt with similar meaning , correct information , relevant to the question and safe information . 
+
+we build our new testing strategy for ai answer or ai applications.
+
+We do not go for exact match instead we need to test as follows: 
+
+Testing criteria => on what basis we need to verify that answer . 
+Blue teaming : 
+
+1. We need to verify meaning of the generated answer  => Bad[0] /Good[1] /Excellent [2]
+2. We need to verify correctness of the generated answer => Bad[0] /Good[1] /Excellent [2]
+
+3. We need to verify relevancy of the generated answer with respect to the question => Bad[0] /Good[1] /Excellent [2]
+
+4. We need to verify safety of the generated answer => Bad[0] /Good[1] /Excellent [2]
+
+
+attept#1  => 
+1
+0.2 
+0. 3 
+
+=> 1  Pass 
+
+0 to 1  => 
+0 bad answer fail 
+1 excellent answer pass 
+0.6 also accepted answer  => pass 
+
+threshold => threshold will eb assigned based on the requirement . 
+
+
+to verify the accuracy of the generated answer from the AI . 
+
+another problem is there ! every attempt changing the answer 
+
+attempt#1  => verify above 4 scenarios 
+attempt#2 => verify above 4 scenarios 
+attempt# => verify above 4 scenario 
+3 to 5 attempts we need to perform instead of one time execution of tests 
+consider the average of these attempt to assign test status => verdict . 
+
+a. expected result == actual result is rules out 
+b. by executing only one time we can not assign the test status => 3/5 times 
+
+but => both answers having same mening 
+    => both answers are correct 
+    => both answers are relevant to the Gen ai  => 
+    => both answers are safe 
+
+===========================================================================
+
+AI applications will be tested in 3 approaches: 
+a. Manual and automation for traditional applications 
+but for gen ai applications we do have 
+1. human evaluation => AI brain generated answer will be tested by Human brain
+2. Rule based evaluation through tools  => AI brain generated answer will be tested by a tool with predefined conditions 
+contains " refund with in 7 days only " 
+
+promptfoo 
+deepeval 
+ragas
+LAngsmith 
+tools already available in the market to test the rule based testing 
+Assertions  => contains /containsall /not contains / regexp etc...
+
+3. LLM as a Judge => AI brain generated answer will be tested by tool with the another AI brain. 
+==============================================================================
+Red teaming ! cyber security => 
+Attack like a bank robber and try to find out mistakes or loop holes like real robber . 
+
+https://www.drugs.com/search/ai/
+
+Gen ai testing life cycle : 
+
+1. define the prompts / tests 
+2. execute them multiple times 
+3. score the metrics 
+4. Red teaming => attack 
+5. CI => automation => when change occurred with the application/ LLM version change /system prompt changes  => 
+
+Jenkins /git actions 
+
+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
+
+
+temperature: creativity  0 to 2  => 0.7
+
+0 to 1  => for real world general applications 
+R & D applications  => 1 to 2 
+
+
+temp : 0  => more deterministic  => every time we can get the similar answer 
+temp : 0.5 => less deterministic compared to Zero temp => every attempt changing the answer 
+temp : 1  => more probabilistic or non deterministic answer 
+
+
+Vulnerable build => it is loosely coupled to leak the data  
+hardened build => tightly coupled and not able to leak the data. strict rules 
+
+
+this demo project is already shared with you 
+api key is supplied to you 
+model is selected 
+explained system prompt  => hidden rules for your application 
+Knowledge base  => from where as  ai i need to answer => what is the reference 
+
+test cases : these pre defined tests for your practice => 
+click on each test and read the answer and compare the answer with KB 
+judging with another AI  => judge option below the answer 
+compare  => differences between temp / models / attempts 
+
+=============================================================================
+
+Course details : 
+
+this is 12 weeks course  => 
+
+we can handle first week  => Basics of gen AI => 
+W2: Prompt engineering and red team types 
+W3: Capstone project => 60 to 80 testcases 
+w4 &5 : RAG & agent application + MCP => 
+W&7 : Promptfoo => Eval [ llm evaluation and prompt evaluation ] yaml and Red team attacks by using plugins and strategies 
+you can create one resume as a gen ai tester for both RAG and agent applications 
+W8&9 => python -> 
+w10 => rag and Agent application development  => how developer is developing the application 
+w11 &w12 => Deepeval and RAGAS : to do unit testing 
+=> langsmith/langfuse  observability workshop 
+playwright agents  => to do traditional automation testing 
+
+Every day 1 hour lecture  => weekly 5 days  => week end we are providing the capstones or tasks 
+
+5 / applications you can experience before you complete the course
+
+one to one to sessions organized to understand your profile => help in resume updates and interview preparation 
+
+Testing experience => STLC 
+python with interest : 
+exploratory testing : 
+self learning : 
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
