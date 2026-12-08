@@ -1,0 +1,90 @@
+Good Evening ! 
+==================
+
+We are trying to understand => what is GenAI testing and how to learn Gen AI testing . 
+
+=> We would like to understand 
+
+1. how Gen AI application working / building blocks of Gen AI 
+
+User => UI => write the prompt => add hidden instructions to the prompt and send to the LLM [ AI brain] generate the answer 
+
+As a customer you understand testing the answer is this sufficient . 
+
+Question => answer 
+but now you need to test what kind of instructions we are adding and how these instructions impacted the generation of the answer 
+
+these things we need to test. 
+
+how user ask a question  => prompt engineering => different types of prompts 
+
+a. user prompt 
+b. system prompt 
+c. LLM 
+d. generated response 
+
+but can we get the same blocks for all gen ai applications 
+
+traditional application will fetch the answer from server 
+Gen AI application will generate the new answer 
+
+we need to test the gen ai application not one time to assign verdict => 3 to 5 times we need to execute the test case to confirm the verdict 
+
+chat UI => write the question 
+behind the scenes AI brain will work for your question and generate response 
+this response will be tested with guardrails [ safety filter] display to the user. 
+
+
+2. Types of Gen AI applications with their simple Architecture 
+
+chatbots  => rules based answers . 
+
+a. RAG application => it generates only answer to question => generate the response  => AI brain used to answer the question 
+
+https://drugs.com/search/ai  => check different medicines and their side effects 
+
+b. agents application =>  it  perform a task with the help of tools => it can select right tool to perform the task and observe the result => generate the response based on action perform  => AI brain + tools used to perform the task generate the outcome to the user 
+build websites through vibe coding  => https://bolt.new  or https://emergent.sh  or https://lovable.dev 
+myra is a MakeMyTrip agent to book the packages or flights or hotels for your trip
+agents are struggle to connect with external sources every agent need to write their own rules and code to connect with DB 
+it is very difficult to manage different connections for a LLM 
+ 
+2024 anthropic company come up with a common protocol to establish connection between different data sources. => Model context protocol => MCP
+
+c. MCP agents : we are adding extra client and server connectivity on top of your agent actions 
+
+
+USB-c cable to connect to the mobiles => 
+iPhone 
+android phone  both are connected with the same cable => 
+
+we do create MCP client and MCP servers 
+LLM will call the MCP client [ DB ] => MCP server [DB] 
+MCP client [ email ] => MCP server [email] 
+
+d. agentic RAG  => Agent + RAG => Agentic RAG 
+
+
+we are covering in your testing 
+
+3. Important keywords which we can use day to day gen AI testing 
+
+Knowledge base  => RAG => folder which contains Documents 
+Tools => Agent  => to perform the task 
+api => application program interface  => APis yet => APi testing postman => academy lets go through the postman-academy 
+Logs : background proof for your front end application 
+reference information recorded for the proof. 
+monitoring  : tokens count / cost / latency => 
+
+4. How your traditional testing is useful and what additional we need to adopt 
+
+5. Different templates like test case /bug template => priority vs severity 
+
+6. Exploratory testing 
+
+7. How AI is useful in the testing . Playwright agents in your local computer and you can create one test plan / create couple test script / debug for failed tests  with the help of AI . 
+==============================================================================
+
+
+
+
