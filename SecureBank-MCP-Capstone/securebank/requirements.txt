@@ -1,0 +1,6 @@
+mcp>=1.12,<2
+pytest>=8
+anyio>=4
+openai>=1.40        # Groq (OpenAI-compatible) client for the --groq agent
+# optional: anthropic>=0.40 for the --llm Claude agent
+# external MCP servers run in their own environments via uvx (pip install uv) and npx (Node.js 18+)

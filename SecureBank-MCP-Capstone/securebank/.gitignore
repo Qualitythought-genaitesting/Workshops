@@ -1,0 +1,8 @@
+.env
+.venv/
+exports/*
+!exports/.gitkeep
+logs/
+reports/
+__pycache__/
+.pytest_cache/

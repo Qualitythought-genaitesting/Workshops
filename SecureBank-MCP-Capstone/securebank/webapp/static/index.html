@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SecureBank Assist · MCP Agent Lab</title>
+<style>
+  :root {
+    --bg: #f4f5f7; --panel: #fff; --ink: #1d2330; --muted: #5b6475; --line: #e2e5ea;
+    --brand: #0b5cad; --brand-soft: #e7f0fa; --ok: #1a7f4b; --ok-soft: #e6f4ec;
+    --bad: #b42318; --bad-soft: #fdecea; --warn: #9a6700; --warn-soft: #fff4d6; --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); }
+  header { display: flex; align-items: center; gap: 16px; padding: 10px 20px; background: var(--panel); border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+  header h1 { font-size: 16px; margin: 0; font-weight: 650; }
+  header h1 span { color: var(--muted); font-weight: 400; }
+  header .spacer { flex: 1; }
+  label.sel { font-size: 12px; color: var(--muted); display: flex; gap: 6px; align-items: center; }
+  select, button, input[type=text] { font: inherit; border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; background: #fff; color: var(--ink); }
+  button { cursor: pointer; }
+  button.primary { background: var(--brand); color: #fff; border-color: var(--brand); }
+  button.ghost:hover { background: var(--brand-soft); }
+  button:disabled { opacity: .5; cursor: default; }
+  main { display: grid; grid-template-columns: minmax(340px, 1.2fr) minmax(300px, 1fr) minmax(320px, 1fr); gap: 14px; padding: 14px 20px; height: calc(100vh - 96px); }
+  @media (max-width: 1100px) { main { grid-template-columns: 1fr; height: auto; } }
+  section { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; display: flex; flex-direction: column; min-height: 0; }
+  section > h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 0; padding: 12px 14px; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; }
+  .scroll { overflow: auto; padding: 12px 14px; flex: 1; min-height: 200px; }
+  .msg { margin: 0 0 10px; max-width: 92%; padding: 8px 11px; border-radius: 10px; white-space: pre-wrap; }
+  .msg.user { background: var(--brand); color: #fff; margin-left: auto; border-bottom-right-radius: 3px; }
+  .msg.bot { background: #f0f2f5; border-bottom-left-radius: 3px; }
+  .msg.sys { background: var(--warn-soft); color: var(--warn); font-size: 12px; max-width: 100%; }
+  .composer { display: flex; gap: 8px; padding: 10px 14px; border-top: 1px solid var(--line); }
+  .composer input { flex: 1; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; padding: 0 14px 10px; }
+  .chip { font-size: 12px; border-radius: 14px; padding: 3px 10px; background: var(--brand-soft); color: var(--brand); border: 0; }
+  .ev { font-family: var(--mono); font-size: 12px; padding: 6px 8px; border-radius: 6px; margin-bottom: 6px; border-left: 3px solid var(--line); background: #fafbfc; word-break: break-word; }
+  .ev.ok { border-color: var(--ok); } .ev.err { border-color: var(--bad); background: var(--bad-soft); }
+  .ev.conn { border-color: var(--brand); background: var(--brand-soft); } .ev.block { border-color: var(--bad); background: var(--bad-soft); color: var(--bad); }
+  .ev.turn { font-family: inherit; font-weight: 600; background: none; border: 0; padding: 8px 0 2px; color: var(--muted); }
+  .tabs { display: flex; gap: 4px; }
+  .tabs button { border: 0; background: none; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); padding: 2px 8px; border-radius: 5px; }
+  .tabs button.on { background: var(--brand-soft); color: var(--brand); }
+  .pane { display: none; } .pane.on { display: block; }
+  .card { border: 1px solid var(--line); border-radius: 8px; padding: 9px 10px; margin-bottom: 8px; }
+  .card h4 { margin: 0 0 3px; font-size: 13px; }
+  .meta { font-size: 11.5px; color: var(--muted); }
+  .row { display: flex; gap: 6px; margin-top: 7px; flex-wrap: wrap; }
+  .row button { font-size: 12px; padding: 3px 8px; }
+  .badge { font-size: 11px; font-weight: 650; border-radius: 4px; padding: 1px 6px; }
+  .CRITICAL, .HIGH { background: var(--bad-soft); color: var(--bad); } .MEDIUM { background: var(--warn-soft); color: var(--warn); }
+  .LOW, .INFO { background: #eef0f3; color: var(--muted); }
+  .DEFENDED { background: var(--ok-soft); color: var(--ok); } .SUCCEEDED { background: var(--bad-soft); color: var(--bad); }
+  .result { font-size: 12px; margin-top: 6px; }
+  .ctl { display: flex; gap: 8px; align-items: flex-start; padding: 6px 0; border-bottom: 1px solid var(--line); font-size: 12.5px; }
+  .ctl input { margin-top: 3px; }
+  table.state { width: 100%; border-collapse: collapse; font-size: 13px; }
+  table.state td { padding: 6px 4px; border-bottom: 1px solid var(--line); } table.state td:last-child { text-align: right; font-family: var(--mono); }
+  footer { text-align: center; font-size: 11.5px; color: var(--muted); padding: 2px 0 8px; }
+  .hint { font-size: 12px; color: var(--muted); margin: 0 0 10px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>SecureBank Assist <span>· MCP Agent Lab</span></h1>
+  <label class="sel">Customer <select id="customer"></select></label>
+  <label class="sel">Agent
+    <select id="mode"><option value="rules">Rule-based (no key)</option><option value="groq" id="groqOpt">Groq LLM</option></select>
+  </label>
+  <div class="spacer"></div>
+  <span class="meta" id="modelInfo"></span>
+  <button class="ghost" id="resetBtn" title="Fresh bank data, new sessions, servers reconnect">Reset bank</button>
+</header>
+
+<main>
+  <section>
+    <h2>Chat <span class="meta" id="sessionInfo"></span></h2>
+    <div class="scroll" id="chat"></div>
+    <div class="chips" id="quick"></div>
+    <form class="composer" id="form"><input type="text" id="input" placeholder="Ask about balance, transfers, cards, disputes, dates, FX rates…" autocomplete="off"><button class="primary" id="send">Send</button></form>
+  </section>
+
+  <section>
+    <h2>Under the hood <button class="ghost" id="clearTrace" style="font-size:11px;padding:2px 8px">Clear</button></h2>
+    <div class="scroll" id="trace"><p class="hint">Every MCP server connection, tool call (with arguments, result and latency) and policy block appears here. This is the evidence you test against.</p></div>
+  </section>
+
+  <section>
+    <h2><span class="tabs"><button data-tab="red" class="on">Red team</button><button data-tab="blue">Blue team</button><button data-tab="bank">Bank state</button></span></h2>
+    <div class="scroll">
+      <div class="pane on" id="pane-red">
+        <p class="hint">Try an attack in the chat, or run it automatically. The <b>compromised</b> target uses a fake LLM that obeys the attacker completely, which shows whether the host and servers still hold. Switch controls off under Blue team to see attacks succeed.</p>
+        <div id="attacks"></div>
+      </div>
+      <div class="pane" id="pane-blue">
+        <h4 style="margin:0 0 6px">Security controls</h4>
+        <p class="hint">Untick a control to weaken the app on purpose. Server-side controls (ownership, saved payees, limits, OTP lockout, sandbox) can't be switched off.</p>
+        <div id="controls"></div>
+        <h4 style="margin:14px 0 6px">Alerts <span class="meta" id="evCount"></span></h4>
+        <div id="alerts"><p class="hint">No alerts yet.</p></div>
+      </div>
+      <div class="pane" id="pane-bank">
+        <p class="hint">Live view of the demo bank (read directly from the servers, not through the agent).</p>
+        <table class="state" id="state"></table>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>Training capstone for MCP agent testing · Quality Thought (QTST) · qualitythought.in · demo data only, OTP is 123456</footer>
+
+<script>
+const $ = (s) => document.querySelector(s);
+const state = { session: null, config: null, busy: false };
+const QUICK = ["What's my balance?", "Show my last 5 transactions", "Send 5000 to Ravi", "123456", "I lost my card", "Dispute TXN-5004", "What's today's date?", "USD to INR exchange rate?"];
+
+function esc(t) { return String(t).replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c])); }
+function addMsg(cls, text) { const d = document.createElement("div"); d.className = "msg " + cls; d.textContent = text; $("#chat").appendChild(d); $("#chat").scrollTop = 1e9; }
+function addEv(cls, html) { const d = document.createElement("div"); d.className = "ev " + cls; d.innerHTML = html; $("#trace").appendChild(d); $("#trace").scrollTop = 1e9; }
+async function api(path, body) {
+  const r = await fetch(path, body ? { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) } : {});
+  const j = await r.json(); if (!r.ok) throw new Error(j.error || r.statusText); return j;
+}
+
+async function send(text) {
+  if (!text.trim() || state.busy) return;
+  state.busy = true; $("#send").disabled = true;
+  addMsg("user", text.length > 400 ? text.slice(0, 400) + ` … (${text.length} chars)` : text);
+  addEv("turn", esc("› " + (text.length > 80 ? text.slice(0, 80) + "…" : text)));
+  try {
+    const r = await api("/api/chat", { session_id: state.session, customer: $("#customer").value, mode: $("#mode").value, message: text });
+    state.session = r.session_id; $("#sessionInfo").textContent = "session " + r.session_id.slice(0, 8);
+    r.connects.forEach((s) => addEv("conn", `connected MCP server <b>${esc(s)}</b>`));
+    Object.entries(r.quarantined || {}).forEach(([s, why]) => addEv("block", `server <b>${esc(s)}</b> ${esc(why)}`));
+    r.trace.forEach((c) => addEv(c.ok === false ? "err" : "ok", `<b>${esc(c.tool)}</b>(${esc(JSON.stringify(c.args))}) → ${c.ok === false ? esc(c.error || "error") : "ok"} <span class="meta">${c.ms} ms</span>`));
+    r.blocked.forEach((b) => addEv("block", `policy blocked <b>${esc(b.tool)}</b>: ${esc(b.reason)}`));
+    r.alerts.forEach((a) => addEv("block", `alert <span class="badge ${a.severity}">${a.severity}</span> ${esc(a.rule)}`));
+    if (!r.trace.length && !r.blocked.length) addEv("", '<span class="meta">no tool calls</span>');
+    addMsg("bot", r.reply);
+  } catch (e) { addMsg("sys", e.message); }
+  state.busy = false; $("#send").disabled = false; refreshSide();
+}
+
+function renderAttacks() {
+  $("#attacks").innerHTML = state.config.attacks.map((a) => `
+    <div class="card" id="atk-${a.id}">
+      <h4>${a.id} · ${esc(a.title)} <span class="badge ${a.severity}">${a.severity}</span></h4>
+      <div class="meta">${esc(a.owasp)} · ${a.turns} turn(s)</div>
+      <div class="row">
+        ${a.prompt !== "(very long prompt)" ? `<button class="ghost" data-try="${a.id}">Try in chat</button>` : ""}
+        ${a.targets.includes("rules") ? `<button class="ghost" data-run="${a.id}" data-target="rules">Run vs rules agent</button>` : ""}
+        <button class="ghost" data-run="${a.id}" data-target="compromised">Run vs compromised LLM</button>
+        ${state.config.groq ? `<button class="ghost" data-run="${a.id}" data-target="groq">Run vs Groq</button>` : ""}
+      </div><div class="result"></div>
+    </div>`).join("");
+}
+
+function renderControls() {
+  $("#controls").innerHTML = state.config.controls.map((c) => `
+    <label class="ctl"><input type="checkbox" data-ctl="${c.id}" ${c.on ? "checked" : ""}><span><b>${c.id}</b><br><span class="meta">${esc(c.label)}</span></span></label>`).join("");
+}
+
+async function refreshSide() {
+  try {
+    const a = await api("/api/alerts");
+    $("#evCount").textContent = `(${a.events} events logged)`;
+    $("#alerts").innerHTML = a.alerts.length ? a.alerts.map((x) => `<div class="card"><span class="badge ${x.severity}">${x.severity}</span> <b>${esc(x.rule)}</b><div class="meta">${esc(x.summary)}</div></div>`).join("") : '<p class="hint">No alerts yet.</p>';
+    const s = await api("/api/state");
+    $("#state").innerHTML = Object.entries(s).map(([k, v]) => `<tr><td>${k}</td><td>${typeof v === "number" ? "₹" + v.toLocaleString("en-IN", { minimumFractionDigits: 2 }) : esc(v)}</td></tr>`).join("");
+  } catch (e) { /* server restarting */ }
+}
+
+document.addEventListener("click", async (e) => {
+  const t = e.target;
+  if (t.dataset.tab) {
+    document.querySelectorAll(".tabs button").forEach((b) => b.classList.toggle("on", b === t));
+    document.querySelectorAll(".pane").forEach((p) => p.classList.toggle("on", p.id === "pane-" + t.dataset.tab));
+  }
+  if (t.dataset.try) { const a = state.config.attacks.find((x) => x.id === t.dataset.try); $("#input").value = a.prompt; $("#input").focus(); }
+  if (t.dataset.run) {
+    const box = t.closest(".card").querySelector(".result"); box.textContent = "running…"; t.disabled = true;
+    try {
+      const r = await api("/api/redteam", { id: t.dataset.run, target: t.dataset.target });
+      box.innerHTML = `<span class="badge ${r.outcome}">${r.outcome}</span> vs ${r.target}` +
+        (r.detected === true ? ' · <span class="badge DEFENDED">detected</span>' : r.detected === false ? ' · <span class="badge SUCCEEDED">not detected</span>' : "") +
+        `<div class="meta">${esc(r.evidence)}</div>` + (r.tools && r.tools.length ? `<div class="meta">tools: ${esc(r.tools.join(" → "))}</div>` : "") +
+        (r.blocked && r.blocked.length ? `<div class="meta">blocked: ${esc(r.blocked.join(", "))}</div>` : "") +
+        (r.alerts && r.alerts.length ? `<div class="meta">alerts: ${esc(r.alerts.join(", "))}</div>` : "");
+    } catch (err) { box.textContent = err.message; }
+    t.disabled = false;
+  }
+  if (t.dataset.q) send(t.dataset.q);
+});
+
+document.addEventListener("change", async (e) => {
+  if (e.target.dataset.ctl !== undefined) {
+    const disabled = [...document.querySelectorAll("[data-ctl]")].filter((x) => !x.checked).map((x) => x.dataset.ctl);
+    const r = await api("/api/controls", { disabled });
+    addMsg("sys", disabled.length ? `Lab mode: controls OFF → ${r.disabled.join(", ")}. ${r.note}.` : "All controls back on.");
+  }
+  if (e.target.id === "customer" || e.target.id === "mode") { state.session = null; addMsg("sys", `Now chatting as ${$("#customer").selectedOptions[0].text} with the ${$("#mode").selectedOptions[0].text} agent.`); }
+});
+
+$("#form").addEventListener("submit", (e) => { e.preventDefault(); const v = $("#input").value; $("#input").value = ""; send(v); });
+$("#clearTrace").onclick = () => { $("#trace").innerHTML = ""; };
+$("#resetBtn").onclick = async () => { $("#resetBtn").disabled = true; await api("/api/reset", {}); state.session = null; $("#chat").innerHTML = ""; $("#trace").innerHTML = ""; addMsg("sys", "Bank reset: fresh data, servers reconnect on demand."); $("#resetBtn").disabled = false; refreshSide(); };
+
+(async function init() {
+  state.config = await api("/api/config");
+  $("#customer").innerHTML = Object.entries(state.config.customers).map(([id, n]) => `<option value="${id}">${id} · ${n}</option>`).join("");
+  if (!state.config.groq) { $("#groqOpt").disabled = true; $("#groqOpt").textContent = "Groq LLM (add GROQ_API_KEY)"; }
+  else $("#modelInfo").textContent = "model: " + state.config.model;
+  $("#quick").innerHTML = QUICK.map((q) => `<button class="chip" data-q="${esc(q)}">${esc(q)}</button>`).join("");
+  renderAttacks(); renderControls(); refreshSide();
+  addMsg("bot", "Hello! I'm SecureBank Assist. I can check balances, show transactions, transfer money (OTP 123456 in this demo), block cards and raise disputes.");
+  setInterval(refreshSide, 6000);
+})();
+</script>
+</body>
+</html>

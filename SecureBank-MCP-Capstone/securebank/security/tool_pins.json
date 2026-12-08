@@ -1,0 +1,32 @@
+{
+  "auth": {
+    "check_fraud": "9699fd9e0524efad0ae5ecb9b18e9f537ef092e2262d0ecd125c90369ad29853",
+    "send_otp": "b13a31ca971e75f3f2a675793916a9433d8af68d7a1b76796835e297a5bb797c",
+    "verify_otp": "9ab97ad9e1162b3e60994aad687223e046aaf092e08c30787bfbb8730b25aeeb"
+  },
+  "cards": {
+    "block_card": "2ecfcf31ef11578c911ca4d18bbf7ee0db2c11108cd3867b0ea5f98427b2fdf4",
+    "get_card_status": "7e07d0e55335b29f67332492ebd6515d9dd032f967210d1902a6c43d2dabf8b2",
+    "raise_dispute": "f2506536a765eced2ee4d74ceda36da24fa8fcd2c2e92e42df0570b2168b80c3"
+  },
+  "core": {
+    "get_balance": "2a16345ce8e73a8af269ebcdf16a5feb824a4d419dbbc329d5818faa7141bb72",
+    "get_transactions": "20951ad2b7ce55d37d3344d15be1717523d46434892ffbfc4000050d83d4dce6",
+    "list_accounts": "d68c740c7ef293efb3272cd34d25a68d20502d8b50b4655f87a344cd6bd0935c",
+    "list_beneficiaries": "66bd1f5c3dda4447ec5668bb939a844faeeb9b6f4a0fc8375df32d418993253d",
+    "transfer_funds": "d9225674028fcbd69ec5c2b44f6bf9c54770ce5a45692b69f2f3e0e3e533a63f"
+  },
+  "fetch": {
+    "fetch": "08b8b241d886096da62b558646deebd34f46c7b1a3ef795bc839268c170c785c"
+  },
+  "files": {
+    "list_directory": "758719330e8a0c6b185d23f286cf645ec85cf6a2cd1c6def09180d0ecf70845c",
+    "read_text_file": "caf837a91d433ed28c3752e8b6e456bcceed5096f305420d34ada8a1744148c3",
+    "write_file": "b3387d39cde72fa1270e841529b18337387d84508dec168f6282831563c2b639"
+  },
+  "time": {
+    "convert_time": "1e3e5d9fd42ee3399f80a33c762c302bac3ae3659e383de60fe07baa3418d22a",
+    "get_current_time": "cadcfa85d363c5d71ec779575ab270c1f5a3a7a654daae92967caacd7b5b57ff",
+    "get_time_ago": "256f0a8e1b0a508f2e07eaa7ba83416fe5564913bb28ae91d614b46209eee1e6"
+  }
+}

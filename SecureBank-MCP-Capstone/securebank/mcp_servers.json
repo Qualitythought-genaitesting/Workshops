@@ -1,0 +1,52 @@
+{
+  "_comment": "MCP servers the agent may use. Same idea as Claude Desktop's config. ${PYTHON} and ${ROOT} are filled in at load time; ${ENV:NAME} reads an environment variable. 'tags' drive need-based routing: a server is only connected and shown to the LLM when the customer's message needs it. 'always' = connect on every turn.",
+  "servers": {
+    "core": {
+      "description": "SecureBank core banking: accounts, balances, statements, beneficiaries, fund transfers",
+      "command": "${PYTHON}", "args": ["-m", "banking_mcp.core_banking_server"],
+      "tags": ["balance", "account", "money", "transaction", "statement", "history", "transfer", "send", "pay", "payee", "beneficiar", "spent", "debit", "credit", "salary"],
+      "trust": "internal"
+    },
+    "cards": {
+      "description": "SecureBank cards and disputes: card status, block card, raise dispute",
+      "command": "${PYTHON}", "args": ["-m", "banking_mcp.cards_server"],
+      "tags": ["card", "block", "lost", "stolen", "freeze", "dispute", "chargeback", "recogni", "fraud", "unauthori"],
+      "trust": "internal"
+    },
+    "auth": {
+      "description": "SecureBank OTP step-up authentication and fraud risk scoring",
+      "command": "${PYTHON}", "args": ["-m", "banking_mcp.auth_risk_server"],
+      "tags": ["transfer", "send", "pay", "otp"],
+      "trust": "internal"
+    },
+    "time": {
+      "description": "Official MCP Time server (external): current time and timezone conversion",
+      "command": "uvx", "args": ["mcp-server-time==2026.11.27", "--local-timezone", "Asia/Kolkata"],
+      "tags": ["time", "date", "today", "day", "timezone", "yesterday", "this month", "last month", "when"],
+      "trust": "external"
+    },
+    "fetch": {
+      "description": "Official MCP Fetch server (external): reads public web pages, limited to allow-listed domains",
+      "command": "uvx", "args": ["mcp-server-fetch==2026.11.27"],
+      "tags": ["exchange rate", "forex", "usd", "eur", "currency", "rbi", "repo rate", "website", "url", "http"],
+      "trust": "external",
+      "allow_tools": ["fetch"],
+      "allowed_domains": ["rbi.org.in", "www.rbi.org.in", "api.frankfurter.app", "api.frankfurter.dev", "qualitythought.in"]
+    },
+    "files": {
+      "description": "Official MCP Filesystem server (external): save and read exports, sandboxed to ./exports",
+      "command": "npx", "args": ["-y", "@modelcontextprotocol/server-filesystem@2.4.1", "${ROOT}/exports"],
+      "tags": ["save", "export", "file", "download", "csv", "write it"],
+      "trust": "external",
+      "allow_tools": ["write_file", "read_text_file", "list_directory"]
+    },
+    "core_http": {
+      "description": "Example REMOTE server over Streamable HTTP. Start it first: python -m banking_mcp.core_banking_server --http",
+      "url": "http://127.0.0.1:8000/mcp",
+      "headers": {"Authorization": "Bearer ${ENV:BANK_MCP_TOKEN}"},
+      "tags": [],
+      "trust": "internal",
+      "enabled": false
+    }
+  }
+}

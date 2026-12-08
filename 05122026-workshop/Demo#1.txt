@@ -1,0 +1,149 @@
+Good Evening !!!!!
+===================
+
+Today we are trying to understand >>
+
+1. what are the pre requisites required to become a gen AI tester 
+2. what we learn in the Gen AI testing => course content 
+3. Different capstones we are discussing in the courses 
+a. one travel application 
+b. simple customer RAG for QualityThought 
+c. Banking application 
+d. Insurance application 
+e. Capital market project 
+
+4. What is human evaluation in the Gen AI testing => 
+
+You need to test the all capstone project . 
+
+200+ test cases in the sessions  => 
+50 python programs 
+
+5. What is automation in Gen AI testing - Different tools we are covering  in gen AI testing 
+6. how much coding skills required to become a Gen AI tester => we will teach all necessary coding skills from basics 
+
+7. current job market for our Gen AI testing ? 
+
+https://learn.qualitythought.in/blog/post/senior-quality-engineering-lead-optum-genai-nlp-testing
+
+two one to one meetings with me => before automation / after automation 
+3 weeks one to one 
+
+==============================================================================
+
+Pre requisites to become a Gen AI tester ! 
+
+what skills required to test the AI answers ? 
+
+a. Basic testing skills  => STLC => 
+1. how to understand requirement => Requirement analysis 
+2. Test planning 
+3. Test design  => design techniques => BVA /ECP / Decision table /error guessing 
+4. Test execution => planned testing  => 
+   Adhoc testing 
+   exploratory testing 
+5. defect template and defect life cycle 
+6. Test summary report => 
+
+b. Self learning & exploring capabilities : 
+1. We need to learn new AI trends and changes through AI or blogs 
+2. Explore you AI application on your own and try to dig more to identify hidden defects 
+
+c. Attention to detail : 
+entire requirement you need to understand or explore but do not assume anything 
+
+d. Use AI regularly for your question and answer . or use AI for your testing 
+
+e. Breaking kind of attitude : 
+
+you need to feel that ai is committed a mistake you here to identify it .
+==========================================================================
+2. content we need to learn to crack the Gen ai testing interview : 
+
+show you 2 job descriptions for your understanding
+
+a. RAG 
+b. agent applications / multi agent applications 
+c. LLM evaluation 
+d. python automation 
+
+============================================================================
+we do have 12 weeks course with following content 
+
+w1: Gen AI testing basics => vocabular of Gen AI 
+w2: Prompt Engineering => Different styles of question we are creating to ask AI => test cases for gen AI 
+    Red teaming  => security testing of Gen ai application 
+
+W3 & w4 => We will under what is RAG /Agent /Multi agent /MCP agents / Agentic RAG 
+along with the capstone projects 
+
+w5&W6 => promptfoo => a no code or low code gen ai automation tool for 
+LLM evaluation 
+prompt evaluation 
+Red teaming  => 
+Human evaluation and LLM as a judge with promptfoo 
+W7& 8 => Python => pytest 
+w9&10 => Learn RAG + agent development to create your own capstone 
+W11& 12 => RAGAS and DEEPEVAL => whitebox testing tool => unit testing tool 
+RAG application code is required to test with RAGAS 
+DEEPEVAL is testing the Agent code => unit testing tool 
+
+3 approaches : 
+
+1. human evaluation 
+2. rule based automation and metrics calculation  
+3. LLM as a judge 
+
+Blue team testing  => answer verification 
+Red teaming => security testing or attacker testing  => hijack your AI application by using red teaming 
+
+4 application types :
+RAG application 
+Agent applications 
+MCP application 
+Agentic RAG 
+
+3 automation tools 
+promptfoo => 
+DEEPEVAL 
+RAGAS 
+
+How we can use AI in your traditional testing with the help of playwright agents 
+
+we configure playwright agent in our local computer and 
+create Test plans 
+Test cases / test scripts 
+Debug the failures 
+
+playwright MCP 
+
+ollama => your own LLM => 
+
+cloud based LLM => groq => 
+
+8GB RAM  => 
+16GB 
+
+LAngchain /Langgraph 
+LAngsmith 
+
+Observability testing  => 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
