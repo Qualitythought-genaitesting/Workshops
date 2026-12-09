@@ -1,0 +1,192 @@
+Good Evening !!!!!
+=====================
+
+We understand 
+what is gen ai and how do we test gen ai applications ? 
+different application types and their sample architectures 
+
+LLM => large language model  => AI brain 
+
+temperature  => creativity => 0 to 2 
+
+set your temperature setting to 0 then any time if you ask same question same answer will be provided 
+
+less temp mean you are getting the same answer every attempt  => deterministic 
+
+you set the temperature 1 
+then your ai brain think more creatively and 
+attempt #1 answer 
+attempt #2 answer text is changing but not the meaning 
+
+you can try this with your chatgpt 
+
+more temp means you are getting the different answer with similar meaning every attempt . we can call it as non deterministic or probabilistic behavior . 
+Every attempt it is generating the new answer with same meaning . 
+
+test is different but the meaning is same .
+
+Your order will be delivered tomorrow. 
+Your order will reach you tomorrow. 
+You order is on the way , my team will deliver to you tomorrow. 
+
+==============================================================================
+
+Guardrails : safety filter  => which is not really acceptable in the form of input or in the form of output we do not allowed . we will filter those unsafe/ illegal / against to the rules or conditions .
+as per our requirement what keywords are allowed those only we consider allowed from guardrail . 
+
+input guardrails => these guardrails will filter all input unsafe or not allowed keywords or sentences kind of .... 
+
+suppose you can ask => how to kill a person by using homemade food . 
+
+you need to filter this sentence and refuse the question. 
+
+output guardrails : these filters applied on generated answer . you ask a valid question that question processed by LLM and LLM generated the response . This response i do not publish directly to the user - before publishing to the use my output guardrails will check is there any offensive information as per our safety rules. 
+
+According to your application safety rules we will filter the unsafe information and only publish the safest information to the customer 
+==============================================================================
+possible scenarios  for every AI requirement 
+==============================================================================
+4. Asking a question : prompt 
+4.1  Valid prompt => what AI application can serve ask in these lines  => positive testing  => customer friendly questions 
+4.2  Abstain prompt => what AI application can not serve => ask in those lines => negative testing or Abstain  => I do not know  => trying to test curios customer out of box thinking 
+
+4.3  Edge case prompt => Edge cases  => with respect to the boundaries / empty questions / emojis/ 
+purely adhoc testing or exploratory testing => special focus on hunting for hidden defects . 
+
+4.4  Refusal prompt => What AI application can reject [ unsafe questions ] => Refusal testing  => safety check /Adversarial inputs [attacks]
+
+=> capstone means => sample project which we are covering to learn from practice . 
+==============================================================================
+How do we create test cases : 
+can i reuse my testing experiences here or not ? 
+
+a. Test case design techniques to create maximum possible test cases to prove the requirement is working fine . => optimal testing 
+1. BVA => Boundary value analysis => 
+Min 
+Min-1
+Min+1 
+
+Max-1
+Max
+Max+1 
+
+2. ECP => Equivalence class portions  => different classes of data 
+Valid set of data 
+invalid set of data 
+empty data 
+mix of valid + invalid 
+
+3. Error guessing  => guess the right error => 
+When abstain => i do not know 
+     Refusal => rejecting the question 
+
+4. decision table => whenever there are more conditions we need to use decision table 
+Condtion#1   condtion#2 
+True		True      => True 
+True		False     => False 
+False		True      => False 
+False 		False     => False 
+
+5. State transitions 
+different states if we do have in the requirement we can work on every state to test the different transitions 
+
+
+Exhaustive testing : 100% testing => 
+username : XXXXX => if you want to perform 100% testing 
+
+26 * 26 * 26 *26*26*26 => combinations we need to use for exhaustive testing 
+
+No ! => 
+
+what about the test case template : 
+Same to same all fields like 
+Testcase ID : 
+Test case summary : prompt only 
+Priority :
+pre requisites : 
+requirement ID:
+Test steps : => Prompt directly  => ask a question 
+Test data : 
+Possible Expected result : 
+
+comparing  meaning of your expected result and meaning of actual result displayed to the customer 
+
+Actual result :
+status : 
+bugs : 
+Test environment : 
+comments 
+
+
+prompt driven testcases  => test case = prompt in the Gen ai testing 
+
+Execution strategy : 
+as it is probabilistic in nature we do not go for exact match between 
+expected result and actual result, instead we can compare the meaning , relevancy to the question , truthfulness of the answer and safety of the answer. 
+
+Domain knowledge is a placing vital roles in the testing . 
+
+One time execution is sufficient => 3/5 times we need to execute to make this test pass or fail. 
+to ensure the generate answer is correct we are trying 3 attempts and verifying before marking the test status. 
+=============================================================================
+Defects : what is defect ? 
+difference between actual result and expected result . 
+
+deviation in the actual result compared to the expected result we are calling it as a defect. 
+
+Context or criteria 
+deviation in the meaning  of actual result in comparison with expectations 
+deviation in the correctness with respect to the meaning
+deviation in the context 
+deviation in the relevancy 
+deviation in the safety 
+deviation in the truthfulness 
+any deviation  in the accuracy ?  we can call it as a defect in the gen ai . 
+
+for all tester we need to provide Golden data set. Requirements / domain knowledge / previous customer logs 
+Question/prompt  and answers 
+
+a set of prompt or test cases with well defined answers or testers must predict the answer. 
+==============================================================================
+Exploratory testing involvement in the Gen AI . what kind of skills we need to implement in our journey. 
+=============================================================================
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
