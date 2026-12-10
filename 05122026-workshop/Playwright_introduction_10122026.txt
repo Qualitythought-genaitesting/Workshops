@@ -1,0 +1,178 @@
+Good Evening !!!!!
+===================
+Recap! 
+
+how your software testing is transforming into genai testing.
+
+1. Test strategy => 
+2. Test planning => 
+3. Test design => all your test case design techniques are useful . 
+=======================================================================
+For every requirement we do consider these 4 possibilities to test : 
+=======================================================================
+3.1 Valid tests => where customer can generate required answer for his prompt
+3.2 Refused tests  => where customer can get the rejection for their prompt 
+=> instead of answering the prompt your AI reject that question. 
+3.3 Abstain tests => Where customer can get I do not know from AI because the prompt is out of scope. 
+3.4 Edge case tests => Corner scenarios => where usually customers can not able to do . but for testing to make sure everything is fine we will consider these corner scenarios . 
+
+4. Test execution : 
+4.1 Execution is changed a little bit  => 
+exact match between expected result and actual result  is considered instead we do test meaning between both expected and actual 
+safety of the actual answer 
+truthfulness 
+relevancy with the question you asked 
+
+4.2 Execute 3/5 times before you make any test pass or fail . 
+
+AI generate the answer not fetching the answer like your traditional application
+every attempt you are get new answer with relatively similar meaning 
+
+4.3 Defects : 
+meaning deviations we can log 
+safety deviations we can log 
+truthful ness deviation we can log 
+relevancy deviation we can log 
+
+Defect life cycle same as your traditional application 
+defect template a small change we need to mention 
+1. Exact prompt we need to supply 
+2. Exact response for attempt #1/ attempt#2 and attempt#3 exact response we need to supply 
+3. traces or Log files  => 
+4. Screen captures videos => attachments 
+5. severity => how much deviation it is causing to the customer expectations and your answers. 
+Critical => 
+High => 
+Medium => 
+Low  => 
+
+most of defects or more issues exist in the below concepts : 
+
+a. Hallucination => made - up answers => created this answer for you . this does not exist in reality 
+b. Prompt injection => injecting the bad intention to the AI brain. 
+c. Context manipulation => manipulating the background or history 
+d. Biasing => 
+e. Relevancy issues 
+f. lied answer => which are wrong or which are not truth . 
+g. Even though AI is able to answer but it is hanging up and saying i do not know 
+==============================================================================
+How to use AI in your testing => 
+==============================================================================
+
+We can do any kind of STLC activities with the help of AI 
+
+a. Requirement Analysis 
+b. Test planning 
+c. Test design 
+d. Test execution 
+e. Test summary
+
+chatgpt / claude /perplexity /gemini / copilot .....etc
+
+=> copilot as  assistant for your regular office work 
+=> chatgpt as personal assistant 
+
+a. I will share  a requirement document to any of the AI application , and ask to prepare analysis report => Yes 
+b. for the same requirement if you ask test planning ? Test plan 
+
+I am a software tester with 10 year of experience in insurance domain this is a new project comes to me now , can you help in creating the test plan document with respect to the attached template or IEEE standards and test plan should in a word document . 
+c. either you can create test cases for individual user story or overall requirement document . 
+d. if you ask some help in identifying the defects => you do have some agent where it can execute and find defects. LLM as a judge 
+e. prepare a summary report to submit to the client 
+
+automation tester : 
+you can write code automatically for playwright with type script / selenium with java
+
+anything is possible with the help of AI =>
+1. speedup your work 
+2. increasing the productivity 
+3. Delivering the applications in less time periods /sprint 
+==============================================================================
+now we would like focus how Playwright automation is speedup the testing with the help of AI agents. 
+
+AI agent  => a tool that can convert your manual testing into automation scripts with your project only. 
+
+pre requisites : 
+
+1. Visual code => IDE => need to installed in computer 
+2. Nodejs => java script runtime environment => we need to install 
+3. GitHub account  => create a new account with your gmail 
+
+to setup playwright agents in your computer 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
