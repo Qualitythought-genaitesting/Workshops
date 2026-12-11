@@ -1,0 +1,96 @@
+Good Evening !!!!!
+===================
+how to automate A web application without knowing any coding ! 
+
+with the help of playwright agents we can automate a website without knowing any coding or automation. Agent will do everything for you 
+
+a. Test planning  agent  => test plan with scenarios 
+b. Test generation agent  => test scripts for your manual test cases 
+c. healing agent  => debugging agent  => a test script is failed agent will look into it and able to fix the problem and majorly make it pass changing necessary code. 
+
+We need to setup prerequisites 
+
+1. VScode 
+2. Nodejs 
+3. GitHub => GitHub copilot free ai tokens we are using to work with Playwirght agents 
+
+4. I have shared a pdf document in the same GitHub link to help you to setup the playwright 
+
+how to setup playwright agents in your local computer:
+
+1. Open the VSCode >> file menu >> open Folder  >> crate a New folder and supply here 
+2. VSCODE opened  will work on this folder 
+3. open the terminal and check node is installed or not
+PS C:\Users\PC\Documents\GitHub\Workshops\05122026-workshop\Playwright_Agents> node -v
+v24.22.0
+PS C:\Users\PC\Documents\GitHub\Workshops\05122026-workshop\Playwright_Agents> 
+4. open the playwright website - https://playwright.dev/
+with in this website click on Docs >> travel to installation 
+npm init playwright@latest
+npm => node package manager which is used to download packages from the npmjs.com 
+init  => initialize the project or install and setup also will be done 
+
+playwright => the package or a tool we are installing 
+@latest  => every moment we used to install the latest version available in the repo
+
+package.json  => is a placeholder to keep all your packages with their version number. 
+npm install 
+
+playwrightconfig.ts => driver script for your entire playwright 
+
+
+playwright installation and setup is done. Now we are able to execute any playwright test. 
+
+Next => how to setup agents => 
+
+1. GitHub configuration with in the vscode 
+open the VSCODE >> personal info icon >> Login 
+
+2. Click on Chat icon  => to open the copilot in the VSCODE 
+
+in dropdown you can see 2 options 
+
+ask  => RAG => you ask me a question and  i will reply with answer 
+agent => agent application => it perform task 
+
+
+3. setting up the playwright agents into your VSCODE.
+
+playwright MCP server we need to setup in your local computer to connect with browser and your playwright tools . 
+=> bridge the tools and browser we need to plug => MCP server 
+Playwright provided a server to establish the connecting between playwright tools and a browser. 
+
+🎭 planner explores the app and produces a Markdown test plan
+🎭 generator transforms the Markdown plan into the Playwright Test files
+🎭 healer executes the test suite and automatically repairs failing tests
+
+install agents or initialize agents in the terminal with the help of below command.
+
+npx playwright init-agents --loop=vscode
+
+next restart VSCODE
+
+navigate to => .GitHub >> agents  >> 3 agents
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

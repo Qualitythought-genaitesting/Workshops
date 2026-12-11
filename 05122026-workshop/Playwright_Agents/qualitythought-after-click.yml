@@ -1,0 +1,1488 @@
+- generic [ref=e1] [box=0,0,1280,720]:
+  - link "Skip to content" [ref=e2] [cursor=pointer] [box=-1,-160001,1,1]:
+    - /url: "#content"
+  - banner [ref=e3] [box=0,0,1280,71]:
+    - generic [ref=e6] [box=32,10,1200,56]:
+      - link [ref=e8] [cursor=pointer] [box=42,20,107,36]:
+        - /url: ""
+        - img "Quality Thought - Logo" [ref=e9] [box=42,20,107,36]
+      - generic [ref=e11] [box=150,16,1073,44]:
+        - navigation "Global Menu" [ref=e13] [box=295,16,753,44]:
+          - generic "Menu Toggle" [ref=e14] [box=295,16,753,44]:
+            - list [ref=e15] [box=295,16,753,44]:
+              - listitem [ref=e16] [box=295,16,84,44]:
+                - generic [ref=e17] [cursor=pointer] [box=295,16,84,44]:
+                  - generic [ref=e18] [box=295,26,65,24]: Courses
+                  - button "Open Courses" [ref=e20] [box=369,26,11,24]
+              - listitem [ref=e25] [box=407,16,171,44]:
+                - generic [ref=e26] [cursor=pointer] [box=407,16,171,44]:
+                  - generic [ref=e27] [box=407,26,152,24]: Upcoming Batches
+                  - button "Open Upcoming Batches" [ref=e29] [box=567,26,11,24]
+              - listitem [ref=e34] [box=605,16,101,44]:
+                - generic [ref=e35] [cursor=pointer] [box=605,16,101,44]:
+                  - generic [ref=e36] [box=605,26,82,24]: Resources
+                  - button "Open Resources" [ref=e38] [box=695,26,11,24]
+              - listitem [ref=e43] [box=733,16,108,44]:
+                - generic [ref=e44] [cursor=pointer] [box=733,16,108,44]:
+                  - generic [ref=e45] [box=733,26,89,24]: Our Entities
+                  - button "Open Our Entities" [ref=e47] [box=831,26,11,24]
+              - listitem [ref=e52] [box=869,16,94,44]:
+                - generic [ref=e53] [cursor=pointer] [box=869,16,94,44]:
+                  - generic [ref=e54] [box=869,26,75,24]: Branches
+                  - button "Open Branches" [ref=e56] [box=952,26,11,24]
+              - listitem [ref=e61] [box=990,16,59,44]:
+                - generic [ref=e62] [cursor=pointer] [box=990,16,59,44]:
+                  - generic [ref=e63] [box=990,26,40,24]: More
+                  - button "Open More" [ref=e65] [box=1038,26,11,24]
+        - link "+91 9963486280" [ref=e71] [cursor=pointer] [box=1072,16,151,44]:
+          - /url: tel:+91%209963486280
+  - generic [ref=e74] [box=0,-1,1280,6535]:
+    - generic [ref=e76] [box=40,-1,1200,809]:
+      - heading "Learn skills. Build expertise. Grow your career." [level=1] [ref=e78] [box=40,189,900,104]: Learn skills. Build expertise.Grow your career.
+      - paragraph [ref=e80] [box=40,315,680,48]: Expert-led master classes, hands-on workshops, intensive boot camps and hackathons in Hyderabad.
+      - link "Join a Free Master Class" [ref=e83] [cursor=pointer] [box=40,397,240,49]:
+        - /url: "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY2ODk3IiwidG9nZ2xlIjpmYWxzZX0%3D"
+      - generic [ref=e89] [box=40,497,1200,240]:
+        - region "Hero events" [ref=e90] [box=40,497,1200,240]:
+          - generic [ref=e91] [box=-2400,497,1200,214]:
+            - group [aria-hidden] [ref=e92] [box=-2400,497,1200,214]:
+              - link [ref=e94] [cursor=pointer] [box=-2400,497,1200,214]:
+                - /url: gen-ai/
+                - generic [ref=e95] [box=-2379,558,64,92]:
+                  - generic [ref=e96] [box=-2358,575,22,13]: Dec
+                  - generic [ref=e98] [box=-2359,590,23,26]: "21"
+                  - generic [ref=e100] [box=-2368,619,41,13]: Monday
+                - generic [ref=e102] [box=-2283,544,1063,120]:
+                  - generic [ref=e103] [box=-2283,544,1063,16]: Free demo
+                  - heading [level=2] [ref=e106] [box=-2283,567,1063,27]: Free Gen AI Development demo, Dec 21
+                  - paragraph [ref=e108] [box=-2283,604,1063,23]: See Generative AI in action in a free live demo of our Gen AI Development course, led by our Gen AI trainers.
+                  - list [ref=e110] [box=-2288,640,1073,24]:
+                    - listitem [ref=e111] [box=-2283,640,184,24]
+                    - listitem [ref=e116] [box=-2089,640,248,24]
+            - group [aria-hidden] [ref=e2404] [box=-1180,497,1200,214]:
+              - link [ref=e2405] [cursor=pointer] [box=-1180,497,1200,214]:
+                - /url: https://www.youtube.com/watch?v=5ZhpG9GohDk
+                - generic [ref=e124] [box=-1159,558,64,92]:
+                  - generic [ref=e127] [box=-1149,600,44,22]: ₹10L
+                  - generic [ref=e129] [box=-1146,624,38,13]: Reward
+                - generic [ref=e131] [box=-1063,544,805,120]:
+                  - generic [ref=e132] [box=-1063,544,805,16]: Student story
+                  - heading [level=2] [ref=e2407] [box=-1063,567,805,27]: Meta rewarded our student ₹10 Lakhs
+                  - paragraph [ref=e137] [box=-1063,604,805,23]: Rishikesh found an Instagram security bug during our Cyber Security course.
+                  - list [ref=e139] [box=-1068,640,815,24]:
+                    - listitem [ref=e140] [box=-1063,640,173,24]
+                    - listitem [ref=e145] [box=-880,640,140,24]
+            - group "2 / 3" [ref=e2409] [box=40,497,1200,214]:
+              - link "Dec 13 Sunday Upcoming event Free scholarship test, up to 100% off Online & offline test for AI/ML with Data Science, Data Analytics with Gen-AI, Cyber Security with AI, Azure Data Engineer and AI & Claude training. Dec 13, 2026 (Sunday) 10:30 AM · Online & offline" [ref=e2410] [cursor=pointer] [box=40,497,1200,214]:
+                - /url: https://join.qualitythought.in/scholarship-test-2026/
+                - generic [ref=e155] [box=61,558,64,92]:
+                  - generic [ref=e156] [box=82,575,22,13]: Dec
+                  - generic [ref=e158] [box=81,590,22,26]: "13"
+                  - generic [ref=e160] [box=74,619,37,13]: Sunday
+                - generic [ref=e162] [box=157,544,1063,120]:
+                  - generic [ref=e163] [box=157,544,1063,16]: Upcoming event
+                  - heading "Free scholarship test, up to 100% off" [level=2] [ref=e2411] [box=157,567,1063,27]
+                  - paragraph [ref=e168] [box=157,604,1063,23]: Online & offline test for AI/ML with Data Science, Data Analytics with Gen-AI, Cyber Security with AI, Azure Data Engineer and AI & Claude training.
+                  - list [ref=e170] [box=152,640,1073,24]:
+                    - listitem [ref=e171] [box=157,640,178,24]
+                    - listitem [ref=e176] [box=345,640,213,24]
+            - group [aria-hidden] [ref=e181] [box=1260,497,1200,214]:
+              - link [ref=e183] [cursor=pointer] [box=1260,497,1200,214]:
+                - /url: gen-ai/
+                - generic [ref=e184] [box=1281,558,64,92]:
+                  - generic [ref=e185] [box=1302,575,22,13]: Dec
+                  - generic [ref=e187] [box=1301,590,23,26]: "21"
+                  - generic [ref=e189] [box=1292,619,41,13]: Monday
+                - generic [ref=e191] [box=1377,544,1063,120]:
+                  - generic [ref=e192] [box=1377,544,1063,16]: Free demo
+                  - heading [level=2] [ref=e195] [box=1377,567,1063,27]: Free Gen AI Development demo, Dec 21
+                  - paragraph [ref=e197] [box=1377,604,1063,23]: See Generative AI in action in a free live demo of our Gen AI Development course, led by our Gen AI trainers.
+                  - list [ref=e199] [box=1372,640,1073,24]:
+                    - listitem [ref=e200] [box=1377,640,184,24]
+                    - listitem [ref=e205] [box=1571,640,248,24]
+            - group [aria-hidden] [ref=e210] [box=2480,497,1200,214]:
+              - link [ref=e212] [cursor=pointer] [box=2480,497,1200,214]:
+                - /url: https://www.youtube.com/watch?v=5ZhpG9GohDk
+                - generic [ref=e213] [box=2501,558,64,92]:
+                  - generic [ref=e216] [box=2511,600,44,22]: ₹10L
+                  - generic [ref=e218] [box=2514,624,38,13]: Reward
+                - generic [ref=e220] [box=2597,544,805,120]:
+                  - generic [ref=e221] [box=2597,544,805,16]: Student story
+                  - heading [level=2] [ref=e224] [box=2597,567,805,27]: Meta rewarded our student ₹10 Lakhs
+                  - paragraph [ref=e226] [box=2597,604,805,23]: Rishikesh found an Instagram security bug during our Cyber Security course.
+                  - list [ref=e228] [box=2592,640,815,24]:
+                    - listitem [ref=e229] [box=2597,640,173,24]
+                    - listitem [ref=e234] [box=2780,640,140,24]
+        - generic [ref=e241] [box=-560,729,1200,8]:
+          - button "Go to slide 1" [ref=e242] [cursor=pointer] [box=8,729,8,8]
+          - button "Go to slide 2" [ref=e243] [cursor=pointer] [box=36,729,8,8]
+          - button "Go to slide 3" [ref=e244] [cursor=pointer] [box=64,729,8,8]
+    - generic [ref=e246] [box=40,809,1200,781]:
+      - heading "Sathya Raj on Quality Thought Excellence" [level=2] [ref=e248] [box=40,865,1200,42]
+      - paragraph [ref=e250] [box=369,916,541,27]: Hear what the acclaimed actor has to say about our training and results.
+      - iframe [ref=e253] [box=160,964,960,540]:
+        - /baseURI: https://www.youtube.com/embed/xsEh62xxp9Y?controls=1&rel=0&playsinline=1&cc_load_policy=0&autoplay=1&enablejsapi=1&origin=https%3A%2F%2Fqualitythought.in&widgetid=1&forigin=https%3A%2F%2Fqualitythought.in%2F&aoriginsup=1&vf=1
+        - generic [ref=f7e1] [box=0,0,1440,810]:
+          - generic "YouTube Video Player" [ref=f7e3] [box=0,0,1440,810]
+          - button "Show player controls" [ref=f7e97] [cursor=pointer] [box=0,0,12,12]
+    - generic [ref=e255] [box=40,1590,1200,676]:
+      - heading "Trending Courses" [level=2] [ref=e257] [box=40,1646,1200,42]
+      - paragraph [ref=e259] [box=435,1697,410,27]: Master in-demand skills with our specialized programs
+      - generic [ref=e260] [box=40,1745,1200,415]:
+        - generic [ref=e261] [box=25,1745,300,415]:
+          - generic [ref=e262] [box=26,1745,299,150]: Most Popular
+          - generic [ref=e267] [box=26,1895,299,264]:
+            - generic [ref=e270] [box=36,1905,168,51]:
+              - heading "Gen AI Development" [level=3] [ref=e271] [box=36,1913,168,22]
+              - paragraph [ref=e272] [box=36,1935,168,21]: Build with Generative AI
+            - list [ref=e274] [box=36,1966,279,114]:
+              - listitem [ref=e275] [box=36,1966,279,26]:
+                - generic [ref=e279] [box=58,1966,169,21]: Industry Expert Instructors
+              - listitem [ref=e280] [box=36,1997,279,26]:
+                - generic [ref=e284] [box=58,1997,216,21]: Mock Interviews & Career Support
+              - listitem [ref=e285] [box=36,2028,279,26]:
+                - generic [ref=e289] [box=58,2028,216,21]: Mock Interviews & Career Support
+              - listitem [ref=e290] [box=36,2059,279,21]:
+                - generic [ref=e294] [box=58,2059,169,21]: Industry Expert Instructors
+            - link "View Course Details" [ref=e296] [cursor=pointer] [box=46,2100,259,39]:
+              - /url: gen-ai/
+        - generic [ref=e302] [box=335,1745,300,415]:
+          - generic [ref=e303] [box=336,1745,299,150]: Fast Growing
+          - generic [ref=e309] [box=336,1895,299,264]:
+            - generic [ref=e312] [box=346,1905,132,51]:
+              - heading "Cyber Security" [level=3] [ref=e313] [box=346,1913,132,22]
+              - paragraph [ref=e314] [box=346,1935,132,21]: Protect Digital Assets
+            - list [ref=e316] [box=346,1966,279,114]:
+              - listitem [ref=e317] [box=346,1966,279,26]:
+                - generic [ref=e321] [box=368,1966,148,21]: Online / Offline Classes
+              - listitem [ref=e322] [box=346,1997,279,26]:
+                - generic [ref=e326] [box=368,1997,157,21]: Job Oriented Curriculum
+              - listitem [ref=e327] [box=346,2028,279,26]:
+                - generic [ref=e331] [box=368,2028,216,21]: Mock Interviews & Career Support
+              - listitem [ref=e332] [box=346,2059,279,21]:
+                - generic [ref=e336] [box=368,2059,153,21]: Hands-on Security Labs
+            - link "View Course Details" [ref=e338] [cursor=pointer] [box=356,2100,259,39]:
+              - /url: cyber-security-training/
+        - generic [ref=e344] [box=645,1745,300,415]:
+          - generic [ref=e345] [box=646,1745,299,150]: High Demand
+          - generic [ref=e351] [box=646,1895,299,264]:
+            - generic [ref=e354] [box=656,1905,156,51]:
+              - heading "Data Science" [level=3] [ref=e355] [box=656,1913,156,22]
+              - paragraph [ref=e356] [box=656,1935,156,21]: Unlock Intelligent Insights
+            - list [ref=e358] [box=656,1966,279,114]:
+              - listitem [ref=e359] [box=656,1966,279,26]:
+                - generic [ref=e363] [box=678,1966,148,21]: Online / Offline Classes
+              - listitem [ref=e364] [box=656,1997,279,26]:
+                - generic [ref=e368] [box=678,1997,157,21]: Job Oriented Curriculum
+              - listitem [ref=e369] [box=656,2028,279,26]:
+                - generic [ref=e373] [box=678,2028,216,21]: Mock Interviews & Career Support
+              - listitem [ref=e374] [box=656,2059,279,21]:
+                - generic [ref=e378] [box=678,2059,178,21]: Multi-Platform Certification
+            - link "View Course Details" [ref=e380] [cursor=pointer] [box=666,2100,259,39]:
+              - /url: data-science-training/
+        - generic [ref=e386] [box=955,1745,300,415]:
+          - generic [ref=e387] [box=956,1745,299,150]: High Demand
+          - generic [ref=e393] [box=956,1895,299,264]:
+            - generic [ref=e396] [box=966,1905,169,51]:
+              - heading "Cloud Data Engineer" [level=3] [ref=e397] [box=966,1913,169,22]
+              - paragraph [ref=e398] [box=966,1935,169,21]: Build Cloud Data Pipelines
+            - list [ref=e400] [box=966,1966,279,114]:
+              - listitem [ref=e401] [box=966,1966,279,26]:
+                - generic [ref=e405] [box=988,1966,148,21]: Online / Offline Classes
+              - listitem [ref=e406] [box=966,1997,279,26]:
+                - generic [ref=e410] [box=988,1997,157,21]: Job Oriented Curriculum
+              - listitem [ref=e411] [box=966,2028,279,26]:
+                - generic [ref=e415] [box=988,2028,216,21]: Mock Interviews & Career Support
+              - listitem [ref=e416] [box=966,2059,279,21]:
+                - generic [ref=e420] [box=988,2059,169,21]: Industry Expert Instructors
+            - link "View Course Details" [ref=e422] [cursor=pointer] [box=976,2100,259,39]:
+              - /url: google-cloud-platform-training/
+    - generic [ref=e429] [box=40,2266,1200,852]:
+      - heading "Featured Courses" [level=2] [ref=e431] [box=40,2322,1200,42]
+      - paragraph [ref=e433] [box=248,2374,783,27]: Industry-aligned curriculum designed by experts with 17+ years experience. Start your tech career today.
+      - generic [ref=e434] [box=40,2421,1200,611]:
+        - generic [ref=e435] [box=40,2421,384,288]:
+          - list [ref=e437] [box=55,2436,354,27]:
+            - listitem [ref=e438] [box=55,2436,354,27]:
+              - generic [ref=e442] [box=80,2436,130,27]: Full-Stack Java
+          - list [ref=e444] [box=47,2478,188,23]:
+            - listitem [ref=e445] [box=55,2478,84,23]:
+              - generic [ref=e449] [box=74,2478,66,23]: 5 Months
+            - listitem [ref=e450] [box=155,2478,72,23]:
+              - generic [ref=e454] [box=174,2478,53,23]: 2,500+
+          - paragraph [ref=e456] [box=55,2515,354,45]: Master Java, Spring Boot, Microservices, React, and AWS deployment with real projects.
+          - generic [ref=e457] [box=55,2575,354,24]:
+            - list [ref=e459] [box=63,2577,68,20]:
+              - listitem [ref=e460] [box=63,2577,68,20]:
+                - generic [ref=e461] [box=63,2577,68,20]: Spring Boot
+            - list [ref=e463] [box=152,2577,78,20]:
+              - listitem [ref=e464] [box=152,2577,78,20]:
+                - generic [ref=e465] [box=152,2577,78,20]: Microservices
+            - list [ref=e467] [box=251,2577,27,20]:
+              - listitem [ref=e468] [box=251,2577,27,20]:
+                - generic [ref=e469] [box=251,2577,27,20]: AWS
+            - list [ref=e471] [box=300,2577,33,20]:
+              - listitem [ref=e472] [box=300,2577,33,20]:
+                - generic [ref=e473] [box=300,2577,33,20]: React
+          - generic [ref=e474] [box=55,2614,354,18]:
+            - img "Rated 4 out of 4" [ref=e477] [box=55,2615,64,16]
+            - paragraph [ref=e507] [box=134,2614,103,18]:
+              - strong [ref=e508] [box=134,2615,20,15]: "4.8"
+              - text: (500+ students)
+          - link "View Course Details" [ref=e510] [cursor=pointer] [box=55,2647,354,47]:
+            - /url: full-stack-java-training-in-hyderabad/
+        - generic [ref=e516] [box=434,2421,384,288]:
+          - list [ref=e518] [box=449,2436,354,27]:
+            - listitem [ref=e519] [box=449,2436,354,27]:
+              - generic [ref=e523] [box=474,2436,176,27]: Quantum Computing
+          - list [ref=e525] [box=441,2479,178,23]:
+            - listitem [ref=e526] [box=449,2479,85,23]:
+              - generic [ref=e530] [box=468,2479,66,23]: 4 Months
+            - listitem [ref=e531] [box=550,2479,61,23]:
+              - generic [ref=e535] [box=569,2479,42,23]: 400+
+          - paragraph [ref=e540] [box=449,2517,354,42]: Gain a solid foundation in quantum mechanics, linear algebra, and quantum information theory.
+          - generic [ref=e541] [box=449,2574,354,24]:
+            - list [ref=e543] [box=457,2576,92,20]:
+              - listitem [ref=e544] [box=457,2576,92,20]:
+                - generic [ref=e545] [box=457,2576,92,20]: Quantum Gates
+            - list [ref=e547] [box=570,2576,38,20]:
+              - listitem [ref=e548] [box=570,2576,38,20]:
+                - generic [ref=e549] [box=570,2576,38,20]: Qubits
+            - list [ref=e551] [box=629,2576,120,20]:
+              - listitem [ref=e552] [box=629,2576,120,20]:
+                - generic [ref=e553] [box=629,2576,120,20]: Quantum Algorithms
+          - generic [ref=e554] [box=449,2613,354,18]:
+            - img "Rated 4 out of 4" [ref=e557] [box=449,2614,64,16]
+            - paragraph [ref=e587] [box=528,2613,103,18]:
+              - strong [ref=e588] [box=528,2614,20,15]: "4.8"
+              - text: (500+ students)
+          - link "View Course Details" [ref=e590] [cursor=pointer] [box=449,2646,354,47]:
+            - /url: quantum-computing-training/
+        - generic [ref=e596] [box=828,2421,384,288]:
+          - list [ref=e598] [box=843,2436,354,27]:
+            - listitem [ref=e599] [box=843,2436,354,27]:
+              - generic [ref=e603] [box=868,2436,122,27]: Gen AI Testing
+          - list [ref=e605] [box=835,2478,189,23]:
+            - listitem [ref=e606] [box=843,2478,84,23]:
+              - generic [ref=e610] [box=862,2478,66,23]: 3 Months
+            - listitem [ref=e611] [box=943,2478,73,23]:
+              - generic [ref=e615] [box=962,2478,54,23]: 3,000+
+          - paragraph [ref=e617] [box=843,2515,354,45]: learn to evaluate AI models, identify bugs, and maintain the ethical running of AI systems
+          - generic [ref=e618] [box=843,2575,354,24]:
+            - list [ref=e620] [box=851,2577,56,20]:
+              - listitem [ref=e621] [box=851,2577,56,20]:
+                - generic [ref=e622] [box=851,2577,56,20]: AI models
+            - list [ref=e624] [box=928,2577,81,20]:
+              - listitem [ref=e625] [box=928,2577,81,20]:
+                - generic [ref=e626] [box=928,2577,81,20]: Bug Detection
+            - list [ref=e628] [box=1031,2577,61,20]:
+              - listitem [ref=e629] [box=1031,2577,61,20]:
+                - generic [ref=e630] [box=1031,2577,61,20]: AI systems
+          - generic [ref=e631] [box=843,2614,354,18]:
+            - img "Rated 4 out of 4" [ref=e634] [box=843,2615,64,16]
+            - paragraph [ref=e664] [box=922,2614,113,18]:
+              - strong [ref=e665] [box=922,2615,19,15]: "4.9"
+              - text: (2,500+ students)
+          - link "View Course Details" [ref=e667] [cursor=pointer] [box=843,2647,354,47]:
+            - /url: ai-testing-training-course/
+        - generic [ref=e673] [box=40,2719,384,312]:
+          - list [ref=e675] [box=55,2735,354,27]:
+            - listitem [ref=e676] [box=55,2735,354,27]:
+              - generic [ref=e680] [box=85,2735,242,27]: Full Stack Python with Gen AI
+          - list [ref=e682] [box=47,2778,186,23]:
+            - listitem [ref=e683] [box=55,2778,85,23]:
+              - generic [ref=e687] [box=74,2778,66,23]: 4 Months
+            - listitem [ref=e688] [box=156,2778,69,23]:
+              - generic [ref=e692] [box=175,2778,50,23]: 1,200+
+          - paragraph [ref=e694] [box=55,2817,354,68]: Master Python, Django, REST APIs, Frontend Development, Databases, and Generative AI integration to build end-to-end applications.
+          - generic [ref=e695] [box=55,2901,354,24]:
+            - list [ref=e697] [box=63,2903,41,20]:
+              - listitem [ref=e698] [box=63,2903,41,20]:
+                - generic [ref=e699] [box=63,2903,41,20]: Python
+            - list [ref=e701] [box=125,2903,42,20]:
+              - listitem [ref=e702] [box=125,2903,42,20]:
+                - generic [ref=e703] [box=125,2903,42,20]: Django
+            - list [ref=e705] [box=188,2903,25,20]:
+              - listitem [ref=e706] [box=188,2903,25,20]:
+                - generic [ref=e707] [box=188,2903,25,20]: SQL
+            - list [ref=e709] [box=234,2903,58,20]:
+              - listitem [ref=e710] [box=234,2903,58,20]:
+                - generic [ref=e711] [box=234,2903,58,20]: REST APIs
+            - list [ref=e713] [box=313,2903,39,20]:
+              - listitem [ref=e714] [box=313,2903,39,20]:
+                - generic [ref=e715] [box=313,2903,39,20]: Gen AI
+          - generic [ref=e716] [box=55,2940,354,20]:
+            - paragraph [ref=e718] [box=150,2940,259,20]:
+              - strong [ref=e719] [box=150,2942,21,17]: "4.6"
+              - text: (1,400+ students)
+            - img "Rated 5 out of 5" [ref=e722] [box=55,2942,80,16]
+          - link "View Course Details" [ref=e759] [cursor=pointer] [box=55,2976,354,39]:
+            - /url: advanced-python-training-in-hyderabad/
+        - generic [ref=e765] [box=434,2719,384,312]:
+          - list [ref=e767] [box=449,2737,354,27]:
+            - listitem [ref=e768] [box=449,2737,354,27]:
+              - generic [ref=e772] [box=479,2737,238,27]: DevOps & Cloud Engineering
+          - list [ref=e774] [box=441,2783,189,23]:
+            - listitem [ref=e775] [box=449,2783,85,23]:
+              - generic [ref=e779] [box=468,2783,66,23]: 4 Months
+            - listitem [ref=e780] [box=550,2783,72,23]:
+              - generic [ref=e784] [box=569,2783,53,23]: 2,800+
+          - paragraph [ref=e786] [box=449,2823,354,45]: Master CI/CD pipelines, Docker, Kubernetes, AWS, Azure, and infrastructure automation.
+          - generic [ref=e787] [box=449,2887,354,24]:
+            - list [ref=e789] [box=457,2889,42,20]:
+              - listitem [ref=e790] [box=457,2889,42,20]:
+                - generic [ref=e791] [box=457,2889,42,20]: Docker
+            - list [ref=e793] [box=520,2889,66,20]:
+              - listitem [ref=e794] [box=520,2889,66,20]:
+                - generic [ref=e795] [box=520,2889,66,20]: Kubernetes
+            - list [ref=e797] [box=606,2889,27,20]:
+              - listitem [ref=e798] [box=606,2889,27,20]:
+                - generic [ref=e799] [box=606,2889,27,20]: AWS
+            - list [ref=e801] [box=655,2889,60,20]:
+              - listitem [ref=e802] [box=655,2889,60,20]:
+                - generic [ref=e803] [box=655,2889,60,20]: Terraform
+          - generic [ref=e804] [box=449,2928,354,20]:
+            - paragraph [ref=e806] [box=544,2928,259,20]:
+              - strong [ref=e807] [box=544,2930,21,17]: "4.6"
+              - text: (1,400+ students)
+            - img "Rated 5 out of 5" [ref=e810] [box=449,2930,80,16]
+          - link "View Course Details" [ref=e847] [cursor=pointer] [box=449,2966,354,47]:
+            - /url: multi-cloud-engineer-training/
+        - generic [ref=e853] [box=828,2719,384,312]:
+          - list [ref=e855] [box=843,2734,354,27]:
+            - listitem [ref=e856] [box=843,2734,354,27]:
+              - generic [ref=e860] [box=873,2734,256,27]: Playwright Automation Testing
+          - list [ref=e862] [box=835,2776,188,23]:
+            - listitem [ref=e863] [box=843,2776,84,23]:
+              - generic [ref=e867] [box=862,2776,66,23]: 3 Months
+            - listitem [ref=e868] [box=943,2776,72,23]:
+              - generic [ref=e872] [box=962,2776,53,23]: 2,600+
+          - paragraph [ref=e874] [box=843,2814,354,68]: Master Playwright automation testing with JavaScript/TypeScript, end-to-end testing, API testing, test frameworks, and CI/CD integration.
+          - generic [ref=e875] [box=843,2896,354,24]:
+            - list [ref=e877] [box=851,2898,75,20]:
+              - listitem [ref=e878] [box=851,2898,75,20]:
+                - generic [ref=e879] [box=851,2898,75,20]: JavaScript
+            - list [ref=e881] [box=947,2898,61,20]:
+              - listitem [ref=e882] [box=947,2898,61,20]:
+                - generic [ref=e883] [box=947,2898,61,20]: TypeScript
+            - list [ref=e885] [box=1029,2898,64,20]:
+              - listitem [ref=e886] [box=1029,2898,64,20]:
+                - generic [ref=e887] [box=1029,2898,64,20]: API Testing
+          - generic [ref=e888] [box=843,2935,354,20]:
+            - paragraph [ref=e890] [box=938,2935,259,20]:
+              - strong [ref=e891] [box=938,2936,21,17]: "4.6"
+              - text: (1,400+ students)
+            - img "Rated 5 out of 5" [ref=e894] [box=843,2936,80,16]
+          - link "View Course Details" [ref=e931] [cursor=pointer] [box=843,2969,354,47]:
+            - /url: playwright/
+    - generic [ref=e938] [box=40,3118,1200,605]:
+      - heading "Choose Your Learning Journey" [level=5] [ref=e940] [box=40,3174,1200,42]
+      - paragraph [ref=e944] [box=437,3225,407,27]: Master in-demand skills with our specialized programs
+      - generic "Tabs. Open items with Enter or Space, close with Escape and navigate using the Arrow keys." [ref=e946] [box=100,3273,1080,364]:
+        - tablist [ref=e947] [box=100,3273,1080,42]:
+          - tab "Professional Upskilling" [selected] [ref=e948] [cursor=pointer] [box=351,3273,159,42]
+          - tab "Placement Bootcamps" [ref=e950] [cursor=pointer] [box=520,3273,161,42]
+          - tab "Skill To Job" [ref=e952] [cursor=pointer] [box=691,3273,89,42]
+          - tab "Corporate Training" [ref=e954] [cursor=pointer] [box=789,3273,140,42]
+        - tabpanel "Professional Upskilling" [ref=e957] [box=100,3325,1080,312]
+    - generic [ref=e959] [box=40,3723,1200,710]:
+      - heading "Recognized Excellence" [level=6] [ref=e961] [box=40,3779,1200,42]
+      - paragraph [ref=e966] [box=424,3831,432,27]: Our achievements and industry recognition over 17+ years
+      - generic [ref=e967] [box=40,3878,1200,469]:
+        - generic [ref=e968] [box=120,3878,480,419]:
+          - heading "Top 6 EdTech Institute in India" [level=3] [ref=e976] [box=185,3901,400,19]
+          - heading "Featured in Telangana Today" [level=3] [ref=e984] [box=185,3969,400,19]
+          - heading "Industry Partner with 500+ Companies" [level=3] [ref=e992] [box=185,4042,400,19]
+          - heading "Trusted by 100+ Corporate Clients" [level=3] [ref=e1000] [box=185,4115,400,19]
+          - generic [ref=e1001] [box=120,4161,480,97]:
+            - heading "Featured In" [level=2] [ref=e1003] [box=135,4176,71,14]
+            - generic [ref=e1004] [box=135,4195,450,48]:
+              - list [ref=e1006] [box=148,4198,86,18]:
+                - listitem [ref=e1007] [box=148,4198,86,18]:
+                  - generic [ref=e1008] [box=148,4198,86,18]: Economic Times
+              - list [ref=e1010] [box=260,4198,75,18]:
+                - listitem [ref=e1011] [box=260,4198,75,18]:
+                  - generic [ref=e1012] [box=260,4198,75,18]: Times of India
+              - list [ref=e1014] [box=361,4198,54,18]:
+                - listitem [ref=e1015] [box=361,4198,54,18]:
+                  - generic [ref=e1016] [box=361,4198,54,18]: The Hindu
+              - list [ref=e1018] [box=441,4198,56,18]:
+                - listitem [ref=e1019] [box=441,4198,56,18]:
+                  - generic [ref=e1020] [box=441,4198,56,18]: Tech News
+              - list [ref=e1022] [box=148,4222,61,18]:
+                - listitem [ref=e1023] [box=148,4222,61,18]:
+                  - generic [ref=e1024] [box=148,4222,61,18]: India Today
+        - region "Image Carousel" [ref=e1027] [box=620,3878,540,469]:
+          - generic [ref=e1028] [box=-460,3878,540,439]:
+            - group [aria-hidden] [ref=e1029] [box=-460,3878,540,439]:
+              - figure [ref=e1030] [box=-460,3878,540,439]
+            - group [aria-hidden] [ref=e1032] [box=80,3878,540,439]:
+              - figure [ref=e1033] [box=80,3878,540,439]
+            - group "2 / 4" [ref=e2416] [box=620,3878,540,439]:
+              - figure [ref=e1036] [box=620,3878,540,439]:
+                - img "Most Promising Software Training Institute Quality Thought, by Times Business Awards Hyderabad" [ref=e2417] [box=620,3878,540,434]
+            - group [aria-hidden] [ref=e1038] [box=1160,3878,540,439]:
+              - figure [ref=e1039] [box=1160,3878,540,439]
+            - group [aria-hidden] [ref=e1041] [box=1700,3878,540,439]:
+              - figure [ref=e1042] [box=1700,3878,540,439]
+            - group [aria-hidden] [ref=e2418] [box=2240,3878,540,439]:
+              - figure [ref=e1045] [box=2240,3878,540,439]
+          - generic [ref=e1047] [box=620,4318,540,24]:
+            - button "Go to slide 1" [ref=e1048] [cursor=pointer] [box=860,4331,6,6]
+            - button "Go to slide 2" [ref=e1049] [cursor=pointer] [box=878,4331,6,6]
+            - button "Go to slide 3" [ref=e1050] [cursor=pointer] [box=896,4331,6,6]
+            - button "Go to slide 4" [ref=e1051] [cursor=pointer] [box=914,4331,6,6]
+    - generic [ref=e1052] [box=0,4433,1280,514]:
+      - heading "What Our Students Say On Google" [level=6] [ref=e1054] [box=363,4489,553,42]
+      - paragraph [ref=e1056] [box=455,4541,370,27]: Direct Google Reviews From Our Happy Learners
+      - generic [ref=e1062] [box=24,4588,1232,257]:
+        - button "Previous" [ref=e1063] [cursor=pointer] [box=24,4700,33,33]
+        - generic [ref=e1064] [box=41,4588,1198,257]:
+          - generic [ref=e1066] [box=48,4596,283,241]:
+            - generic [ref=e1067] [box=64,4612,251,45]:
+              - img "Vemula Laxmi profile picture" [ref=e1069] [box=64,4612,44,44]
+              - generic [ref=e1070] [box=120,4612,195,45]:
+                - link "Vemula Laxmi" [ref=e1071] [cursor=pointer] [box=120,4612,105,21]:
+                  - /url: https://www.google.com/maps/contrib/107355675633011360887/reviews
+                - generic [ref=e1072] [box=120,4639,65,17]: a week ago
+            - generic [ref=e1074] [box=64,4701,251,120]:
+              - generic [ref=e1075] [box=64,4701,251,96]: "\"I had a great learning experience with the Cyber Security SOC course at Quality Thought. The training covers important cybersecurity concepts, SOC operations. The sessions are informative and help students understand real-time security scenarios. The faculty provides good guidance and support\""
+              - button "read more" [ref=e1076] [cursor=pointer] [box=64,4797,68,24]
+          - generic [ref=e1078] [box=349,4596,283,241]:
+            - generic [ref=e1079] [box=365,4612,251,45]:
+              - img "Chandrakala P profile picture" [ref=e1081] [box=365,4612,44,44]
+              - generic [ref=e1082] [box=421,4612,195,45]:
+                - link "Chandrakala P" [ref=e1083] [cursor=pointer] [box=421,4612,108,21]:
+                  - /url: https://www.google.com/maps/contrib/100636521791451434648/reviews
+                - generic [ref=e1084] [box=421,4639,65,17]: a week ago
+            - generic [ref=e1086] [box=365,4701,251,120]:
+              - generic [ref=e1087] [box=365,4701,251,96]: I had a great experience with Quality Thought Training Institute. The Gen AI Development course provides valuable insights and industry trends. The training approach is practical and helps learners understand how Generative AI Development can be used . The institute provides a good learning environment for both beginners and working professionals who want to upgrade their skills.Highly recommended for anyone looking to build their knowledge in Gen AI Development!
+              - button "read more" [ref=e1088] [cursor=pointer] [box=365,4797,68,24]
+          - generic [ref=e1090] [box=649,4596,283,241]:
+            - generic [ref=e1091] [box=665,4612,251,45]:
+              - img "Anasurya Aalla profile picture" [ref=e1093] [box=665,4612,44,44]
+              - generic [ref=e1094] [box=721,4612,195,45]:
+                - link "Anasurya Aalla" [ref=e1095] [cursor=pointer] [box=721,4612,112,21]:
+                  - /url: https://www.google.com/maps/contrib/108176505528636667278/reviews
+                - generic [ref=e1096] [box=721,4639,65,17]: a week ago
+            - generic [ref=e1098] [box=665,4701,251,120]:
+              - generic [ref=e1099] [box=665,4701,251,96]: I had a great learning experience at Quality Thought. The Generative AI course provides good knowledge of AI concepts, tools, and real-time applications. The teaching approach is easy to understand, and the trainers explain the concepts in a clear and practical way. The learning environment is supportive, and the course helps improve technical skills and confidence. Overall, a good place to learn Generative AI and upgrade your career skills.
+              - button "read more" [ref=e1100] [cursor=pointer] [box=665,4797,68,24]
+          - generic [ref=e1102] [box=950,4596,283,241]:
+            - generic [ref=e1103] [box=966,4612,251,45]:
+              - img "Boblu Big profile picture" [ref=e1105] [box=966,4612,44,44]
+              - generic [ref=e1106] [box=1022,4612,195,45]:
+                - link "Boblu Big" [ref=e1107] [cursor=pointer] [box=1022,4612,73,21]:
+                  - /url: https://www.google.com/maps/contrib/113998737385471642718/reviews
+                - generic [ref=e1108] [box=1022,4639,71,17]: 2 weeks ago
+            - generic [ref=e1110] [box=966,4701,251,120]: Great help from the support team.
+          - generic [ref=e1113] [box=1250,4596,283,241]:
+            - generic [ref=e1114] [box=1266,4612,251,45]:
+              - img "Guru Prasad profile picture" [ref=e1116] [box=1266,4612,44,44]
+              - generic [ref=e1117] [box=1322,4612,195,45]:
+                - link "Guru Prasad" [ref=e1118] [cursor=pointer] [box=1322,4612,92,21]:
+                  - /url: https://www.google.com/maps/contrib/101890962713963971583/reviews
+                - generic [ref=e1119] [box=1322,4639,71,17]: 2 weeks ago
+            - generic [ref=e1121] [box=1266,4701,251,120]:
+              - generic [ref=e1122] [box=1266,4701,251,96]: "\"Joining this Generative AI course has been an extremely disappointing experience. There is a complete lack of professionalism and punctuality—classes rarely start on time, and the teaching lacks any real structure or ethics. It is clear that the management is far more focused on launching new batches and collecting fees than actually educating the students currently enrolled. Stop taking students for granted; your negligence is actively hurting our learning and careers.\""
+              - button "read more" [ref=e1123] [cursor=pointer] [box=1266,4797,68,24]
+          - generic [ref=e1125] [box=1551,4596,283,241]:
+            - generic [ref=e1126] [box=1567,4612,251,45]:
+              - img "Mohammed Rayyan profile picture" [ref=e1128] [box=1567,4612,44,44]
+              - generic [ref=e1129] [box=1623,4612,195,45]:
+                - link "Mohammed Rayyan" [ref=e1130] [cursor=pointer] [box=1623,4612,150,21]:
+                  - /url: https://www.google.com/maps/contrib/108776975661714032577/reviews
+                - generic [ref=e1131] [box=1623,4639,71,17]: 3 weeks ago
+            - generic [ref=e1133] [box=1567,4701,251,120]:
+              - generic [ref=e1134] [box=1567,4701,251,96]: I would like to express my sincere gratitude to Quality Thoughts for their excellent support and assistance. They helped me extend my course duration and resolved an issue that I had been facing for quite some time. I truly appreciate their understanding, cooperation, and quick response. Their dedication towards helping students is commendable. Thank you, Quality Thoughts, for your valuable support!
+              - button "read more" [ref=e1135] [cursor=pointer] [box=1567,4797,68,24]
+          - generic [ref=e1137] [box=1851,4596,283,241]:
+            - generic [ref=e1138] [box=1867,4612,251,45]:
+              - img "Aamer Ali profile picture" [ref=e1140] [box=1867,4612,44,44]
+              - generic [ref=e1141] [box=1923,4612,195,45]:
+                - link "Aamer Ali" [ref=e1142] [cursor=pointer] [box=1923,4612,74,21]:
+                  - /url: https://www.google.com/maps/contrib/111800608918695495605/reviews
+                - generic [ref=e1143] [box=1923,4639,74,17]: a month ago
+            - generic [ref=e1145] [box=1867,4701,251,120]:
+              - generic [ref=e1146] [box=1867,4701,251,96]: I would like to sincerely thank Pavan Sir and Tirumala Sir for their support and guidance in helping me change my batch. They were very helpful, understanding, and cooperative throughout the process. I truly appreciate their efforts and assistance. Thank you both!
+              - button "read more" [ref=e1147] [cursor=pointer] [box=1867,4797,68,24]
+          - generic [ref=e1149] [box=2152,4596,283,241]:
+            - generic [ref=e1150] [box=2168,4612,251,45]:
+              - img "SRIDHAR REDDY profile picture" [ref=e1152] [box=2168,4612,44,44]
+              - generic [ref=e1153] [box=2224,4612,195,45]:
+                - link "SRIDHAR REDDY" [ref=e1154] [cursor=pointer] [box=2224,4612,127,21]:
+                  - /url: https://www.google.com/maps/contrib/106270347469114120609/reviews
+                - generic [ref=e1155] [box=2224,4639,74,17]: a month ago
+            - generic [ref=e1157] [box=2168,4701,251,120]: Resolved my request on time. Thankyou.
+          - generic [ref=e1160] [box=2452,4596,283,241]:
+            - generic [ref=e1161] [box=2468,4612,251,45]:
+              - img "saitej smiley profile picture" [ref=e1163] [box=2468,4612,44,44]
+              - generic [ref=e1164] [box=2524,4612,195,45]:
+                - link "saitej smiley" [ref=e1165] [cursor=pointer] [box=2524,4612,92,21]:
+                  - /url: https://www.google.com/maps/contrib/103616426872453959609/reviews
+                - generic [ref=e1166] [box=2524,4639,74,17]: a month ago
+            - generic [ref=e1168] [box=2468,4701,251,120]: Good
+          - generic [ref=e1171] [box=2753,4596,283,241]:
+            - generic [ref=e1172] [box=2769,4612,251,45]:
+              - img "Nohini Reddy Jeeru profile picture" [ref=e1174] [box=2769,4612,44,44]
+              - generic [ref=e1175] [box=2825,4612,195,45]:
+                - link "Nohini Reddy Jeeru" [ref=e1176] [cursor=pointer] [box=2825,4612,147,21]:
+                  - /url: https://www.google.com/maps/contrib/117115806133017449243/reviews
+                - generic [ref=e1177] [box=2825,4639,74,17]: a month ago
+            - generic [ref=e1179] [box=2769,4701,251,120]:
+              - generic [ref=e1180] [box=2769,4701,251,96]: I had a great experience with Quality Thought Training Institute. The Gen AI Testing course provides valuable insights into the latest AI testing tools, techniques, and industry trends. The training approach is practical and helps learners understand how Generative AI can be used in software testing. The institute provides a good learning environment for both beginners and working professionals who want to upgrade their skills in AI testing. Highly recommended for anyone looking to build their knowledge in Gen AI Testing!
+              - button "read more" [ref=e1181] [cursor=pointer] [box=2769,4797,68,24]
+          - generic [ref=e1183] [box=3053,4596,283,241]:
+            - generic [ref=e1184] [box=3069,4612,251,45]:
+              - img "Dudekula Vinitha profile picture" [ref=e1186] [box=3069,4612,44,44]
+              - generic [ref=e1187] [box=3125,4612,195,45]:
+                - link "Dudekula Vinitha" [ref=e1188] [cursor=pointer] [box=3125,4612,130,21]:
+                  - /url: https://www.google.com/maps/contrib/109707715979766888373/reviews
+                - generic [ref=e1189] [box=3125,4639,74,17]: a month ago
+            - generic [ref=e1191] [box=3069,4701,251,120]:
+              - generic [ref=e1192] [box=3069,4701,251,96]: ⭐⭐⭐⭐⭐ I am having a great learning experience at Quality Thought Institute while pursuing my Cybersecurity course. A special thanks to Pavan Sir, our Cybersecurity Trainer, for explaining concepts clearly and teaching us from the basics in a simple and understandable way. His teaching approach makes learning easier for beginners and helps us build a strong foundation in Cybersecurity. I look forward to gaining more practical knowledge and improving my technical skills under his guidance. I would also like to thank Fathima Madam for her excellent support and guidance throughout the course enrollment process. She explained the course details clearly and made the entire process smooth and comfortable. I am happy to be learning at Quality Thought Institute and look forward to developing my skills and building a successful career in Cybersecurity. I would definitely recommend Quality Thought Institute to anyone interested in learning Cybersecurity! 💻🔐
+              - button "read more" [ref=e1193] [cursor=pointer] [box=3069,4797,68,24]
+          - generic [ref=e1195] [box=3354,4596,283,241]:
+            - generic [ref=e1196] [box=3370,4612,251,45]:
+              - img "sai darling profile picture" [ref=e1198] [box=3370,4612,44,44]
+              - generic [ref=e1199] [box=3426,4612,195,45]:
+                - link "sai darling" [ref=e1200] [cursor=pointer] [box=3426,4612,78,21]:
+                  - /url: https://www.google.com/maps/contrib/103037018329361646241/reviews
+                - generic [ref=e1201] [box=3426,4639,74,17]: a month ago
+            - generic [ref=e1203] [box=3370,4701,251,120]: I have taken a full stack python course and classes gone very well gained lot of knowledge about full stack python
+          - generic [ref=e1206] [box=3654,4596,283,241]:
+            - generic [ref=e1207] [box=3670,4612,251,45]:
+              - img "Rajasri Gadhegani profile picture" [ref=e1209] [box=3670,4612,44,44]
+              - generic [ref=e1210] [box=3726,4612,195,45]:
+                - link "Rajasri Gadhegani" [ref=e1211] [cursor=pointer] [box=3726,4612,136,21]:
+                  - /url: https://www.google.com/maps/contrib/105854423341485897049/reviews
+                - generic [ref=e1212] [box=3726,4639,79,17]: 2 months ago
+            - generic [ref=e1214] [box=3670,4701,251,120]: Good support and quick response. My batch shift request was resolved smoothly. Thank you for your help!
+          - generic [ref=e1217] [box=3955,4596,283,241]:
+            - generic [ref=e1218] [box=3971,4612,251,45]:
+              - img "Mahendar Kola profile picture" [ref=e1220] [box=3971,4612,44,44]
+              - generic [ref=e1221] [box=4027,4612,195,45]:
+                - link "Mahendar Kola" [ref=e1222] [cursor=pointer] [box=4027,4612,114,21]:
+                  - /url: https://www.google.com/maps/contrib/106558562247523819680/reviews
+                - generic [ref=e1223] [box=4027,4639,79,17]: 2 months ago
+            - generic [ref=e1225] [box=3971,4701,251,120]:
+              - generic [ref=e1226] [box=3971,4701,251,96]: I recently requested a batch change from Batch 37 to Batch 39 at Quality Thought, and the whole process was smooth and hassle-free. Yasmin and Pavan responded quickly, clearly explained what details were needed, and processed the transfer without any back-and-forth. It's great to see a training institute that is this responsive to student requests. Thank you to the team for making it so easy!
+              - button "read more" [ref=e1227] [cursor=pointer] [box=3971,4797,68,24]
+          - generic [ref=e1229] [box=4255,4596,283,241]:
+            - generic [ref=e1230] [box=4271,4612,251,45]:
+              - img "BharathSimha Reddy profile picture" [ref=e1232] [box=4271,4612,44,44]
+              - generic [ref=e1233] [box=4327,4612,195,45]:
+                - link "BharathSimha Reddy" [ref=e1234] [cursor=pointer] [box=4327,4612,157,21]:
+                  - /url: https://www.google.com/maps/contrib/102510416249682278759/reviews
+                - generic [ref=e1235] [box=4327,4639,79,17]: 2 months ago
+            - generic [ref=e1237] [box=4271,4701,251,120]: Thankyou for the quick response
+          - generic [ref=e1240] [box=4556,4596,283,241]:
+            - generic [ref=e1241] [box=4572,4612,251,45]:
+              - img "Karthik Koppera profile picture" [ref=e1243] [box=4572,4612,44,44]
+              - generic [ref=e1244] [box=4628,4612,195,45]:
+                - link "Karthik Koppera" [ref=e1245] [cursor=pointer] [box=4628,4612,123,21]:
+                  - /url: https://www.google.com/maps/contrib/113513373451621940084/reviews
+                - generic [ref=e1246] [box=4628,4639,79,17]: 2 months ago
+            - generic [ref=e1248] [box=4572,4701,251,120]: "Better future for quality thought #quality thought Fullstack python and other IT courses the best suggestion for to join the quality thought"
+          - generic [ref=e1251] [box=4856,4596,283,241]:
+            - generic [ref=e1252] [box=4872,4612,251,45]:
+              - img "Krishna KK profile picture" [ref=e1254] [box=4872,4612,44,44]
+              - generic [ref=e1255] [box=4928,4612,195,45]:
+                - link "Krishna KK" [ref=e1256] [cursor=pointer] [box=4928,4612,82,21]:
+                  - /url: https://www.google.com/maps/contrib/112218839659299199375/reviews
+                - generic [ref=e1257] [box=4928,4639,79,17]: 2 months ago
+            - generic [ref=e1259] [box=4872,4701,251,120]:
+              - generic [ref=e1260] [box=4872,4701,251,96]: The teaching quality was excellent. The concepts were explained clearly and in an easy-to-understand way. The instructor was knowledgeable, supportive, and patient while clearing doubts. The sessions were well structured and practical, which made learning more effective. Overall, I am very satisfied with the quality of teaching.
+              - button "read more" [ref=e1261] [cursor=pointer] [box=4872,4797,68,24]
+          - generic [ref=e1263] [box=5157,4596,283,241]:
+            - generic [ref=e1264] [box=5173,4612,251,45]:
+              - img "Sreeja M profile picture" [ref=e1266] [box=5173,4612,44,44]
+              - generic [ref=e1267] [box=5229,4612,195,45]:
+                - link "Sreeja M" [ref=e1268] [cursor=pointer] [box=5229,4612,65,21]:
+                  - /url: https://www.google.com/maps/contrib/101431204722531183235/reviews
+                - generic [ref=e1269] [box=5229,4639,79,17]: 3 months ago
+            - generic [ref=e1271] [box=5173,4701,251,120]:
+              - generic [ref=e1272] [box=5173,4701,251,96]: Quality thought Institute is a great platform for learning software courses. Abdullah sir's teaching is excellent and easy to understand for both beginners and experienced students. He also clarifies doubts quickly. I highly recommend this as the best institute for anyone looking to learn a software course.
+              - button "read more" [ref=e1273] [cursor=pointer] [box=5173,4797,68,24]
+          - generic [ref=e1275] [box=5457,4596,283,241]:
+            - generic [ref=e1276] [box=5473,4612,251,45]:
+              - img "Manohar Chowdary profile picture" [ref=e1278] [box=5473,4612,44,44]
+              - generic [ref=e1279] [box=5529,4612,195,45]:
+                - link "Manohar Chowdary" [ref=e1280] [cursor=pointer] [box=5529,4612,149,21]:
+                  - /url: https://www.google.com/maps/contrib/104932189761735451654/reviews
+                - generic [ref=e1281] [box=5529,4639,79,17]: 3 months ago
+            - generic [ref=e1283] [box=5473,4701,251,120]: Good
+          - generic [ref=e1286] [box=5758,4596,283,241]:
+            - generic [ref=e1287] [box=5774,4612,251,45]:
+              - img "Surendar Magginoori profile picture" [ref=e1289] [box=5774,4612,44,44]
+              - generic [ref=e1290] [box=5830,4612,195,45]:
+                - link "Surendar Magginoori" [ref=e1291] [cursor=pointer] [box=5830,4612,161,21]:
+                  - /url: https://www.google.com/maps/contrib/111116790254868411886/reviews
+                - generic [ref=e1292] [box=5830,4639,79,17]: 4 months ago
+            - generic [ref=e1294] [box=5774,4701,251,120]: Best place to learn the courses with qualified tutors with great knowledge. And the institute is very supportive and addresses all your concerns with positive response.
+          - generic [ref=e1297] [box=6058,4596,283,241]:
+            - generic [ref=e1298] [box=6074,4612,251,45]:
+              - img "Sunny profile picture" [ref=e1300] [box=6074,4612,44,44]
+              - generic [ref=e1301] [box=6130,4612,195,45]:
+                - link "Sunny" [ref=e1302] [cursor=pointer] [box=6130,4612,47,21]:
+                  - /url: https://www.google.com/maps/contrib/104936551908237060151/reviews
+                - generic [ref=e1303] [box=6130,4639,79,17]: 4 months ago
+            - generic [ref=e1305] [box=6074,4701,251,120]:
+              - generic [ref=e1306] [box=6074,4701,251,96]: As a father, I am very happy with the education provided by Quality Thought. After enrolling my son here, I noticed a positive change in his learning, confidence, and understanding of concepts. My son always tells me that the teachers explain every topic clearly and create a friendly environment that makes learning enjoyable. The faculty is supportive, professional, and genuinely cares about every student's progress. I truly appreciate the dedication of the entire team. I highly recommend Quality Thought to every parent who wants the best education and guidance for their child. Thank you for helping my son build a strong foundation for his future!
+              - button "read more" [ref=e1307] [cursor=pointer] [box=6074,4797,68,24]
+          - generic [ref=e1309] [box=6359,4596,283,241]:
+            - generic [ref=e1310] [box=6375,4612,251,45]:
+              - img "sri jashuva profile picture" [ref=e1312] [box=6375,4612,44,44]
+              - generic [ref=e1313] [box=6431,4612,195,45]:
+                - link "sri jashuva" [ref=e1314] [cursor=pointer] [box=6431,4612,79,21]:
+                  - /url: https://www.google.com/maps/contrib/112950620765251233213/reviews
+                - generic [ref=e1315] [box=6431,4639,79,17]: 4 months ago
+            - generic [ref=e1317] [box=6375,4701,251,120]: Good, very neat environment.
+          - generic [ref=e1320] [box=6659,4596,283,241]:
+            - generic [ref=e1321] [box=6675,4612,251,45]:
+              - img "Jayaraj Vanampalli profile picture" [ref=e1323] [box=6675,4612,44,44]
+              - generic [ref=e1324] [box=6731,4612,195,45]:
+                - link "Jayaraj Vanampalli" [ref=e1325] [cursor=pointer] [box=6731,4612,140,21]:
+                  - /url: https://www.google.com/maps/contrib/100165695721121673465/reviews
+                - generic [ref=e1326] [box=6731,4639,79,17]: 4 months ago
+            - generic [ref=e1328] [box=6675,4701,251,120]:
+              - generic [ref=e1329] [box=6675,4701,251,96]: I am currently learning the Cyber Security course at Quality Thoughts, and my experience has been excellent. The trainers explain concepts in a simple and practical way, which makes learning easy even for beginners. The institute provides good guidance, hands- on practice, and support for career development. I have improved my technical skills and confidence significantly. I would highly recommend Quality Thoughts to anyone who wants to build a career in Cyber Security and the IT field. Fatima mam helped me a lot of selecting my career
+              - button "read more" [ref=e1330] [cursor=pointer] [box=6675,4797,68,24]
+          - generic [ref=e1332] [box=6960,4596,283,241]:
+            - generic [ref=e1333] [box=6976,4612,251,45]:
+              - img "Chandu Gatreddi profile picture" [ref=e1335] [box=6976,4612,44,44]
+              - generic [ref=e1336] [box=7032,4612,195,45]:
+                - link "Chandu Gatreddi" [ref=e1337] [cursor=pointer] [box=7032,4612,127,21]:
+                  - /url: https://www.google.com/maps/contrib/117035380607514109119/reviews
+                - generic [ref=e1338] [box=7032,4639,79,17]: 4 months ago
+            - generic [ref=e1340] [box=6976,4701,251,120]:
+              - generic [ref=e1341] [box=6976,4701,251,96]: I had a very positive experience with this institute. The faculty members are knowledgeable, supportive, and always willing to help students understand concepts clearly. The learning environment is friendly, well-organized, and encourages both academic and personal growth. The institute also provides good resources and practical learning opportunities that help build confidence and skills. I would recommend this institute to anyone looking for quality education and a supportive atmosphere.
+              - button "read more" [ref=e1342] [cursor=pointer] [box=6976,4797,68,24]
+          - generic [ref=e1344] [box=7260,4596,283,241]:
+            - generic [ref=e1345] [box=7276,4612,251,45]:
+              - img "sakshant nagmote profile picture" [ref=e1347] [box=7276,4612,44,44]
+              - generic [ref=e1348] [box=7332,4612,195,45]:
+                - link "sakshant nagmote" [ref=e1349] [cursor=pointer] [box=7332,4612,138,21]:
+                  - /url: https://www.google.com/maps/contrib/101700968799276616799/reviews
+                - generic [ref=e1350] [box=7332,4639,79,17]: 4 months ago
+            - generic [ref=e1352] [box=7276,4701,251,120]: I want to do Python Full stack + Gen AI DSA course from Quality thought for Job placement, should I join for the job opportunities as a beginner student?
+          - generic [ref=e1355] [box=7561,4596,283,241]:
+            - generic [ref=e1356] [box=7577,4612,251,45]:
+              - img "kishore. ch profile picture" [ref=e1358] [box=7577,4612,44,44]
+              - generic [ref=e1359] [box=7633,4612,195,45]:
+                - link "kishore. ch" [ref=e1360] [cursor=pointer] [box=7633,4612,81,21]:
+                  - /url: https://www.google.com/maps/contrib/112764557056825589619/reviews
+                - generic [ref=e1361] [box=7633,4639,79,17]: 4 months ago
+            - generic [ref=e1363] [box=7577,4701,251,120]: Very supportive
+          - generic [ref=e1366] [box=7861,4596,283,241]:
+            - generic [ref=e1367] [box=7877,4612,251,45]:
+              - img "Harshal Ghatbandhe profile picture" [ref=e1369] [box=7877,4612,44,44]
+              - generic [ref=e1370] [box=7933,4612,195,45]:
+                - link "Harshal Ghatbandhe" [ref=e1371] [cursor=pointer] [box=7933,4612,154,21]:
+                  - /url: https://www.google.com/maps/contrib/107349764934250898167/reviews
+                - generic [ref=e1372] [box=7933,4639,79,17]: 4 months ago
+            - generic [ref=e1374] [box=7877,4701,251,120]:
+              - generic [ref=e1375] [box=7877,4701,251,96]: I am currently learning the Cyber Security course at Quality Thoughts, and my experience has been excellent. The trainers explain concepts in a simple and practical way, which makes learning easy even for beginners. The institute provides good guidance, hands-on practice, and support for career development. I have improved my technical skills and confidence significantly. I would highly recommend Quality Thoughts to anyone who wants to build a career in Cyber Security and the IT field.
+              - button "read more" [ref=e1376] [cursor=pointer] [box=7877,4797,68,24]
+          - generic [ref=e1378] [box=8162,4596,283,241]:
+            - generic [ref=e1379] [box=8178,4612,251,45]:
+              - img "Vyshu Vyshnavi profile picture" [ref=e1381] [box=8178,4612,44,44]
+              - generic [ref=e1382] [box=8234,4612,195,45]:
+                - link "Vyshu Vyshnavi" [ref=e1383] [cursor=pointer] [box=8234,4612,118,21]:
+                  - /url: https://www.google.com/maps/contrib/102108344927188994548/reviews
+                - generic [ref=e1384] [box=8234,4639,79,17]: 5 months ago
+            - generic [ref=e1386] [box=8178,4701,251,120]:
+              - generic [ref=e1387] [box=8178,4701,251,96]: I had a great learning experience in the Data Analytics with Generative AI course at Quality Thoughts. The course content was well-structured, practical, and easy to understand. Our mentor, Daniel Sir, explained every concept with patience and real-world examples, making even complex topics simple to learn. The hands-on sessions, assignments, and guidance throughout the course helped me improve my technical skills and confidence. I sincerely thank Daniel Sir and the Quality Thoughts team for their support and dedication. I highly recommend this institute to anyone who wants to build a career in Data Analytics and Generative AI.
+              - button "read more" [ref=e1388] [cursor=pointer] [box=8178,4797,68,24]
+          - generic [ref=e1390] [box=8462,4596,283,241]:
+            - generic [ref=e1391] [box=8478,4612,251,45]:
+              - img "Surya Palika143 profile picture" [ref=e1393] [box=8478,4612,44,44]
+              - generic [ref=e1394] [box=8534,4612,195,45]:
+                - link "Surya Palika143" [ref=e1395] [cursor=pointer] [box=8534,4612,120,21]:
+                  - /url: https://www.google.com/maps/contrib/106798146687885469051/reviews
+                - generic [ref=e1396] [box=8534,4639,79,17]: 6 months ago
+            - generic [ref=e1398] [box=8478,4701,251,120]:
+              - generic [ref=e1399] [box=8478,4701,251,96]: The Java Full Stack training program is helping me develop strong programming skills. Niyaz Sir provides clear explanations and practical demonstrations. The classes are well planned and cover all important technologies. The project-based learning approach enhances understanding significantly. I would definitely recommend this course.
+              - button "read more" [ref=e1400] [cursor=pointer] [box=8478,4797,68,24]
+          - generic [ref=e1402] [box=8763,4596,283,241]:
+            - generic [ref=e1403] [box=8779,4612,251,45]:
+              - img "Gautami Samal profile picture" [ref=e1405] [box=8779,4612,44,44]
+              - generic [ref=e1406] [box=8835,4612,195,45]:
+                - link "Gautami Samal" [ref=e1407] [cursor=pointer] [box=8835,4612,114,21]:
+                  - /url: https://www.google.com/maps/contrib/106504937469752106923/reviews
+                - generic [ref=e1408] [box=8835,4639,79,17]: 6 months ago
+            - generic [ref=e1410] [box=8779,4701,251,120]:
+              - generic [ref=e1411] [box=8779,4701,251,96]: Quality Thought is a good platform for anyone interested in building a career in Cyber Security. The faculty is knowledgeable, approachable, and focused on student learning. The course covers current industry trends, practical security concepts, and career-oriented guidance. I am gaining valuable knowledge and confidence through this training program.
+              - button "read more" [ref=e1412] [cursor=pointer] [box=8779,4797,68,24]
+          - generic [ref=e1414] [box=9063,4596,283,241]:
+            - generic [ref=e1415] [box=9079,4612,251,45]:
+              - img "Cherukuri Alhad profile picture" [ref=e1417] [box=9079,4612,44,44]
+              - generic [ref=e1418] [box=9135,4612,195,45]:
+                - link "Cherukuri Alhad" [ref=e1419] [cursor=pointer] [box=9135,4612,122,21]:
+                  - /url: https://www.google.com/maps/contrib/117730642533149741319/reviews
+                - generic [ref=e1420] [box=9135,4639,79,17]: 6 months ago
+            - generic [ref=e1422] [box=9079,4701,251,120]: It is very good place to learn and improve coding skills.
+          - generic [ref=e1425] [box=9364,4596,283,241]:
+            - generic [ref=e1426] [box=9380,4612,251,45]:
+              - img "Parthu Marumeni profile picture" [ref=e1428] [box=9380,4612,44,44]
+              - generic [ref=e1429] [box=9436,4612,195,45]:
+                - link "Parthu Marumeni" [ref=e1430] [cursor=pointer] [box=9436,4612,132,21]:
+                  - /url: https://www.google.com/maps/contrib/101694120449317363684/reviews
+                - generic [ref=e1431] [box=9436,4639,79,17]: 6 months ago
+            - generic [ref=e1433] [box=9380,4701,251,120]: It is good place to learn coding
+          - generic [ref=e1436] [box=9664,4596,283,241]:
+            - generic [ref=e1437] [box=9680,4612,251,45]:
+              - img "Satya sindhur Gompu profile picture" [ref=e1439] [box=9680,4612,44,44]
+              - generic [ref=e1440] [box=9736,4612,195,45]:
+                - link "Satya sindhur Gompu" [ref=e1441] [cursor=pointer] [box=9736,4612,162,21]:
+                  - /url: https://www.google.com/maps/contrib/113241716842082527477/reviews
+                - generic [ref=e1442] [box=9736,4639,79,17]: 6 months ago
+            - generic [ref=e1444] [box=9680,4701,251,120]:
+              - generic [ref=e1445] [box=9680,4701,251,96]: The Python training at Quality Thought is well structured and beginner-friendly. The trainer covers all fundamental concepts with real-time examples. The practical sessions make it easy to understand programming logic. Regular coding practice has improved my confidence significantly. I highly recommend this course to Python learners.
+              - button "read more" [ref=e1446] [cursor=pointer] [box=9680,4797,68,24]
+          - generic [ref=e1448] [box=9965,4596,283,241]:
+            - generic [ref=e1449] [box=9981,4612,251,45]:
+              - img "Ayushi Sinha profile picture" [ref=e1451] [box=9981,4612,44,44]
+              - generic [ref=e1452] [box=10037,4612,195,45]:
+                - link "Ayushi Sinha" [ref=e1453] [cursor=pointer] [box=10037,4612,96,21]:
+                  - /url: https://www.google.com/maps/contrib/101196117611867492093/reviews
+                - generic [ref=e1454] [box=10037,4639,79,17]: 6 months ago
+            - generic [ref=e1456] [box=9981,4701,251,120]:
+              - generic [ref=e1457] [box=9981,4701,251,96]: Quality Thought offers high-quality Python training with excellent faculty support. Abdullah Sir is always ready to clarify doubts and guide students. The practical assignments help reinforce learning. The classes are engaging and informative. It is one of the best places to learn Python.
+              - button "read more" [ref=e1458] [cursor=pointer] [box=9981,4797,68,24]
+          - generic [ref=e1460] [box=10265,4596,283,241]:
+            - generic [ref=e1461] [box=10281,4612,251,45]:
+              - img "Pokala Haritha profile picture" [ref=e1463] [box=10281,4612,44,44]
+              - generic [ref=e1464] [box=10337,4612,195,45]:
+                - link "Pokala Haritha" [ref=e1465] [cursor=pointer] [box=10337,4612,111,21]:
+                  - /url: https://www.google.com/maps/contrib/101459091856762213017/reviews
+                - generic [ref=e1466] [box=10337,4639,79,17]: 6 months ago
+            - generic [ref=e1468] [box=10281,4701,251,120]:
+              - generic [ref=e1469] [box=10281,4701,251,96]: I am currently attending the Data Analyst course at Quality Thought and have had a positive learning experience so far. The curriculum includes Statistics, Python, SQL, Excel, and Power BI, which are essential skills for a Data Analyst role. The trainer explains each topic in a simple and easy-to-understand manner, and the practical sessions help reinforce the concepts effectively.
+              - button "read more" [ref=e1470] [cursor=pointer] [box=10281,4797,68,24]
+          - generic [ref=e1472] [box=10566,4596,283,241]:
+            - generic [ref=e1473] [box=10582,4612,251,45]:
+              - img "V. Amrutha profile picture" [ref=e1475] [box=10582,4612,44,44]
+              - generic [ref=e1476] [box=10638,4612,195,45]:
+                - link "V. Amrutha" [ref=e1477] [cursor=pointer] [box=10638,4612,84,21]:
+                  - /url: https://www.google.com/maps/contrib/112491272830993604005/reviews
+                - generic [ref=e1478] [box=10638,4639,79,17]: 6 months ago
+            - generic [ref=e1480] [box=10582,4701,251,120]:
+              - generic [ref=e1481] [box=10582,4701,251,96]: I am currently learning Data Science at Quality Thought, and the experience has been very good so far. The faculty explains Python, Data Analysis, Machine Learning, and AI concepts in a simple and practical way. The sessions are interactive, and the real-time examples make learning easier. The support from the operations team and lab coordinators is also excellent. I am gaining confidence in Data Science concepts day by day.
+              - button "read more" [ref=e1482] [cursor=pointer] [box=10582,4797,68,24]
+          - generic [ref=e1484] [box=10866,4596,283,241]:
+            - generic [ref=e1485] [box=10882,4612,251,45]:
+              - img "Krishna Rao Polamarasetty profile picture" [ref=e1487] [box=10882,4612,44,44]
+              - generic [ref=e1488] [box=10938,4612,195,45]:
+                - link "Krishna Rao Polamarasetty" [ref=e1489] [cursor=pointer] [box=10938,4612,173,21]:
+                  - /url: https://www.google.com/maps/contrib/108269653475622402272/reviews
+                - generic [ref=e1490] [box=10938,4639,79,17]: 6 months ago
+            - generic [ref=e1492] [box=10882,4701,251,120]:
+              - generic [ref=e1493] [box=10882,4701,251,96]: Generative AI course in Quality Thought is quite useful to beginners as well as to the experienced professionals.The Course designed is market friendly and its way of teaching methodology is impressive and unique. Keeping in view the needs of current job scenario, Quality Thought has been maintaining it's speciality in delivering required knowledge through its content and more over Subject experts. I suggest that the Quality Thought Institution is highly recommended who wish to learn Generative AI along with practical experience aligned with updated live projects. Tq. Quality Thought for your extraordinary Service to the Young generation. NamastE 🙏
+              - button "read more" [ref=e1494] [cursor=pointer] [box=10882,4797,68,24]
+          - generic [ref=e1496] [box=11167,4596,283,241]:
+            - generic [ref=e1497] [box=11183,4612,251,45]:
+              - img "Harshita Maddi profile picture" [ref=e1499] [box=11183,4612,44,44]
+              - generic [ref=e1500] [box=11239,4612,195,45]:
+                - link "Harshita Maddi" [ref=e1501] [cursor=pointer] [box=11239,4612,116,21]:
+                  - /url: https://www.google.com/maps/contrib/102620442225685603515/reviews
+                - generic [ref=e1502] [box=11239,4639,79,17]: 6 months ago
+            - generic [ref=e1504] [box=11183,4701,251,120]:
+              - generic [ref=e1505] [box=11183,4701,251,96]: I had a great learning experience with the AI Testing, Generative AI Testing, and Agentic AI Testing program. The course provided a strong understanding of AI systems, testing methodologies, prompt engineering validation, and agentic workflows. The hands-on exercises and real-time examples made complex concepts easy to understand. The trainer was knowledgeable and supportive throughout the program. I would recommend this course to anyone looking to build expertise in next-generation AI testing technologies.
+              - button "read more" [ref=e1506] [cursor=pointer] [box=11183,4797,68,24]
+          - generic [ref=e1508] [box=11467,4596,283,241]:
+            - generic [ref=e1509] [box=11483,4612,251,45]:
+              - img "dhilkush_divya profile picture" [ref=e1511] [box=11483,4612,44,44]
+              - generic [ref=e1512] [box=11539,4612,195,45]:
+                - link "dhilkush_divya" [ref=e1513] [cursor=pointer] [box=11539,4612,111,21]:
+                  - /url: https://www.google.com/maps/contrib/105018803722662534735/reviews
+                - generic [ref=e1514] [box=11539,4639,79,17]: 6 months ago
+            - generic [ref=e1516] [box=11483,4701,251,120]:
+              - generic [ref=e1517] [box=11483,4701,251,96]: I recently completed the AI Testing course at Quality Thought, Hyderabad, and it was a valuable learning experience. The course curriculum was well-structured and covered AI testing concepts, Generative AI fundamentals, automation tools, and real-time testing scenarios. The trainers explained topics clearly with practical examples, making complex concepts easier to understand. I particularly appreciated the hands-on assignments, project-based learning approach, and continuous support provided throughout the course.
+              - button "read more" [ref=e1518] [cursor=pointer] [box=11483,4797,68,24]
+          - generic [ref=e1520] [box=11768,4596,283,241]:
+            - generic [ref=e1521] [box=11784,4612,251,45]:
+              - img "Kishore profile picture" [ref=e1523] [box=11784,4612,44,44]
+              - generic [ref=e1524] [box=11840,4612,195,45]:
+                - link "Kishore" [ref=e1525] [cursor=pointer] [box=11840,4612,56,21]:
+                  - /url: https://www.google.com/maps/contrib/109519069147660625620/reviews
+                - generic [ref=e1526] [box=11840,4639,79,17]: 6 months ago
+            - generic [ref=e1528] [box=11784,4701,251,120]:
+              - generic [ref=e1529] [box=11784,4701,251,96]: The AI Testing, Generative AI Testing, and Agentic AI Testing training provided by Quality Thought was outstanding. The program covered both foundational and advanced concepts with a strong focus on real-world applications. The trainers explained complex topics clearly and included practical examples, hands-on exercises, and industry-relevant use cases. The Agentic AI and GenAI testing modules were particularly insightful, helping me understand modern testing approaches for AI-driven systems. The course content was well-structured, up-to-date, and highly beneficial for professionals looking to enhance their skills in the rapidly evolving AI testing domain. I highly recommend this training to anyone interested in AI quality assurance and testing.
+              - button "read more" [ref=e1530] [cursor=pointer] [box=11784,4797,68,24]
+          - generic [ref=e1532] [box=12068,4596,283,241]:
+            - generic [ref=e1533] [box=12084,4612,251,45]:
+              - img "Rahul designer profile picture" [ref=e1535] [box=12084,4612,44,44]
+              - generic [ref=e1536] [box=12140,4612,195,45]:
+                - link "Rahul designer" [ref=e1537] [cursor=pointer] [box=12140,4612,112,21]:
+                  - /url: https://www.google.com/maps/contrib/102298195846262582068/reviews
+                - generic [ref=e1538] [box=12140,4639,79,17]: 6 months ago
+            - generic [ref=e1540] [box=12084,4701,251,120]:
+              - generic [ref=e1541] [box=12084,4701,251,96]: “Quality Thought Institute is one of the best places to build real-time IT skills. The trainers explain concepts clearly with practical examples, and the placement support is really helpful. A great institute for anyone looking to start or grow their career in software and technology.”
+              - button "read more" [ref=e1542] [cursor=pointer] [box=12084,4797,68,24]
+          - generic [ref=e1544] [box=12369,4596,283,241]:
+            - generic [ref=e1545] [box=12385,4612,251,45]:
+              - img "PRIYANKA KANDULAPATI profile picture" [ref=e1547] [box=12385,4612,44,44]
+              - generic [ref=e1548] [box=12441,4612,195,45]:
+                - link "PRIYANKA KANDULAPATI" [ref=e1549] [cursor=pointer] [box=12441,4612,173,21]:
+                  - /url: https://www.google.com/maps/contrib/111943477925708532931/reviews
+                - generic [ref=e1550] [box=12441,4639,79,17]: 6 months ago
+            - generic [ref=e1552] [box=12385,4701,251,120]: I highly recommend Quality Thought for Playwright with AI training. Chaitanya Madam teaches with real world examples which helped me to gain practical explosure.
+          - generic [ref=e1555] [box=12669,4596,283,241]:
+            - generic [ref=e1556] [box=12685,4612,251,45]:
+              - img "Varsha Gunda profile picture" [ref=e1558] [box=12685,4612,44,44]
+              - generic [ref=e1559] [box=12741,4612,195,45]:
+                - link "Varsha Gunda" [ref=e1560] [cursor=pointer] [box=12741,4612,103,21]:
+                  - /url: https://www.google.com/maps/contrib/115934984673381463766/reviews
+                - generic [ref=e1561] [box=12741,4639,79,17]: 8 months ago
+            - generic [ref=e1563] [box=12685,4701,251,120]:
+              - generic [ref=e1564] [box=12685,4701,251,96]: I recently completed a 6-month .NET Full Stack Development course, and it was a very valuable learning experience. The lecturer were well-structured and easy to follow, with clear explanations of each concept. Our Sir, focused on both theoretical knowledge and practical implementation. During the course, I learned technologies such as C#, ASP.NET Core, MVC, and SQL Server along with front-end integration. The hands-on project helped me understand how to build complete web application. I also improved my problem-solving and debugging skills. Overall, the course helped me gain strong confidence in .NET full stack development.
+              - button "read more" [ref=e1565] [cursor=pointer] [box=12685,4797,68,24]
+          - generic [ref=e1567] [box=12970,4596,283,241]:
+            - generic [ref=e1568] [box=12986,4612,251,45]:
+              - img "Abdul Fayaz Mohammad profile picture" [ref=e1570] [box=12986,4612,44,44]
+              - generic [ref=e1571] [box=13042,4612,195,45]:
+                - link "Abdul Fayaz Mohammad" [ref=e1572] [cursor=pointer] [box=13042,4612,173,21]:
+                  - /url: https://www.google.com/maps/contrib/118016881945232844647/reviews
+                - generic [ref=e1573] [box=13042,4639,86,17]: 10 months ago
+            - generic [ref=e1575] [box=12986,4701,251,120]:
+              - generic [ref=e1576] [box=12986,4701,251,96]: I had a great learning experience with Srinivas as my GCP tutor. He has a deep understanding of Google Cloud Platform and explains even complex concepts in a very clear, structured, and practical way. His teaching style is patient and interactive, and he always makes sure the fundamentals are strong before moving on to advanced topics. What I really appreciated is his real-world approach—he connects GCP services to actual use cases, which makes learning much more effective and confidence-building. He’s also very supportive, answers questions thoroughly, and encourages hands-on practice, which helped me gain practical skills rather than just theoretical knowledge. I would highly recommend Srinivas to anyone looking to learn or strengthen their GCP skills, whether you’re a beginner or someone preparing for real-world projects or certifications. An excellent tutor and mentor!
+              - button "read more" [ref=e1577] [cursor=pointer] [box=12986,4797,68,24]
+          - generic [ref=e1579] [box=13270,4596,283,241]:
+            - generic [ref=e1580] [box=13286,4612,251,45]:
+              - img "Santhosh Murala profile picture" [ref=e1582] [box=13286,4612,44,44]
+              - generic [ref=e1583] [box=13342,4612,195,45]:
+                - link "Santhosh Murala" [ref=e1584] [cursor=pointer] [box=13342,4612,127,21]:
+                  - /url: https://www.google.com/maps/contrib/111218535022239660427/reviews
+                - generic [ref=e1585] [box=13342,4639,86,17]: 10 months ago
+            - generic [ref=e1587] [box=13286,4701,251,120]:
+              - generic [ref=e1588] [box=13286,4701,251,96]: Quality Thought is an excellent institute for .NET training. The trainers have strong technical knowledge and explain concepts very clearly, from basics to advanced topics. The course structure is well planned and includes real-time examples, which helped me understand practical application development. The lab sessions and interview preparation were very helpful. The placement support team guided me well with mock interviews and resume preparation. Because of their support and training, I got placed in a good company. I strongly recommend Quality Thought to anyone who wants to build a strong career in .NET development
+              - button "read more" [ref=e1589] [cursor=pointer] [box=13286,4797,68,24]
+          - generic [ref=e1591] [box=13571,4596,283,241]:
+            - generic [ref=e1592] [box=13587,4612,251,45]:
+              - img "Akhila Vejendla profile picture" [ref=e1594] [box=13587,4612,44,44]
+              - generic [ref=e1595] [box=13643,4612,195,45]:
+                - link "Akhila Vejendla" [ref=e1596] [cursor=pointer] [box=13643,4612,116,21]:
+                  - /url: https://www.google.com/maps/contrib/110733686627497052932/reviews
+                - generic [ref=e1597] [box=13643,4639,86,17]: 10 months ago
+            - generic [ref=e1599] [box=13587,4701,251,120]:
+              - generic [ref=e1600] [box=13587,4701,251,96]: I had a great learning experience at this IT institute. The trainers are highly knowledgeable and explain concepts clearly with real-time examples. The course content is up to date with current industry standards, and there is good support for practical learning and doubt clarification. The institute also provides guidance on projects and career opportunities. Overall, it’s a good place for anyone looking to build a strong foundation in the IT sector.
+              - button "read more" [ref=e1601] [cursor=pointer] [box=13587,4797,68,24]
+          - generic [ref=e1603] [box=13871,4596,283,241]:
+            - generic [ref=e1604] [box=13887,4612,251,45]:
+              - img "Dia Dechamma profile picture" [ref=e1606] [box=13887,4612,44,44]
+              - generic [ref=e1607] [box=13943,4612,195,45]:
+                - link "Dia Dechamma" [ref=e1608] [cursor=pointer] [box=13943,4612,114,21]:
+                  - /url: https://www.google.com/maps/contrib/108897222946265573994/reviews
+                - generic [ref=e1609] [box=13943,4639,65,17]: a year ago
+            - generic [ref=e1611] [box=13887,4701,251,120]:
+              - generic [ref=e1612] [box=13887,4701,251,96]: I have opted for Gen AI testing and Playwright automation testing course from Quality thoughts recently and I would like share my experience on the same The Playwright Automation testing course by Chaitanya Mam is one of the best courses I have attended so far where everything is taught from scratch and basics with detailed understanding on Typescripts, Javascript and Playwright. I must say I am fully satisfied the way Chaitanya Mam teaches and makes sure we get the best from her teaching !!! In the Gen AI testing course, I wasn’t fully satisfied with the teaching and in the batch we weren’t able to understand wat was being taught. But the Python classes from Kalyan sir was again too good where he has taken all the efforts to make us understand about core python. As i wasnt satisfied with the Gen AI classes which i was registered for, the QT Admin team was so helpful in understanding the students issues and figuring out the best solution to fix this. I would like to thank Fathima who has always helped me from the beginning in understanding the concerns and also helped us join another Gen AI testing batch so that we get the best for the amount we hv paid and we are satisfied with the course. Fathima I’m very great full that you have taken this step to align again with the new batch and ensured to provide all the class recordings as well!!!
+              - button "read more" [ref=e1613] [cursor=pointer] [box=13887,4797,68,24]
+          - generic [ref=e1615] [box=14172,4596,283,241]:
+            - generic [ref=e1616] [box=14188,4612,251,45]:
+              - img "Vijaya profile picture" [ref=e1618] [box=14188,4612,44,44]
+              - generic [ref=e1619] [box=14244,4612,195,45]:
+                - link "Vijaya" [ref=e1620] [cursor=pointer] [box=14244,4612,46,21]:
+                  - /url: https://www.google.com/maps/contrib/100164845812019866605/reviews
+                - generic [ref=e1621] [box=14244,4639,65,17]: a year ago
+            - generic [ref=e1623] [box=14188,4701,251,120]:
+              - generic [ref=e1624] [box=14188,4701,251,96]: The python workshop was informative and easy to follow. It helped me understand the basics of python programming with practical examples that improved my confidence in coding. The sessions were well organized and useful for beginners
+              - button "read more" [ref=e1625] [cursor=pointer] [box=14188,4797,68,24]
+          - generic [ref=e1627] [box=14472,4596,283,241]:
+            - generic [ref=e1628] [box=14488,4612,251,45]:
+              - img "Akanksha Dodla profile picture" [ref=e1630] [box=14488,4612,44,44]
+              - generic [ref=e1631] [box=14544,4612,195,45]:
+                - link "Akanksha Dodla" [ref=e1632] [cursor=pointer] [box=14544,4612,122,21]:
+                  - /url: https://www.google.com/maps/contrib/110689888615894106529/reviews
+                - generic [ref=e1633] [box=14544,4639,65,17]: a year ago
+            - generic [ref=e1635] [box=14488,4701,251,120]: I like the way of teaching of Abdullah sir...
+          - generic [ref=e1638] [box=14773,4596,283,241]:
+            - generic [ref=e1639] [box=14789,4612,251,45]:
+              - img "Pavithra Reddy profile picture" [ref=e1641] [box=14789,4612,44,44]
+              - generic [ref=e1642] [box=14845,4612,195,45]:
+                - link "Pavithra Reddy" [ref=e1643] [cursor=pointer] [box=14845,4612,114,21]:
+                  - /url: https://www.google.com/maps/contrib/103339462937619626881/reviews
+                - generic [ref=e1644] [box=14845,4639,65,17]: a year ago
+            - generic [ref=e1646] [box=14789,4701,251,120]:
+              - generic [ref=e1647] [box=14789,4701,251,96]: My learning journey with Khaja Sir at Quality Thought has been truly special. His simple explanations, clear examples, and small diagrams make every concept easy to understand. His notes and practice exercises help us learn confidently. Every class feels meaningful because I always learn something new. He also shows many modern IT tools, which increased my passion for IT. I’m very thankful for his support and the way he teaches us. 🙏
+              - button "read more" [ref=e1648] [cursor=pointer] [box=14789,4797,68,24]
+          - generic [ref=e1650] [box=15073,4596,283,241]:
+            - generic [ref=e1651] [box=15089,4612,251,45]:
+              - img "Lucky Varma Neelam profile picture" [ref=e1653] [box=15089,4612,44,44]
+              - generic [ref=e1654] [box=15145,4612,195,45]:
+                - link "Lucky Varma Neelam" [ref=e1655] [cursor=pointer] [box=15145,4612,157,21]:
+                  - /url: https://www.google.com/maps/contrib/111008275450977650967/reviews
+                - generic [ref=e1656] [box=15145,4639,65,17]: a year ago
+            - generic [ref=e1658] [box=15089,4701,251,120]:
+              - generic [ref=e1659] [box=15089,4701,251,96]: I am extremely satisfied with the DevOps and Multi-Cloud training provided by Khaja Sir. His explanations are simple, structured, and supported by real-time examples. The study material and practical assignments are well-prepared and very helpful. He inspires confidence and makes complex topics easy to grasp. Truly grateful for his guidance help me understand every concept deeply. Every class makes me feel like I achieved something new. I am very thankful for his support and motivation. His examples and exercises help me learn quickly. I enjoy every class and feel I am improving day by day. Thank you, Sir, for your guidance.
+              - button "read more" [ref=e1660] [cursor=pointer] [box=15089,4797,68,24]
+          - generic [ref=e1662] [box=15374,4596,283,241]:
+            - generic [ref=e1663] [box=15390,4612,251,45]:
+              - img "n harshitha profile picture" [ref=e1665] [box=15390,4612,44,44]
+              - generic [ref=e1666] [box=15446,4612,195,45]:
+                - link "n harshitha" [ref=e1667] [cursor=pointer] [box=15446,4612,84,21]:
+                  - /url: https://www.google.com/maps/contrib/104934526262700122260/reviews
+                - generic [ref=e1668] [box=15446,4639,65,17]: a year ago
+            - generic [ref=e1670] [box=15390,4701,251,120]:
+              - generic [ref=e1671] [box=15390,4701,251,96]: Learning from Khaja Sir at Quality Thought has been a great experience. I joined the course DevOps & Multicloud. His teaching is clear, simple, and easy to understand. The notes and exercises are very helpful, and I learn something new every day. I truly appreciate his guidance and support. As a student, I feel very happy and grateful for his teaching style and the support he gives us throughout the learning journey. 🙏
+              - button "read more" [ref=e1672] [cursor=pointer] [box=15390,4797,68,24]
+          - generic [ref=e1674] [box=15674,4596,283,241]:
+            - generic [ref=e1675] [box=15690,4612,251,45]:
+              - img "Shubham Yadav profile picture" [ref=e1677] [box=15690,4612,44,44]
+              - generic [ref=e1678] [box=15746,4612,195,45]:
+                - link "Shubham Yadav" [ref=e1679] [cursor=pointer] [box=15746,4612,120,21]:
+                  - /url: https://www.google.com/maps/contrib/113185444681962321865/reviews
+                - generic [ref=e1680] [box=15746,4639,65,17]: a year ago
+            - generic [ref=e1682] [box=15690,4701,251,120]:
+              - generic [ref=e1683] [box=15690,4701,251,96]: I recently completed the Testing course at Quality Thought Institute, and my experience was extremely positive. The training was well-structured, beginner-friendly, and focused heavily on real-time examples, which made even complex concepts easy to understand. The faculty was very knowledgeable and supportive throughout the course. They explained every topic clearly—Manual Testing, Test Case Writing, Bug Reporting, and basic Automation concepts—and also provided practical assignments that helped me build confidence. I really liked the hands-on approach and the way the trainer connected theory with real industry scenarios. The study material, doubt-clearing sessions, and lab support were very helpful. Overall, Quality Thought is a great place to learn Testing. I feel more confident in my skills now and would recommend this institute to anyone looking to start a career in Software Testing.
+              - button "read more" [ref=e1684] [cursor=pointer] [box=15690,4797,68,24]
+          - generic [ref=e1686] [box=15975,4596,283,241]:
+            - generic [ref=e1687] [box=15991,4612,251,45]:
+              - img "Srikanth Amgoth profile picture" [ref=e1689] [box=15991,4612,44,44]
+              - generic [ref=e1690] [box=16047,4612,195,45]:
+                - link "Srikanth Amgoth" [ref=e1691] [cursor=pointer] [box=16047,4612,129,21]:
+                  - /url: https://www.google.com/maps/contrib/110812138793482028674/reviews
+                - generic [ref=e1692] [box=16047,4639,65,17]: a year ago
+            - generic [ref=e1694] [box=15991,4701,251,120]:
+              - generic [ref=e1695] [box=15991,4701,251,96]: It has been one of the best learning experiences for me. The video editing training is very clear, practical, and easy to understand. The trainers are highly skilled and support us at every step with real-time examples. My editing skills improved a lot after joining, and I now feel confident creating professional-quality videos. I truly appreciate the institute and the trainers for their dedication. I strongly recommend Quality Thought to anyone who wants to learn video editing."
+              - button "read more" [ref=e1696] [cursor=pointer] [box=15991,4797,68,24]
+          - generic [ref=e1698] [box=16275,4596,283,241]:
+            - generic [ref=e1699] [box=16291,4612,251,45]:
+              - img "Trivi Mammu profile picture" [ref=e1701] [box=16291,4612,44,44]
+              - generic [ref=e1702] [box=16347,4612,195,45]:
+                - link "Trivi Mammu" [ref=e1703] [cursor=pointer] [box=16347,4612,100,21]:
+                  - /url: https://www.google.com/maps/contrib/106652950071680623180/reviews
+                - generic [ref=e1704] [box=16347,4639,65,17]: a year ago
+            - generic [ref=e1706] [box=16291,4701,251,120]:
+              - generic [ref=e1707] [box=16291,4701,251,96]: The instructors at Quality Thought are highly knowledgeable and patient, providing clear and practical training. Their industry experience helped me gain real-world skills in both video editing and digital marketing. The personalized attention and support made learning easier and enjoyable. Quality Thought’s placement assistance is commendable, helping many students secure good job opportunities. The institute offers a great blend of theory and hands-on projects. I highly recommend it for anyone serious about career growth.
+              - button "read more" [ref=e1708] [cursor=pointer] [box=16291,4797,68,24]
+          - generic [ref=e1710] [box=16576,4596,283,241]:
+            - generic [ref=e1711] [box=16592,4612,251,45]:
+              - img "Hema sirisha Kareti profile picture" [ref=e1713] [box=16592,4612,44,44]
+              - generic [ref=e1714] [box=16648,4612,195,45]:
+                - link "Hema sirisha Kareti" [ref=e1715] [cursor=pointer] [box=16648,4612,146,21]:
+                  - /url: https://www.google.com/maps/contrib/106419002924494866683/reviews
+                - generic [ref=e1716] [box=16648,4639,65,17]: a year ago
+            - generic [ref=e1718] [box=16592,4701,251,120]:
+              - generic [ref=e1719] [box=16592,4701,251,96]: ⭐️⭐️⭐️⭐️⭐️ I recently attended a webinar conducted by the Institute of Quality Thought, and it was an excellent learning experience! The session was very informative, well-structured, and easy to follow. The speaker explained the concepts clearly with real-life examples, which made it engaging and practical. The organizers were professional, and the overall coordination—from registration to the Q&A session—was smooth. I especially appreciated the interactive approach and the opportunity to clarify doubts during the session. I would definitely recommend IQT webinars to anyone looking to enhance their knowledge and skills in quality and professional development.
+              - button "read more" [ref=e1720] [cursor=pointer] [box=16592,4797,68,24]
+          - generic [ref=e1722] [box=16876,4596,283,241]:
+            - generic [ref=e1723] [box=16892,4612,251,45]:
+              - img "Manya Khanna profile picture" [ref=e1725] [box=16892,4612,44,44]
+              - generic [ref=e1726] [box=16948,4612,195,45]:
+                - link "Manya Khanna" [ref=e1727] [cursor=pointer] [box=16948,4612,112,21]:
+                  - /url: https://www.google.com/maps/contrib/109431102721787891583/reviews
+                - generic [ref=e1728] [box=16948,4639,65,17]: a year ago
+            - generic [ref=e1730] [box=16892,4701,251,120]: Very detailed workshop Absolutely loved it!!!
+          - generic [ref=e1733] [box=17177,4596,283,241]:
+            - generic [ref=e1734] [box=17193,4612,251,45]:
+              - img "Saranya Sataka profile picture" [ref=e1736] [box=17193,4612,44,44]
+              - generic [ref=e1737] [box=17249,4612,195,45]:
+                - link "Saranya Sataka" [ref=e1738] [cursor=pointer] [box=17249,4612,114,21]:
+                  - /url: https://www.google.com/maps/contrib/114660978711433450263/reviews
+                - generic [ref=e1739] [box=17249,4639,65,17]: a year ago
+            - generic [ref=e1741] [box=17193,4701,251,120]: This workshop is very interesting and helpful for beginners. I liked the way they explained.
+          - generic [ref=e1744] [box=17477,4596,283,241]:
+            - generic [ref=e1745] [box=17493,4612,251,45]:
+              - img "yakkaladevi Devi sri profile picture" [ref=e1747] [box=17493,4612,44,44]
+              - generic [ref=e1748] [box=17549,4612,195,45]:
+                - link "yakkaladevi Devi sri" [ref=e1749] [cursor=pointer] [box=17549,4612,149,21]:
+                  - /url: https://www.google.com/maps/contrib/103906215325820514502/reviews
+                - generic [ref=e1750] [box=17549,4639,65,17]: a year ago
+            - generic [ref=e1752] [box=17493,4701,251,120]: This session is too good to understand the topics of python very useful to write the code
+          - generic [ref=e1755] [box=17778,4596,283,241]:
+            - generic [ref=e1756] [box=17794,4612,251,45]:
+              - img "Steve Purimitla profile picture" [ref=e1758] [box=17794,4612,44,44]
+              - generic [ref=e1759] [box=17850,4612,195,45]:
+                - link "Steve Purimitla" [ref=e1760] [cursor=pointer] [box=17850,4612,114,21]:
+                  - /url: https://www.google.com/maps/contrib/115046915028295651924/reviews
+                - generic [ref=e1761] [box=17850,4639,65,17]: a year ago
+            - generic [ref=e1763] [box=17794,4701,251,120]:
+              - generic [ref=e1764] [box=17794,4701,251,96]: I have taken the classes in this institution for software testing , it has been very informative and clear cut guidence into how we can enter into the field of Software testing and also Development . The teaching is just so clear and to the point , anyone looking for courses in Full Stack Development or other software Development Courses quality thought is the perfect place to join .you can even take demo classes and decide for your self .Most importantly the communication at the HR and NON Tech Department is excellent and are very helpful in Guiding us in the present situation of Tech Industry.
+              - button "read more" [ref=e1765] [cursor=pointer] [box=17794,4797,68,24]
+          - generic [ref=e1767] [box=18078,4596,283,241]:
+            - generic [ref=e1768] [box=18094,4612,251,45]:
+              - img "Vidyasagar Allamsetti profile picture" [ref=e1770] [box=18094,4612,44,44]
+              - generic [ref=e1771] [box=18150,4612,195,45]:
+                - link "Vidyasagar Allamsetti" [ref=e1772] [cursor=pointer] [box=18150,4612,164,21]:
+                  - /url: https://www.google.com/maps/contrib/114633950502567167607/reviews
+                - generic [ref=e1773] [box=18150,4639,66,17]: 2 years ago
+            - generic [ref=e1775] [box=18094,4701,251,120]:
+              - generic [ref=e1776] [box=18094,4701,251,96]: I have joined for Selenium with Java course in Quality thought. Thank you Chaitanya ma'am for explaining the topics in a detailed manner. First of all,while explaining every word in the theory is simultaneously typed in a word doc; I found these class notes very helpful. Examples are provided in the coding for each and every topic in the theory. These examples of code have been useful while practicing. The classes are also very interactive. Thank you Quality thought for the good learning experience .
+              - button "read more" [ref=e1777] [cursor=pointer] [box=18094,4797,68,24]
+          - generic [ref=e1779] [box=18379,4596,283,241]:
+            - generic [ref=e1780] [box=18395,4612,251,45]:
+              - img "Nimitha Anand profile picture" [ref=e1782] [box=18395,4612,44,44]
+              - generic [ref=e1783] [box=18451,4612,195,45]:
+                - link "Nimitha Anand" [ref=e1784] [cursor=pointer] [box=18451,4612,114,21]:
+                  - /url: https://www.google.com/maps/contrib/105647631934250610044/reviews
+                - generic [ref=e1785] [box=18451,4639,66,17]: 2 years ago
+            - generic [ref=e1787] [box=18395,4701,251,120]:
+              - generic [ref=e1788] [box=18395,4701,251,96]: I recently took one-on-one Cypress training with Ramprasad Sir, and I couldn't be happier with the experience! The curriculum was well-planned, covering everything from the basics to more advanced concepts, and his teaching style is clear, patient, and incredibly effective, making complex topics easy to understand. Ram Sir ensured that I gained hands-on experience and built a solid foundation in Cypress, which boosted my confidence in using it independently. The personalized attention in the sessions allowed me to progress at my own pace, and he was always available to answer questions, support, and motivate me throughout the journey. His constant encouragement kept me motivated and he always made sure I felt confident with what I was learning. If you're looking to learn Cypress from scratch or want to improve your skills, I highly recommend Ram Sir's training. His dedication to his students' success is truly inspiring!
+              - button "read more" [ref=e1789] [cursor=pointer] [box=18395,4797,68,24]
+          - generic [ref=e1791] [box=18679,4596,283,241]:
+            - generic [ref=e1792] [box=18695,4612,251,45]:
+              - img "Vamshi Anugu profile picture" [ref=e1794] [box=18695,4612,44,44]
+              - generic [ref=e1795] [box=18751,4612,195,45]:
+                - link "Vamshi Anugu" [ref=e1796] [cursor=pointer] [box=18751,4612,109,21]:
+                  - /url: https://www.google.com/maps/contrib/107825928689015439927/reviews
+                - generic [ref=e1797] [box=18751,4639,66,17]: 2 years ago
+            - generic [ref=e1799] [box=18695,4701,251,120]:
+              - generic [ref=e1800] [box=18695,4701,251,96]: I am vamshi i have completed b.tech (civil) in the year of 2023 . i have a passion to work in IT . for the sake of that i have enquired best institutes in ameerpet one of my friend suggested ihub . i have join *PYTHON INTERNSHIP PROGRAMME* in IHUB. Faculty was Excellent skilled explained everything in depth. Lab was high configured. Excellent software training institute with good infrastructure and skilled people to clarify doubts. Best software training institute I Hyderabad.
+              - button "read more" [ref=e1801] [cursor=pointer] [box=18695,4797,68,24]
+          - generic [ref=e1803] [box=18980,4596,283,241]:
+            - generic [ref=e1804] [box=18996,4612,251,45]:
+              - img "supraja boppana profile picture" [ref=e1806] [box=18996,4612,44,44]
+              - generic [ref=e1807] [box=19052,4612,195,45]:
+                - link "supraja boppana" [ref=e1808] [cursor=pointer] [box=19052,4612,125,21]:
+                  - /url: https://www.google.com/maps/contrib/110159255493038097056/reviews
+                - generic [ref=e1809] [box=19052,4639,66,17]: 2 years ago
+            - generic [ref=e1811] [box=18996,4701,251,120]:
+              - generic [ref=e1812] [box=18996,4701,251,96]: Recommend to Join Testing Internship Learn from the live IT Environment @ Ramana soft IT They give real time scenarios with Live project hands-on experience RAM PRASAD SIR has given us Confidence to crack the interview.
+              - button "read more" [ref=e1813] [cursor=pointer] [box=18996,4797,68,24]
+        - button "Next" [ref=e1814] [cursor=pointer] [box=1223,4700,33,33]
+        - toolbar "Pages" [ref=e1816] [box=604,4852,72,8]:
+          - button "Go to page 1" [ref=e1817] [cursor=pointer] [box=604,4852,8,8]
+          - button "Go to page 2" [ref=e1818] [cursor=pointer] [box=621,4852,7,7]
+          - button "Go to page 3" [ref=e1819] [cursor=pointer] [box=637,4853,5,5]
+          - button "Go to page 4" [ref=e1820] [cursor=pointer] [box=654,4854,4,4]
+          - button "Go to page 5" [ref=e1821] [cursor=pointer] [box=670,4854,4,4]
+          - button "Go to page 6" [ref=e1822] [cursor=pointer] [box=686,4854,4,4]
+          - button "Go to page 7" [ref=e1823] [cursor=pointer] [box=702,4854,4,4]
+          - button "Go to page 8" [ref=e1824] [cursor=pointer] [box=718,4854,4,4]
+          - button "Go to page 9" [ref=e1825] [cursor=pointer] [box=734,4854,4,4]
+          - button "Go to page 10" [ref=e1826] [cursor=pointer] [box=750,4854,4,4]
+          - button "Go to page 11" [ref=e1827] [cursor=pointer] [box=766,4854,4,4]
+          - button "Go to page 12" [ref=e1828] [cursor=pointer] [box=782,4854,4,4]
+          - button "Go to page 13" [ref=e1829] [cursor=pointer] [box=798,4854,4,4]
+          - button "Go to page 14" [ref=e1830] [cursor=pointer] [box=814,4854,4,4]
+          - button "Go to page 15" [ref=e1831] [cursor=pointer] [box=830,4854,4,4]
+          - button "Go to page 16" [ref=e1832] [cursor=pointer] [box=846,4854,4,4]
+    - generic [ref=e1833] [box=0,4947,1280,311]:
+      - heading "Where Our Students Work" [level=6] [ref=e1835] [box=24,5003,1232,42]
+      - paragraph [ref=e1837] [box=433,5050,414,27]: "1000+ Student Placements • Average Salary: ₹6-12 LPA"
+      - region "Image Carousel" [ref=e1839] [box=24,5092,1232,90]:
+        - generic [ref=e1840] [box=-4501,5092,10727,90]:
+          - group [aria-hidden] [ref=e1841] [box=-4501,5092,78,90]:
+            - figure [ref=e1842] [box=-4501,5092,78,90]
+          - group [aria-hidden] [ref=e1844] [box=-4342,5092,78,90]:
+            - figure [ref=e1845] [box=-4342,5092,78,90]
+          - group [aria-hidden] [ref=e1847] [box=-4184,5092,78,90]:
+            - figure [ref=e1848] [box=-4184,5092,78,90]
+          - group [aria-hidden] [ref=e1850] [box=-4026,5092,78,90]:
+            - figure [ref=e1851] [box=-4026,5092,78,90]
+          - group [aria-hidden] [ref=e1853] [box=-3868,5092,78,90]:
+            - figure [ref=e1854] [box=-3868,5092,78,90]
+          - group [aria-hidden] [ref=e1856] [box=-3710,5092,78,90]:
+            - figure [ref=e1857] [box=-3710,5092,78,90]
+          - group [aria-hidden] [ref=e1859] [box=-3551,5092,78,90]:
+            - figure [ref=e1860] [box=-3551,5092,78,90]
+          - group [aria-hidden] [ref=e1862] [box=-3393,5092,78,90]:
+            - figure [ref=e1863] [box=-3393,5092,78,90]
+          - group "47 / 48" [ref=e1865] [box=-3235,5092,78,90]:
+            - figure [ref=e1866] [box=-3235,5092,78,90]:
+              - img "Recruiter (2)" [ref=e1867] [box=-3235,5092,78,90]
+          - group "48 / 48" [ref=e1868] [box=-3077,5092,78,90]:
+            - figure [ref=e1869] [box=-3077,5092,78,90]:
+              - img "Recruiter (1)" [ref=e1870] [box=-3077,5092,78,90]
+          - group "1 / 48" [ref=e1871] [box=-2919,5092,78,90]:
+            - figure [ref=e1872] [box=-2919,5092,78,90]:
+              - img "Recruiter (48)" [ref=e1873] [box=-2919,5092,78,90]
+          - group "2 / 48" [ref=e1874] [box=-2760,5092,78,90]:
+            - figure [ref=e1875] [box=-2760,5092,78,90]:
+              - img "Recruiter (47)" [ref=e1876] [box=-2760,5092,78,90]
+          - group "3 / 48" [ref=e1877] [box=-2602,5092,78,90]:
+            - figure [ref=e1878] [box=-2602,5092,78,90]:
+              - img "Recruiter (46)" [ref=e1879] [box=-2602,5092,78,90]
+          - group "4 / 48" [ref=e1880] [box=-2444,5092,78,90]:
+            - figure [ref=e1881] [box=-2444,5092,78,90]:
+              - img "Recruiter (45)" [ref=e1882] [box=-2444,5092,78,90]
+          - group "5 / 48" [ref=e1883] [box=-2286,5092,78,90]:
+            - figure [ref=e1884] [box=-2286,5092,78,90]:
+              - img "Recruiter (44)" [ref=e1885] [box=-2286,5092,78,90]
+          - group "6 / 48" [ref=e1886] [box=-2128,5092,78,90]:
+            - figure [ref=e1887] [box=-2128,5092,78,90]:
+              - img "Recruiter (43)" [ref=e1888] [box=-2128,5092,78,90]
+          - group "7 / 48" [ref=e1889] [box=-1969,5092,78,90]:
+            - figure [ref=e1890] [box=-1969,5092,78,90]:
+              - img "Recruiter (42)" [ref=e1891] [box=-1969,5092,78,90]
+          - group "8 / 48" [ref=e1892] [box=-1811,5092,78,90]:
+            - figure [ref=e1893] [box=-1811,5092,78,90]:
+              - img "Recruiter (41)" [ref=e1894] [box=-1811,5092,78,90]
+          - group "9 / 48" [ref=e1895] [box=-1653,5092,78,90]:
+            - figure [ref=e1896] [box=-1653,5092,78,90]:
+              - img "Recruiter (40)" [ref=e1897] [box=-1653,5092,78,90]
+          - group "10 / 48" [ref=e1898] [box=-1495,5092,78,90]:
+            - figure [ref=e1899] [box=-1495,5092,78,90]:
+              - img "Recruiter (39)" [ref=e1900] [box=-1495,5092,78,90]
+          - group "11 / 48" [ref=e1901] [box=-1337,5092,78,90]:
+            - figure [ref=e1902] [box=-1337,5092,78,90]:
+              - img "Recruiter (38)" [ref=e1903] [box=-1337,5092,78,90]
+          - group "12 / 48" [ref=e1904] [box=-1178,5092,78,90]:
+            - figure [ref=e1905] [box=-1178,5092,78,90]:
+              - img "Recruiter (37)" [ref=e1906] [box=-1178,5092,78,90]
+          - group "13 / 48" [ref=e1907] [box=-1020,5092,78,90]:
+            - figure [ref=e1908] [box=-1020,5092,78,90]:
+              - img "Recruiter (36)" [ref=e1909] [box=-1020,5092,78,90]
+          - group "14 / 48" [ref=e1910] [box=-862,5092,78,90]:
+            - figure [ref=e1911] [box=-862,5092,78,90]:
+              - img "Recruiter (35)" [ref=e1912] [box=-862,5092,78,90]
+          - group "15 / 48" [ref=e1913] [box=-704,5092,78,90]:
+            - figure [ref=e1914] [box=-704,5092,78,90]:
+              - img "Recruiter (34)" [ref=e1915] [box=-704,5092,78,90]
+          - group "16 / 48" [ref=e1916] [box=-546,5092,78,90]:
+            - figure [ref=e1917] [box=-546,5092,78,90]:
+              - img "Recruiter (33)" [ref=e1918] [box=-546,5092,78,90]
+          - group "17 / 48" [ref=e1919] [box=-387,5092,78,90]:
+            - figure [ref=e1920] [box=-387,5092,78,90]:
+              - img "Recruiter (32)" [ref=e1921] [box=-387,5092,78,90]
+          - group "18 / 48" [ref=e1922] [box=-229,5092,78,90]:
+            - figure [ref=e1923] [box=-229,5092,78,90]:
+              - img "Recruiter (31)" [ref=e1924] [box=-229,5092,78,90]
+          - group "19 / 48" [ref=e1925] [box=-71,5092,78,90]:
+            - figure [ref=e1926] [box=-71,5092,78,90]:
+              - img "Recruiter (30)" [ref=e1927] [box=-71,5092,78,90]
+          - group "20 / 48" [ref=e1928] [box=87,5092,78,90]:
+            - figure [ref=e1929] [box=87,5092,78,90]:
+              - img "Recruiter (29)" [ref=e1930] [box=87,5092,78,90]
+          - group "21 / 48" [ref=e1931] [box=245,5092,78,90]:
+            - figure [ref=e1932] [box=245,5092,78,90]:
+              - img "Recruiter (28)" [ref=e1933] [box=245,5092,78,90]
+          - group "22 / 48" [ref=e1934] [box=404,5092,78,90]:
+            - figure [ref=e1935] [box=404,5092,78,90]:
+              - img "Recruiter (27)" [ref=e1936] [box=404,5092,78,90]
+          - group "23 / 48" [ref=e1937] [box=562,5092,78,90]:
+            - figure [ref=e1938] [box=562,5092,78,90]:
+              - img "Recruiter (26)" [ref=e1939] [box=562,5092,78,90]
+          - group "24 / 48" [ref=e1940] [box=720,5092,78,90]:
+            - figure [ref=e1941] [box=720,5092,78,90]:
+              - img "Recruiter (25)" [ref=e1942] [box=720,5092,78,90]
+          - group "25 / 48" [ref=e1943] [box=878,5092,78,90]:
+            - figure [ref=e1944] [box=878,5092,78,90]:
+              - img "Recruiter (24)" [ref=e1945] [box=878,5092,78,90]
+          - group "26 / 48" [ref=e1946] [box=1036,5092,78,90]:
+            - figure [ref=e1947] [box=1036,5092,78,90]:
+              - img "Recruiter (23)" [ref=e1948] [box=1036,5092,78,90]
+          - group "27 / 48" [ref=e1949] [box=1195,5092,78,90]:
+            - figure [ref=e1950] [box=1195,5092,78,90]:
+              - img "Recruiter (22)" [ref=e1951] [box=1195,5092,78,90]
+          - group "28 / 48" [ref=e1952] [box=1353,5092,78,90]:
+            - figure [ref=e1953] [box=1353,5092,78,90]:
+              - img "Recruiter (21)" [ref=e1954] [box=1353,5092,78,90]
+          - group "29 / 48" [ref=e1955] [box=1511,5092,78,90]:
+            - figure [ref=e1956] [box=1511,5092,78,90]:
+              - img "Recruiter (20)" [ref=e1957] [box=1511,5092,78,90]
+          - group "30 / 48" [ref=e1958] [box=1669,5092,78,90]:
+            - figure [ref=e1959] [box=1669,5092,78,90]:
+              - img "Recruiter (19)" [ref=e1960] [box=1669,5092,78,90]
+          - group "31 / 48" [ref=e1961] [box=1827,5092,78,90]:
+            - figure [ref=e1962] [box=1827,5092,78,90]:
+              - img "Recruiter (18)" [ref=e1963] [box=1827,5092,78,90]
+          - group "32 / 48" [ref=e1964] [box=1986,5092,78,90]:
+            - figure [ref=e1965] [box=1986,5092,78,90]:
+              - img "Recruiter (17)" [ref=e1966] [box=1986,5092,78,90]
+          - group "33 / 48" [ref=e1967] [box=2144,5092,78,90]:
+            - figure [ref=e1968] [box=2144,5092,78,90]:
+              - img "Recruiter (16)" [ref=e1969] [box=2144,5092,78,90]
+          - group "34 / 48" [ref=e1970] [box=2302,5092,78,90]:
+            - figure [ref=e1971] [box=2302,5092,78,90]:
+              - img "Recruiter (15)" [ref=e1972] [box=2302,5092,78,90]
+          - group "35 / 48" [ref=e1973] [box=2460,5092,78,90]:
+            - figure [ref=e1974] [box=2460,5092,78,90]:
+              - img "Recruiter (14)" [ref=e1975] [box=2460,5092,78,90]
+          - group "36 / 48" [ref=e1976] [box=2618,5092,78,90]:
+            - figure [ref=e1977] [box=2618,5092,78,90]:
+              - img "Recruiter (13)" [ref=e1978] [box=2618,5092,78,90]
+          - group "37 / 48" [ref=e1979] [box=2776,5092,78,90]:
+            - figure [ref=e1980] [box=2776,5092,78,90]:
+              - img "Recruiter (12)" [ref=e1981] [box=2776,5092,78,90]
+          - group "38 / 48" [ref=e1982] [box=2935,5092,78,90]:
+            - figure [ref=e1983] [box=2935,5092,78,90]:
+              - img "Recruiter (11)" [ref=e1984] [box=2935,5092,78,90]
+          - group "39 / 48" [ref=e1985] [box=3093,5092,78,90]:
+            - figure [ref=e1986] [box=3093,5092,78,90]:
+              - img "Recruiter (10)" [ref=e1987] [box=3093,5092,78,90]
+          - group "40 / 48" [ref=e1988] [box=3251,5092,78,90]:
+            - figure [ref=e1989] [box=3251,5092,78,90]:
+              - img "Recruiter (9)" [ref=e1990] [box=3251,5092,78,90]
+          - group "41 / 48" [ref=e1991] [box=3409,5092,78,90]:
+            - figure [ref=e1992] [box=3409,5092,78,90]:
+              - img "Recruiter (8)" [ref=e1993] [box=3409,5092,78,90]
+          - group "42 / 48" [ref=e1994] [box=3567,5092,78,90]:
+            - figure [ref=e1995] [box=3567,5092,78,90]:
+              - img "Recruiter (7)" [ref=e1996] [box=3567,5092,78,90]
+          - group "43 / 48" [ref=e1997] [box=3726,5092,78,90]:
+            - figure [ref=e1998] [box=3726,5092,78,90]:
+              - img "Recruiter (6)" [ref=e1999] [box=3726,5092,78,90]
+          - group "44 / 48" [ref=e2000] [box=3884,5092,78,90]:
+            - figure [ref=e2001] [box=3884,5092,78,90]:
+              - img "Recruiter (5)" [ref=e2002] [box=3884,5092,78,90]
+          - group "45 / 48" [ref=e2003] [box=4042,5092,78,90]:
+            - figure [ref=e2004] [box=4042,5092,78,90]:
+              - img "Recruiter (4)" [ref=e2005] [box=4042,5092,78,90]
+          - group "46 / 48" [ref=e2006] [box=4200,5092,78,90]:
+            - figure [ref=e2007] [box=4200,5092,78,90]:
+              - img "Recruiter (3)" [ref=e2008] [box=4200,5092,78,90]
+          - group "47 / 48" [ref=e2009] [box=4358,5092,78,90]:
+            - figure [ref=e2010] [box=4358,5092,78,90]:
+              - img "Recruiter (2)" [ref=e2011] [box=4358,5092,78,90]
+          - group "48 / 48" [ref=e2012] [box=4517,5092,78,90]:
+            - figure [ref=e2013] [box=4517,5092,78,90]:
+              - img "Recruiter (1)" [ref=e2014] [box=4517,5092,78,90]
+          - group "1 / 48" [ref=e2015] [box=4675,5092,78,90]:
+            - figure [ref=e2016] [box=4675,5092,78,90]:
+              - img "Recruiter (48)" [ref=e2017] [box=4675,5092,78,90]
+          - group "2 / 48" [ref=e2018] [box=4833,5092,78,90]:
+            - figure [ref=e2019] [box=4833,5092,78,90]:
+              - img "Recruiter (47)" [ref=e2020] [box=4833,5092,78,90]
+          - group "3 / 48" [ref=e2021] [box=4991,5092,78,90]:
+            - figure [ref=e2022] [box=4991,5092,78,90]:
+              - img "Recruiter (46)" [ref=e2023] [box=4991,5092,78,90]
+          - group "4 / 48" [ref=e2024] [box=5149,5092,78,90]:
+            - figure [ref=e2025] [box=5149,5092,78,90]:
+              - img "Recruiter (45)" [ref=e2026] [box=5149,5092,78,90]
+          - group "5 / 48" [ref=e2027] [box=5308,5092,78,90]:
+            - figure [ref=e2028] [box=5308,5092,78,90]:
+              - img "Recruiter (44)" [ref=e2029] [box=5308,5092,78,90]
+          - group "6 / 48" [ref=e2030] [box=5466,5092,78,90]:
+            - figure [ref=e2031] [box=5466,5092,78,90]:
+              - img "Recruiter (43)" [ref=e2032] [box=5466,5092,78,90]
+          - group "7 / 48" [ref=e2033] [box=5624,5092,78,90]:
+            - figure [ref=e2034] [box=5624,5092,78,90]:
+              - img "Recruiter (42)" [ref=e2035] [box=5624,5092,78,90]
+          - group "8 / 48" [ref=e2036] [box=5782,5092,78,90]:
+            - figure [ref=e2037] [box=5782,5092,78,90]:
+              - img "Recruiter (41)" [ref=e2038] [box=5782,5092,78,90]
+          - group "9 / 48" [ref=e2039] [box=5940,5092,78,90]:
+            - figure [ref=e2040] [box=5940,5092,78,90]:
+              - img "Recruiter (40)" [ref=e2041] [box=5940,5092,78,90]
+          - group "10 / 48" [ref=e2042] [box=6099,5092,78,90]:
+            - figure [ref=e2043] [box=6099,5092,78,90]:
+              - img "Recruiter (39)" [ref=e2044] [box=6099,5092,78,90]
+    - generic [ref=e2046] [box=40,5258,1200,518]:
+      - generic [ref=e2047] [box=100,5314,1080,107]:
+        - generic [ref=e2050] [box=120,5334,208,67]:
+          - heading "500+" [level=3] [ref=e2051] [box=120,5342,208,36]
+          - paragraph [ref=e2052] [box=120,5378,208,23]: Hiring Partners
+        - generic [ref=e2055] [box=397,5334,208,67]:
+          - heading "₹12 LPA" [level=3] [ref=e2056] [box=397,5342,208,36]
+          - paragraph [ref=e2057] [box=397,5378,208,23]: Highest Package
+        - generic [ref=e2060] [box=675,5334,208,67]:
+          - heading "₹6 LPA" [level=3] [ref=e2061] [box=675,5342,208,36]
+          - paragraph [ref=e2062] [box=675,5378,208,23]: Average Package
+        - generic [ref=e2065] [box=952,5334,208,67]:
+          - heading "95%" [level=3] [ref=e2066] [box=952,5342,208,36]
+          - paragraph [ref=e2067] [box=952,5378,208,23]: Placement Rate
+      - generic [ref=e2068] [box=100,5435,1080,254]:
+        - generic [ref=e2075] [box=173,5534,176,58]:
+          - heading "Learning Portal" [level=3] [ref=e2076] [box=173,5542,176,30]
+          - paragraph [ref=e2077] [box=173,5572,176,20]: learn.qualitythought.in
+        - generic [ref=e2078] [box=536,5455,624,214]:
+          - generic [ref=e2081] [box=536,5455,624,88]:
+            - heading "Continue Learning 24/7" [level=3] [ref=e2082] [box=536,5463,624,30]
+            - paragraph [ref=e2083] [box=536,5498,624,45]: Access your courses, track progress, download resources anytime with our Learning Management System
+          - generic [ref=e2084] [box=536,5563,624,47]:
+            - list [ref=e2086] [box=536,5563,281,21]:
+              - listitem [ref=e2087] [box=536,5563,281,21]:
+                - generic [ref=e2091] [box=555,5563,152,21]: Access course materials
+            - list [ref=e2093] [box=822,5563,281,21]:
+              - listitem [ref=e2094] [box=822,5563,281,21]:
+                - generic [ref=e2098] [box=841,5563,182,21]: Track your learning progress
+            - list [ref=e2100] [box=536,5589,281,21]:
+              - listitem [ref=e2101] [box=536,5589,281,21]:
+                - generic [ref=e2105] [box=555,5589,176,21]: Personalized learning paths
+            - list [ref=e2107] [box=822,5589,208,21]:
+              - listitem [ref=e2108] [box=822,5589,208,21]:
+                - generic [ref=e2112] [box=841,5589,189,21]: Certifications & Achievements
+          - link "Login to LMS" [ref=e2114] [cursor=pointer] [box=536,5630,153,39]:
+            - /url: https://learn.qualitythought.in/
+    - generic [ref=e2121] [box=40,5776,1200,419]:
+      - heading "Talk to Our Experts" [level=6] [ref=e2123] [box=40,5832,1200,42]
+      - paragraph [ref=e2125] [box=485,5878,310,27]: Available 24/7 • Multiple Ways to Connect
+      - generic [ref=e2126] [box=40,5921,1200,188]:
+        - generic [ref=e2127] [box=40,5921,288,188]:
+          - generic [ref=e2134] [box=56,5984,257,60]:
+            - heading "WhatsApp Chat" [level=3] [ref=e2135] [box=56,5992,257,24]
+            - paragraph [ref=e2136] [box=56,6021,257,23]: +91 9963486280
+          - link "Chat Now" [ref=e2138] [cursor=pointer] [box=56,6054,128,39]:
+            - /url: https://wa.me/919963486280?text=Hello%F0%9F%91%8B
+        - generic [ref=e2144] [box=344,5921,288,188]:
+          - generic [ref=e2151] [box=360,5984,257,60]:
+            - heading "Call Us" [level=3] [ref=e2152] [box=360,5992,257,24]
+            - paragraph [ref=e2153] [box=360,6021,257,23]: +91 9963486280
+          - link "Call Now" [ref=e2155] [cursor=pointer] [box=360,6054,121,39]:
+            - /url: tel:+919963486280
+        - generic [ref=e2161] [box=648,5921,288,188]:
+          - generic [ref=e2168] [box=664,5984,257,60]:
+            - heading "Email Us" [level=3] [ref=e2169] [box=664,5992,257,24]
+            - paragraph [ref=e2170] [box=664,6021,257,23]: info@qualitythought.in
+          - link "Send Mail" [ref=e2172] [cursor=pointer] [box=664,6054,127,39]:
+            - /url: mailto:info@qualitythought.in
+        - generic [ref=e2178] [box=952,5921,288,188]:
+          - generic [ref=e2185] [box=968,5984,257,60]:
+            - heading "Schedule Demo" [level=3] [ref=e2186] [box=968,5992,257,24]
+            - paragraph [ref=e2187] [box=968,6021,257,23]: Book a Free Demo Class
+          - link "Book Now" [ref=e2189] [cursor=pointer] [box=968,6054,130,39]:
+            - /url: "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjY2ODk3IiwidG9nZ2xlIjpmYWxzZX0%3D"
+    - generic [ref=e2196] [box=40,6195,1200,339]:
+      - heading "Connect With Us" [level=6] [ref=e2198] [box=40,6251,1200,42]
+      - paragraph [ref=e2200] [box=468,6298,345,27]: Follow us for updates, tips, and success stories
+      - generic [ref=e2201] [box=40,6340,1200,108]:
+        - generic [ref=e2203] [box=138,6355,125,77]:
+          - link "Facebook" [ref=e2205] [cursor=pointer] [box=185,6355,30,30]:
+            - /url: https://www.facebook.com/QTTWorld
+          - generic [ref=e2208] [box=138,6385,125,47]:
+            - heading [level=3] [ref=e2209] [box=138,6393,125,19]:
+              - link "Facebook" [ref=e2210] [cursor=pointer] [box=165,6393,71,20]:
+                - /url: https://www.facebook.com/QTTWorld
+            - paragraph [ref=e2211] [box=138,6413,125,20]: 5.1k+
+        - generic [ref=e2213] [box=314,6355,125,77]:
+          - link "Instagram" [ref=e2215] [cursor=pointer] [box=361,6355,30,30]:
+            - /url: https://www.instagram.com/qttechnology/
+          - generic [ref=e2218] [box=314,6385,125,47]:
+            - heading [level=3] [ref=e2219] [box=314,6393,125,19]:
+              - link "Instagram" [ref=e2220] [cursor=pointer] [box=339,6393,75,20]:
+                - /url: https://www.instagram.com/qttechnology/
+            - paragraph [ref=e2221] [box=314,6413,125,20]: 24.5K+
+        - generic [ref=e2223] [box=490,6355,125,77]:
+          - link "Whatsapp" [ref=e2225] [cursor=pointer] [box=537,6355,30,30]:
+            - /url: https://www.whatsapp.com/channel/0029Vb7OO0bHQbS3XfXxiK1O
+          - generic [ref=e2228] [box=490,6385,125,47]:
+            - heading [level=3] [ref=e2229] [box=490,6393,125,19]:
+              - link "Whatsapp" [ref=e2230] [cursor=pointer] [box=514,6393,76,20]:
+                - /url: https://www.whatsapp.com/channel/0029Vb7OO0bHQbS3XfXxiK1O
+            - paragraph [ref=e2231] [box=490,6413,125,20]: 7.9K+
+        - generic [ref=e2233] [box=666,6355,125,77]:
+          - link "LinkedIn" [ref=e2235] [cursor=pointer] [box=713,6355,30,30]:
+            - /url: http://linkedin.com/company/qttworld
+          - generic [ref=e2238] [box=666,6385,125,47]:
+            - heading [level=3] [ref=e2239] [box=666,6393,125,19]:
+              - link "LinkedIn" [ref=e2240] [cursor=pointer] [box=697,6393,61,20]:
+                - /url: http://linkedin.com/company/qttworld
+            - paragraph [ref=e2241] [box=666,6413,125,20]: 4.2K+
+        - generic [ref=e2243] [box=842,6355,125,77]:
+          - link "YouTube" [ref=e2245] [cursor=pointer] [box=889,6355,30,30]:
+            - /url: https://www.youtube.com/@qualitythought
+          - generic [ref=e2248] [box=842,6385,125,47]:
+            - heading [level=3] [ref=e2249] [box=842,6393,125,19]:
+              - link "YouTube" [ref=e2250] [cursor=pointer] [box=873,6393,61,20]:
+                - /url: https://www.youtube.com/@qualitythought
+            - paragraph [ref=e2251] [box=842,6413,125,20]: 227K+
+        - generic [ref=e2253] [box=1018,6355,125,77]:
+          - link "Telegram" [ref=e2255] [cursor=pointer] [box=1065,6355,30,30]:
+            - /url: https://t.me/QTTWorld
+          - generic [ref=e2258] [box=1018,6385,125,47]:
+            - heading [level=3] [ref=e2259] [box=1018,6393,125,19]:
+              - link "Telegram" [ref=e2260] [cursor=pointer] [box=1046,6393,68,20]:
+                - /url: https://t.me/QTTWorld
+            - paragraph [ref=e2261] [box=1018,6413,125,20]: 1.7K+
+  - contentinfo [ref=e2262] [box=0,6534,1280,311]:
+    - generic [ref=e2264] [box=25,6534,1230,310]:
+      - generic [ref=e2265] [box=25,6564,1230,139]:
+        - generic [ref=e2266] [box=25,6564,308,116]:
+          - heading [level=2] [ref=e2268] [box=25,6564,308,16]:
+            - link "QUALITY THOUGHT" [ref=e2269] [cursor=pointer] [box=25,6561,146,22]:
+              - /url: http://qualitythought.in/
+          - list [ref=e2271] [box=25,6590,308,90]:
+            - listitem [ref=e2272] [box=25,6590,308,22]:
+              - link "About Us" [ref=e2273] [cursor=pointer] [box=25,6590,308,21]:
+                - /url: about-us/
+            - listitem [ref=e2275] [box=25,6613,308,22]:
+              - link "Pay Now" [ref=e2276] [cursor=pointer] [box=25,6613,308,21]:
+                - /url: pay-now/
+            - listitem [ref=e2278] [box=25,6636,308,22]:
+              - link "Contact Us" [ref=e2279] [cursor=pointer] [box=25,6636,308,21]:
+                - /url: contact-us/
+            - listitem [ref=e2281] [box=25,6659,308,21]:
+              - link "Reviews" [ref=e2282] [cursor=pointer] [box=25,6659,308,21]:
+                - /url: https://g.co/kgs/1JscnLF
+        - generic [ref=e2284] [box=333,6564,308,139]:
+          - heading "TRENDING COURSES" [level=2] [ref=e2286] [box=333,6564,308,16]
+          - list [ref=e2288] [box=333,6590,308,113]:
+            - listitem [ref=e2289] [box=333,6590,308,22]:
+              - link "Data Science with AIML" [ref=e2290] [cursor=pointer] [box=333,6590,308,21]:
+                - /url: data-science-training/
+            - listitem [ref=e2292] [box=333,6613,308,22]:
+              - link "Full Stack Python" [ref=e2293] [cursor=pointer] [box=333,6613,308,21]:
+                - /url: advanced-python-training-in-hyderabad/
+            - listitem [ref=e2295] [box=333,6636,308,22]:
+              - link "Cybersecurity" [ref=e2296] [cursor=pointer] [box=333,6636,308,21]:
+                - /url: cyber-security-ethical-hacking-training/
+            - listitem [ref=e2298] [box=333,6659,308,22]:
+              - link "AI Testing" [ref=e2299] [cursor=pointer] [box=333,6659,308,21]:
+                - /url: ai-testing-training-course/
+            - listitem [ref=e2301] [box=333,6682,308,21]:
+              - link "Gen AI" [ref=e2302] [cursor=pointer] [box=333,6682,308,21]:
+                - /url: gen-ai/
+        - generic [ref=e2304] [box=640,6564,308,139]:
+          - heading "TOP CATEGORIES" [level=2] [ref=e2306] [box=640,6564,308,16]
+          - list [ref=e2308] [box=640,6590,308,113]:
+            - listitem [ref=e2309] [box=640,6590,308,22]:
+              - link "GCP Cloud Data Engineer" [ref=e2310] [cursor=pointer] [box=640,6590,308,21]:
+                - /url: google-cloud-platform-training/
+            - listitem [ref=e2312] [box=640,6613,308,22]:
+              - link "Quantum Computing" [ref=e2313] [cursor=pointer] [box=640,6613,308,21]:
+                - /url: quantum-computing-training/
+            - listitem [ref=e2315] [box=640,6636,308,22]:
+              - link "DevOps Engineer" [ref=e2316] [cursor=pointer] [box=640,6636,308,21]:
+                - /url: devops-training/
+            - listitem [ref=e2318] [box=640,6659,308,22]:
+              - link "Testing Tools" [ref=e2319] [cursor=pointer] [box=640,6659,308,21]:
+                - /url: testing-tools-training-hyderabad/
+            - listitem [ref=e2321] [box=640,6682,308,21]:
+              - link "Playwright" [ref=e2322] [cursor=pointer] [box=640,6682,308,21]:
+                - /url: playwright/
+        - generic [ref=e2324] [box=948,6564,308,81]:
+          - heading "DOWNLOAD PROFILE" [level=2] [ref=e2326] [box=1022,6564,158,16]
+          - link [ref=e2328] [cursor=pointer] [box=1026,6585,150,60]:
+            - /url: wp-content/uploads/2019/02/QualityThought-Brochure_2023.pdf
+            - img "Quality Thought - Profile" [ref=e2329] [box=1026,6585,150,60]
+      - generic [ref=e2330] [box=25,6723,1230,111]:
+        - link [ref=e2332] [cursor=pointer] [box=579,6744,123,42]:
+          - /url: ""
+          - img "Quality Thought - Logo" [ref=e2333] [box=579,6744,123,42]
+        - paragraph [ref=e2335] [box=25,6796,1230,39]:
+          - generic [ref=e2336] [box=93,6796,1094,38]:
+            - generic [ref=e2337] [box=445,6796,390,18]: All Rights Reserved Quality Thought Infosystems India Pvt. Ltd.
+            - link "FAQs" [ref=e2338] [cursor=pointer] [box=93,6816,32,18]:
+              - /url: faq/
+            - text: "|"
+            - link "Cancellation & Refunds" [ref=e2339] [cursor=pointer] [box=135,6816,150,18]:
+              - /url: cancellation_and_refund/
+            - text: "|"
+            - link "Privacy Policy" [ref=e2340] [cursor=pointer] [box=296,6816,86,18]:
+              - /url: privacy_policy/
+            - text: "|"
+            - link "Terms & Conditions" [ref=e2341] [cursor=pointer] [box=393,6816,125,18]:
+              - /url: terms_and_conditions/
+            - text: "*Note: The certification names and logos are the trademarks of their respective owners."
+            - link "View Disclaimer" [ref=e2342] [cursor=pointer] [box=1086,6816,101,18]:
+              - /url: disclaimer/
+  - generic [ref=e2343] [box=-1,-160001,1,1]: desktop
+  - generic [ref=e2344] [box=1084,647,176,58]:
+    - generic [ref=e2345] [cursor=pointer] [box=1099,657,88,38]: Chat now
+    - generic [ref=e2347] [cursor=pointer] [box=1202,647,58,58]
+  - document [ref=e2349] [box=0,0,1280,720]:
+    - generic [ref=e2353] [box=420,75,440,569]:
+      - img "Quality Thought - Logo" [ref=e2355] [box=582,95,116,39]
+      - generic [ref=e2356] [box=551,153,177,14]: Free scholarship test
+      - heading "Study with up to 100% off your fee" [level=2] [ref=e2359] [box=519,181,243,76]: Study with up to100% off your fee
+      - paragraph [ref=e2361] [box=450,271,380,47]: The top 100 rankers get a full fee waiver. Everyone else earns a scholarship based on their marks.
+      - list [ref=e2364] [box=443,348,394,20]:
+        - listitem [ref=e2365] [box=466,348,124,20]:
+          - generic [ref=e2369] [box=488,348,102,20]: Sun, 13 Dec 2026
+        - listitem [ref=e2370] [box=604,348,81,20]:
+          - generic [ref=e2374] [box=626,348,59,20]: 10:30 AM
+        - listitem [ref=e2375] [box=699,348,115,20]:
+          - generic [ref=e2379] [box=721,348,93,20]: Online & offline
+      - generic [ref=e2380] [box=575,398,129,13]: Courses included
+      - generic [ref=e2382] [box=450,424,380,99]:
+        - generic [ref=e2383] [box=462,424,166,28]: AI/ML with Data Science
+        - generic [ref=e2385] [box=636,424,181,28]: Data Analytics with Gen-AI
+        - generic [ref=e2387] [box=488,459,151,28]: Cyber Security with AI
+        - generic [ref=e2389] [box=647,459,144,28]: Azure Data Engineer
+        - generic [ref=e2391] [box=570,495,140,28]: AI & Claude Training
+      - link "Register free" [active] [ref=e2394] [cursor=pointer] [box=450,547,380,43]:
+        - /url: https://join.qualitythought.in/scholarship-test-2026/
+      - link "No thanks" [ref=e2401] [cursor=pointer] [box=601,603,78,22]:
+        - /url: "#elementor-action%3Aaction%3Dpopup%3Aclose%26settings%3DeyJkb19ub3Rfc2hvd19hZ2FpbiI6IiJ9"
