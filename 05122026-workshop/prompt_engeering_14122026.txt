@@ -1,0 +1,83 @@
+Good Evening !!!!!
+===================
+Playwright agents ! 
+
+1. Planning agent is used to explore the web application and able to create the test plan like you. 
+
+2. Generation agent is used to explore the web application and able to generate the test script for the manual tests you supplied. 
+
+3. healing agent is used to explore the failure and trouble shoot the failure and fix it with the right code changes in the test script. 
+
+==============================================================================
+Prompt Engineering : 
+
+How to ask a question to the AI ? 
+
+This is only way to connect with AI application or LLM application => 
+
+writing the question is an art  => Test case 
+
+prompt = Test case  => your test condition you need to explain with in test case template. 
+
+prompt anatomy or building blocks of a prompt : 
+
+
+Create test cases for login functionality . 
+
+1. to whom : what kind of Role Play AI need to perform 
+2. to which application or domain : background : context 
+3. constraints or rules or conditions : positive tests / 5 tests / failed tests 
+4.examples : to understand more easily about the question 
+5. output : PPT/Excel/notepad/code/image => extension you are expecting 
+
+by using this knowledge can we able to construct prompts for your Testing Life cycle. 
+1. Test planning => 
+I am a software tester with 10 years manualtesting experience and I would like to ask AI to write only positive test cases for my user story , copy the user story . provide the test plan w.r.t IEEE latest format and create the document in excel sheet
+
+2. test designing 
+3. Test execution and identify bugs => 
+4. 
+
+https://academybugs.com/find-bugs/  this URL is seeded with 25 defects . as a manual tester you can explore and identify 25 defects. 
+
+=> you were not able to find last couple of defects => write a prompt to discover all known bugs by using your ai application. 
+
+=> as a tester you are using prompt engineering to derive test cases , execution and defects . 
+
+how smartly you can ask the question to the AI , in the same way we do get the return or response. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
