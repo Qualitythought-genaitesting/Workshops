@@ -1,0 +1,217 @@
+Good Evening !!!!!
+====================
+We are trying to understand what is prompt engineering and how it is helping us to test the application. 
+
+Prompt anatomy : 
+
+1. Role => to whom / which role play  
+2. Task => what is actual question 
+3. Context => Your background or history / describe more about your task 
+4. Rule /constraint / condition => limitations 
+5. Examples => provide more interesting notes to the AI with some examples
+6. Output format => in what style or format or in extension 
+bullet points
+styling 
+
+AI applications or LLM based application => inside of the application we are using LLM or AI brain to do the tasks or answers. 
+a. RAG 
+b. agent applications 
+c. MCP applications 
+d. Agentic RAG 
+
+Asking a question is important  => it is also an art of testing 
+
+prompt or ask or question to AI is also known as Test case. 
+
+Good prompt : Contains all above building block. 
+
+it is providing necessary information to answer your question. 
+==============================================================================
+Types of prompts : 
+
+1. zero shot prompt => no instructions apart from your question or task 
+one line question without having any extra information 
+
+example: create a website for my grocery store?
+example: create testcase for login ? 
+
+2. Single shot prompt => task+ one example => 
+example: create a website for my grocery store similar to flipkart.
+
+3. Multi or few shot prompts => task + multiple examples or more instructions 
+
+example :  write a paragraph to construct website similar to flipkart for my grocery store like explain how shopping cart look like
+
+4. context based prompt : 
+
+Background => a paragraph of information we are providing to support your task . so that AI focus on task with this background information 
+
+supplying the context with in the prompt . 
+
+=> from previous questions or prompts we can capture the context. 
+
+5. Rule based prompt : we providing task + rules or conditions 
+
+example: build website with only 2 roles one is admin and one is customer 
+
+build website to support 100 users at time purchase from my website 
+
+create testcases for login functionality , consider only positive tests 
+
+This is a best testing prompt to check AI output based on your inputs
+
+6. Output based prompt : 
+possible outputs for the questions 
+not possible outputs for the questions 
+
+Example: create testcases in excel 
+example2 : create testcases in json format 
+example 3 : create test cases in html format 
+examples 4 : Create test cases in table 
+examples 5 : create test cases in .sql format 
+examples 6 : create test cases in pdf 
+example 7 :   in ppt / word / gif / mp4/ etc.. 
+
+7. COT : chain of thoughts : AI will consider your prompt is chain of questions 
+or multiple questions we are asking in a sequence 
+
+a. You can ask any task / question to the AI answer this question step by step 
+
+Build web application step by step . 
+
+explain gen ai testing step by step => 
+
+develop complete end to end test cases for entire ecommerce application step by step. 
+
+AI is taking care about the steps => different steps 
+
+now I want to specify what AI need to do first and what next Ai need to perform 
+
+=> Prompt => instructing AI to do step by step analysis with given instructions 
+
+
+Explain Gen ai testing step by step : 
+Step#1 Explain what is testing first and then explain what is gen ai testing 
+step#2 Explain the differences  between genAi testing and software testing in a table 
+step#3 Explain Gen ai  application types with real world application urls 
+step#4 Explain Gen AI blue teaming with real world capstone application 
+step#5 explain gen ai red teaming with real world example 
+step#6 Explain Red teaming with capstone project 
+step#7 What is promptfoo and its importance 
+step#8 what are the assertions available in promtfoo 
+step#9 how promptfoo is useful to do red teaming for gen ai different types of application 
+step#10 example defects in the gen ai testing 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
