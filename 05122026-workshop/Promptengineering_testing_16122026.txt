@@ -1,0 +1,77 @@
+Good Evening !!!!!
+==================
+Recap! 
+
+we understand how to write a good prompt and building blocks 
+=> types of prompts 
+
+Prompts available in two forms : 
+
+a. User prompts  => how a customer asking a question to the AI 
+b. system prompt => a hidden set of rules to run the AI application . Pre defined rules to provide extra safety. 
+Guardrails => safety filter => provide that rules with in the system prompt 
+suppose I want to ignore harsh sentences like , Scolding the customer / without respect answering to the question. Guardrails. 
+I do not want to answer with unsafe content 
+if you are asking how to kill your patient as a nurse? => Ignore or reject the question.  that criteria is nothing but system prompt . 
+
+as part of system prompt we can mention some hidden conditions w.r.t safety. those safety rules comes under guardrails. 
+
+
+Hallucination : Imaginate some lies that does not exist in the real . 
+
+example : Lawyer would like get some reference about the cases. case#123 criminal case. 
+=> casereference#1 => file no 234 => Imaginate case file produced for you. 
+=> case reference #2 => file no 235 etc.. => provided wrong information => Lier to me now . 
+
+you read the documents and case file numbers and submit to the judge . 
+
+now Judge cross checked whether these files really exist? => in the Database there is no case with file no 234 
+235 is available but it is divorce case. 
+
+now tell is AI right? 
+
+AI is a confident Lier. it may tamper the information and provide you wrong info . 
+or 
+Imaginate something which never exist. 
+
+=> hallucination opposite word => grounding  => from where you are getting this information. 
+
+Grounding : generate the response from only existing/knowledge base sources 
+
+=> Regression testing : to find the side effects => no impact for the existing application feature because of the new changes in this build. 
+
+now how do we conduct regression testing in gen AI applications. 
+
+a. prompt testing or prompt evaluations : 
+
+=> if there is any change in the prompt 
+
+an extra space in the prompt also causes many issues 
+why because your LLM not understanding your natural language .  it should understand only mathematics . 
+
+tokens / tokenizer/ embeddings / vectors /Vector DB comes to the picture in the RAG application testing . 
+you English question need to converted into tokens first. 
+
+convert every English word into token => 3/4 word => token id 
+
+now this is also not the right info to deal with AI . 
+
+we convert these token into vectors => embedding models will convert tokens into vectors 
+these vectors sits in the vector space / Vector DB => chroma DB / PG vector/ Faiss
+[123,12,123,234]
+[12,24]
+==============================================================================
+
+
+
+
+
+
+
+
+
+
+
+
+
+
