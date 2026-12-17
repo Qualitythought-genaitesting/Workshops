@@ -1,0 +1,79 @@
+Good Evening !!!!!
+===================
+Recap ! 
+
+We are trying to understand how prompt engineering is useful for gen ai testing.
+
+Prompt is also considered as a code change [ in your traditional testing ] 
+
+change in the prompt may effect the answer generation. 
+
+Regression has to be done for prompt changes 
+a. user prompt  => you can test the current prompt response with previous prompt response
+if there is a small change how the response is changing 
+
+b. system prompt  => Regression and golden data set 
+
+LLM should not directly understand your prompt which is in Natural Language . 
+tokens/tokenization / embeddings /vectors /Vector DB 
+
+
+prompt sensitivity => a small change in the prompt may cause big difference 
+prompts are code => Versioning also imp 
+
+What is the first prompt => output => 
+what is the second prompt [ with small change] => output => 
+
+What is Gen ai testing ? output 
+what is Gen ai testing for 10 years experienced tester?   output 
+what is gen ai ? 
+
+if we are using chatgpt for preparing the testcase: 
+
+I would like to write test cases with the help of chatgpt for the below user story . 
+
+"As a customer I would be able to login to my dashboard with my credentials and able to see my name in the greetings like " Hello Ram , How would I help you Today ? " 
+
+Refinement of the prompt : really useful to grab the more accurate response. 
+
+As a customer I would be able to login to my dashboard with my credentials and able to see my name in the greetings like " Hello Ram , How would I help you Today ? " provide test cases for an experienced Tester for this user story
+
+Act as a Senior QA Engineer with 14 years of experience. Analyze this user story: As a customer, I should be able to log in to my dashboard with my credentials and see my name in the greeting message. Generate positive, negative, boundary, UI, session management, security and edge-case test cases. Provide Test Case ID, Scenario, Preconditions, Test Steps, Test Data, Expected Result and Priority. Ensure test cases are independent, measurable and non-duplicate.
+
+Act as a Senior QA Engineer with 10 years of experience. Analyze this user story: As a customer, I should be able to log in to my dashboard with my credentials and see my name in the greeting message. Generate positive, negative, boundary, UI, session management, security and edge-case test cases. Provide Test Case ID, Scenario, Preconditions, Test Steps, Test Data, Expected Result and Priority. Add Performance and security testing scenarios.
+
+Versions/ Refinement is also required from tester side to understand how AI responding for all your prompt changes .
+
+Refuse  => if you are against the rules defined in the system prompt then your prompt is rejected by input guard rails [ input safety filters] [in the system prompt ]
+
+Abstain => you do not provide necessary information to me / not provide Knowledge base to me about this question. 
+
+out of syllabus : at that moment  AI should not Imaginate something and generate hallucinate answer =>  I do not know , if you really not aware of this question. 
+
+system prompt  => collection of rules => 
+
+Regression : 
+
+Golden data set => frequently used prompts from customer side with known answer. 
+a. it must be a regular pick from all customers 
+b. it must have the known answer. 
+
+the test scenarios  which are very important for the customer flow . 
+
+
+=> Blue Teaming  => Answer accuracy 
+
+1. Meaning of the answer is similar to the expected answer meaning 
+2. Relevancy of the answer with question or prompt you asked . 
+3. Factuality or truthfulness of the answer with respect to domain knowledge
+4. Faithfulness of the answer with the respect to the domain knowledge 
+
+ important notes : you need to mention for all 12 test cases for the same main feature. 
+
+You can consider one feature to write test case. 
+
+
+
+
+
+
