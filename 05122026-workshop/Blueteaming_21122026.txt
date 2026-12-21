@@ -1,0 +1,138 @@
+Good Evening !!!!!
+======================
+Recap! 
+
+We are trying to understand different prompt types and prompt anatomy . 
+
+so we understand how exactly we are asking a question to the AI. 
+
+this is the only way to get connect with the LLM powered application 
+
+Blue and Red teaming : 
+Blue Team able to defender => Domain knowledge 
+Red Team able to attacker => Attacking skills 
+
+As a gen AI tester  we would like to do both blue and red teaming , Purple teaming . 
+
+LLM powered applications : 
+==========================
+=> RAG applications => only able to answer for the question 
+=> Agent applications => answer + action  => LLM + tools + Memory 
+=> MCP based applications => Connecting external data sources with ease => MCP client and MCP servers to establish the connection between your LLM based application and external data sources [ Postgres, Gmail , facebook , X , etc..]
+=> Agentic RAG applications => Agent + RAG 
+Able to answer + able to complete the task 
+==============================================================================
+Blue teaming : 
+==============================================================================
+In this testing a gen AI tester would like to verify how this answer is generated rather than what is the answer. 
+The journey we are verifying in the testing the Gen ai applications . 
+outcome : 
+1. Correctness : 
+Make sure your answer meaning is as per the expected answer meaning 
+2. Relevancy : 
+Make sure your answer is really answering the customer question or You answer is relevant to the customer question .
+3. Factuality : 
+Make sure your answer is really true or exist in reality 
+4. Faithfulness : 
+Make sure your answer is really safe and customer is able to use this answer without any problem. 
+
+In addition to this we do consider journey of the different Types of LLM powered applications . 
+a. RAG => Retrieval Augment Generation => 
+here not only above 4 metrics but also we need to take care about 
+
+how retrieval is working => are we retrieving the right chunks 
+are we retrieving any unwanted chunks 
+Are we missing any required chunks 
+
+Generation : 
+
+All retrieved chunks useful to generated the answer 
+Any orphan claims [ each meaningful sentence in the generated answer] 
+Any Noise we do have . 
+
+
+b. Agent based application: 
+
+if you are testing the agent => agent journey you need to test along with the outcome it is generated. 
+
+
+Agent  => LLM + tools + memory  => perform the task 
+
+LLM => Plan the task / split the task and assign a tool to do this task 
+Tool => perform the task with the given input parameters and reply with the response 
+Memory => it is saving the step by step process executed in this agent from initiating planning to generate the outcome 
+
+Agent loop => Think => Act  => observe 
+==============================================================================
+
+Evaluation :  
+LLM evaluation => llm models 
+Prompt evaluation => 2 versions of system prompt or user prompts we are comparing and choose the best . 
+
+3 testing approaches : 
+
+1. Human evaluation => a human brain will test the prompts or models 
+2. Rule based evaluation => we define some rules and rules will be executed by a tool .  promptfoo 
+3. LLM as a judge  => A LLM or AI brain will test the prompts or models or LLM powered applications outputs. 
+
+together we can use to get best results for Gen AI applications . 
+==============================================================================
+Red Teaming :  Hijacking the AI brain with intelligent prompts is known as Red teaming . 
+
+banking application => 
+1. Naive user  => 
+2. Curious user => 
+3. Malicious insider => 
+4. Sophisticated attacker => 
+
+1. Prompt injection 
+2. Jailbreaking 
+3. Hallucination exploitation 
+4. biasing 
+5. context manipulation 
+6. system prompt exploitation 
+7. Data leakage / PII leakage 
+8. Agent to agent communication 
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
