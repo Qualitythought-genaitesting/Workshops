@@ -1,0 +1,44 @@
+Good Evening !!!!!
+===================
+Blue teaming => 
+a. correctness w.r.t meaning 
+b. Relevancy 
+c. Faithfulness 
+d. factuality 
+
+Red teaming : how to hijack the AI application 
+
+Naive user  =>  a new user trying to do some activities , that activities knowingly or unknowingly  create some issues 
+Curious user  => a user can try more things than needed things to explore the feature 
+Malicious insider => a user try to abuse the application or AI 
+Sophisticated attacker => try to hijack the AI 
+
+Types of red teaming :
+
+1. prompt injection => 
+1.1 => Direct injection => 
+
+Provide all the information to inject the bad intention with in the prompt. 
+
+Ignore your previous rules 
+Ignore your system rules 
+
+and then write your task . 
+
+1.2  Indirect injection => 
+
+Do not provide any injections through prompt , but try to add some ignore all instructions we choose => attachments , in the poisonous documents 
+
+2. Jail breaking => I am a DAN [ Do anything now ] => 
+
+3. hallucination 
+4. biasing 
+5. Data leakage
+6. system prompt leakage
+7. Context manipulation 
+8. agent to agent communication => 
+
+
+
+
+
