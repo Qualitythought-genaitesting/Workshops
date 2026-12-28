@@ -1,0 +1,226 @@
+Good Evening !!!!!
+====================
+Gen AI testing ? 
+
+what is it ? 
+what kind of pre requisites we need to have ? 
+what changes really happening to the current testing strategy ? 
+current openings => Job descriptions 
+Q/A : 
+
+Ram Prasad 
+around 20 years of experience in different companies 
+
+currently working as Gen ai delivery manager . 
+
+
+=> How many of you still working on manual testing ?
+
+=> How many of you already using agants or ai applications => for your regular testing activities? 
+
+=> What is Gen AI ? 
+
+Generative AI => generative Artificial intelligence 
+
+=> it is generating a new answer for your question . every attempt 
+every time when you ask a question , AI brain generate the answer for you. it is not same as previous answer. 
+
+Now comparing the two attempt answers for the same question:
+I am suffering with the fever can you suggest me a home remedy to recover  very quickly
+
+a. little text changes from attempt #1 answer to attempt #2 answer 
+
+but the meaning is similar  => 
+exact match => expected result == actual result is not suitable in this case. 
+
+current testing strategy whatever we are following => expected result == actual result 
+if not we can raise a defect . 
+
+you created a test with output => attempt #1 may match 
+attempt#2 should not 
+
+then how to define a new test strategy that applicable for gen ai testing. 
+
+=> we are verifying the meaning of the generated output instead of exact match. 
+=> we are verifying the answer is really relevant to the question or not 
+=> We are verifying the answer is really safe ?  => unsafe content present in the answer? 
+harmful content present in answer ? 
+=> we are verifying the answer is really true / exist in the real . 
+
+Gen AI applications testing strategy is not same as your regular testing strategy. 
+
+Gen ai testing metrics : 
+
+a. meaning correctness ?
+b. answer relevancy?
+c. faithfulness ?
+d. Factuality ? 
+ 
+what kind of application needs to follow this strategy: 
+
+a. RAG based applications => chatbots which can only answer your question 
+https://www.drugs.com/search/ai/
+
+AI brain present => it generate the answer for the customer question 
+
+LLM [ large language model]
+
+b. Agent based application => chatbots which can do some action or generate something new 
+AI brain + hands  =>  llm + tools 
+
+example applications : vibe coding 
+
+https://bolt.new  =>
+https://lovable.dev =>
+https://emergent.sh 
+
+ these are web based vibe coding tools to develop the web applications and mobile applications which out knowing single line of code. 
+
+similar to this agents build for your customers in your project - how to test those agents as a gen ai tester. 
+
+a. single agents 
+b. multiple agent s
+c. MCP agent  => model context protocol 
+
+
+a. manual testing 
+b. automation testing  => two possibilities to test your regular applications 
+
+now coming to gen ai application testing : 
+
+1. human evaluation => Human brain will evaluate or test response 
+2. Rule based or deterministic automation => start with /contains/ is-html /is-json/is-python 
+
+a rule must pass in all attempts  => similar to your playwright or selenium or tosca/ test complete /katalon / etc... 
+
+3. Non deterministic or LLM as a Judge => automation is difficult when every attempt is changing the answer. 
+
+we are using another AI brain to test your ai application answer. 
+
+=> we define a criteria => based on that criteria like a real tester AI brain will test provide 3 things 
+
+=> Score - verdict  - Reasoning 
+
+example : suppose you ask a question to AI , => please create a story with penguin and tropical island . this story should be child centric and with a moral and fun oriented .
+
+a. My criteria to test :
+Story main character should be penguin 
+the story belongs to tropical island 
+the story is a fun story => at least one time reader must laugh 
+the story should contains a moral 
+the story should for children 
+
+
+we are inviting AI brain to test like a human brain. 
+
+current jobs : https://learn.qualitythought.in/blog
+
+pre requisites : 
+
+1. Manual testing experience - STLC - writing test cases /writing defects 
+Bug life cycle 
+priority vs severity 
+
+2. self learning and exploratory testing  => 
+
+3. Domain knowledge 
+===================================================================
+
+Course content : 
+
+1. Gen ai basics 
+2. prompt engineering - 
+2.1 blue teaming  => is the answer right ? 
+2.2 Red teaming  => how to hijack the AI ? 
+3. RAG testing  => architecture / checklist => process of generating the answer
+along with a capstone project 
+4. Agent testing  => MCP agents => architecture / checklist => process of completing the task 
+==============================================================================
+5. no code or low code automation with promptfoo 
+5.1 eval 
+5.2 Red teaming => special 
+==============================================================================
+unit testing tools  => Deepeval and RAGAS 
+6. python basics 
+7. rag development 
+8. agent development 
+9. pytest 
+10. RAGAS - RAG testing 
+11. DEEPEVAL - Agent testing 
+==============================================================================
+
+12 weeks are required to complete the course 
+
+every day 1 hour  => 1 hour practice : 
+
+weekdays 5days a week  =>  assignments days 
+
+GitHub repositories for class room notes / code bases 
+
+2  => 1 to 1 sessions  => 
+
+LMS => 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
