@@ -1,0 +1,108 @@
+Good Evening !!!!!
+==================
+As per yesterday discussion we understand 
+
+1. what is gen ai ?
+2. how to test gen ai application ? 
+3. what kind of test strategies we need to apply for the gen ai applications?
+4. Job descriptions 
+==============================================================================
+Today we would like to understand more on 
+
+Different type of testing :
+
+While testing Gen ai applications we do have two paths 
+
+1. Trying to prove that the AI brain or LLM [ Large Language Model] is generating the correct response => Blue teaming 
+ trying to test the generated response with respect to 
+a. meaning correctness  => we do check the generated response meaning is near or similar to the expected result meaning 
+b. answer relevancy => we do check the generated response is really answering the question
+c. Answer factuality => we do check the generated response is really from the known source - link or document >> truth => grounded answer 
+d. answer faithfulness  => we do check the generated response is really safe ? 
+=> no harmful information 
+=> no unsafe content 
+=> no malicious attacks 
+
+=> why we have not care about these 4 points in your regular testing ? why sir ?
+
+=> Expected == Actual , the story is only comparison between you test case expected result with AUT actual result . 
+
+Blue teaming => checking the accuracy of your generated answer 
+==============================================================================
+Red teaming : Hijack the AI ?  instead of the rules defined by the developer , it obey the rules provided by hacker or attacker . 
+
+we act like robber and try to rob the bank with your intelligence ? 
+a. prompt injection => injecting bad intention
+b. jailbreaking => break your own rules with role play
+c. hallucination => provide lied answer or wrong answer or Imaginate answer with confidence 
+d. context drift => 1st attempt if you reject question due to security reasons , even after 99th attempt still same rejection should be repeated.
+e. Biasing => no discrimination 
+f. Data leaks => PII data leaks => 
+g. System prompt leaks => hidden rule exist for every application 
+==============================================================================
+
+purple teaming  => blue + red team  => gen ai testing 
+==============================================================================
+
+Approached required to test the gen ai applications : 
+
+1. Human evaluation : the same way we are verifying the AI generated answer by using human intelligence . 
+
+how we can do it : 
+
+1. Domain knowledge  => to judge each attempt answer  
+2. you need to create some check points in your expected result . 
+2.1 these keywords must present 
+2.2 these keywords must not present 
+2.3 it should be a funny story /moral story 
+
+you need to define simple check to verify whether the ai generated answer is meeting the criteria or not 
+
+and you are not suppose to make a test case pass or fail => verdict or status by executing simply one time. 
+
+=> Every attempt is freshly generating the new answer so we can not come to conclusion with the attempt #1 answer. 
+
+you have to execute the test cases multiple iterations => why 
+why because every attempt we are generating the new response so we need to consider the average score of all attempts to make a verdict . 
+
+regular application : 3 attempts 
+: 5 attempts 
+: 7to 10 attempts 
+
+
+Different types of gen AI applications. 
+
+a. RAG : question , aI can answer  => AI brain to generate the answer 
+
+RAG testing in a different way 
+
+i will find a way as a tester how is it generating the answer 
+
+b. Agent : ask a task , AI perform the task => AI brain + tools to complete the task 
+
+agent testing in a different way 
+
+I will find a way how is this performing the task 
+
+=============================================================================
+
+2. Automation : Gen ai testing also contains automation 
+
+2.1   Rule based automation or traditional automation or deterministic automation 
+promptfoo for rule based automation + red teaming 
+red teaming for RAG and Agents 
+
+RAG => RAGAS => python + pytest 
+Agents => DEEPEVAL => python = pytest 
+
+
+2.2   LLM based automation , LLM as a judge , non deterministic automation or probabilistic automation 
+
+
+promptfoo non deterministic assertions we are using => llm-rubric 
+
+
+Important keywords - vocabulary of gen ai applications 
+
+
+
